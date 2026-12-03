@@ -1227,3 +1227,214 @@ dialog {
 #editor-name[aria-invalid="true"] { border-color: #c62828; background: #fff5f5; box-shadow: 0 0 0 1px #c62828; }
 #editor-name[aria-invalid="true"]:focus { outline-color: #c62828; }
 .editor-fields .field-error { color: #b71c1c; font-size: 13px; font-weight: 500; line-height: 1.4; }
+
+/* Archive tabs and the affiliation workspace. Colours come from the shared
+   tokens so both themes follow the rest of the tournament screen. */
+#tournaments-screen .at-view-tabs {
+  display: flex;
+  gap: 8px;
+  margin: 4px 0 12px;
+  flex-wrap: wrap;
+}
+#tournaments-screen .at-view-tab {
+  border: 1px solid var(--border, #2a3444);
+  background: var(--surface, #141b26);
+  color: inherit;
+  border-radius: 999px;
+  padding: 8px 18px;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+  min-height: 40px;
+}
+#tournaments-screen .at-view-tab.is-active {
+  background: var(--accent, #2563eb);
+  border-color: var(--accent, #2563eb);
+  color: #fff;
+}
+#tournaments-screen .at-faction-layout {
+  display: grid;
+  grid-template-columns: minmax(280px, 36%) minmax(0, 1fr);
+  gap: 16px;
+  align-items: start;
+}
+#tournaments-screen .at-faction-scroll {
+  overflow-x: auto;
+}
+#tournaments-screen .at-faction-panel {
+  position: sticky;
+  top: calc(var(--app-chrome-height) + 12px);
+  min-width: 0;
+  background: var(--surface, #141b26);
+  border: 1px solid var(--border, #2a3444);
+  border-radius: 14px;
+  padding: 12px;
+  max-height: calc(100vh - var(--app-chrome-height) - 32px);
+  overflow: auto;
+}
+#tournaments-screen .at-faction-table,
+#tournaments-screen .at-leadership-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-variant-numeric: tabular-nums;
+}
+#tournaments-screen .at-faction-table th,
+#tournaments-screen .at-faction-table td,
+#tournaments-screen .at-leadership-table th,
+#tournaments-screen .at-leadership-table td {
+  text-align: right;
+  padding: 6px 5px;
+  border-bottom: 1px solid var(--border, #2a3444);
+  white-space: nowrap;
+}
+#tournaments-screen .at-faction-table th[scope="row"],
+#tournaments-screen .at-leadership-table th[scope="row"] {
+  text-align: left;
+  font-weight: 600;
+  white-space: normal;
+}
+#tournaments-screen .at-faction-table thead th,
+#tournaments-screen .at-leadership-table thead th {
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  opacity: 0.75;
+}
+#tournaments-screen .at-faction-table th[scope="row"] button {
+  background: none;
+  border: 0;
+  color: inherit;
+  font: inherit;
+  font-weight: 600;
+  text-align: left;
+  padding: 2px 0;
+  cursor: pointer;
+  min-height: 32px;
+}
+#tournaments-screen .at-faction-table tr.is-selected {
+  background: color-mix(in srgb, var(--accent, #2563eb) 16%, transparent);
+}
+#tournaments-screen .at-faction-detail {
+  min-width: 0;
+  display: grid;
+  gap: 16px;
+}
+#tournaments-screen .at-faction-head {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: flex-end;
+  justify-content: space-between;
+}
+#tournaments-screen .at-faction-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+#tournaments-screen .at-faction-summary,
+#tournaments-screen .at-percentile-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(110px, 1fr));
+  gap: 10px;
+  margin: 0;
+}
+#tournaments-screen .at-faction-summary dt,
+#tournaments-screen .at-percentile-grid dt {
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  opacity: 0.75;
+}
+#tournaments-screen .at-faction-summary dd,
+#tournaments-screen .at-percentile-grid dd {
+  margin: 2px 0 0;
+  font-size: 20px;
+  font-weight: 650;
+  font-variant-numeric: tabular-nums;
+}
+#tournaments-screen .at-faction-block {
+  background: var(--surface, #141b26);
+  border: 1px solid var(--border, #2a3444);
+  border-radius: 14px;
+  padding: 14px;
+  display: grid;
+  gap: 10px;
+}
+#tournaments-screen .at-faction-block h3 {
+  margin: 0;
+}
+#tournaments-screen .at-faction-note {
+  margin: 0;
+  font-size: 13px;
+  opacity: 0.8;
+}
+#tournaments-screen .at-faction-players {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 8px;
+}
+#tournaments-screen .at-faction-players summary {
+  display: grid;
+  grid-template-columns: 28px minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  padding: 8px;
+  border-radius: 10px;
+  min-height: 44px;
+}
+#tournaments-screen .at-faction-player-name {
+  display: grid;
+  min-width: 0;
+}
+#tournaments-screen .at-faction-player-name small {
+  opacity: 0.75;
+}
+#tournaments-screen .at-faction-player-score {
+  font-variant-numeric: tabular-nums;
+  font-weight: 650;
+}
+#tournaments-screen .at-faction-rosters {
+  list-style: none;
+  margin: 4px 0 8px;
+  padding: 0 0 0 38px;
+  display: grid;
+  gap: 8px;
+}
+#tournaments-screen .at-faction-rosters > li {
+  border-left: 2px solid var(--border, #2a3444);
+  padding-left: 10px;
+}
+#tournaments-screen .at-faction-roster-head {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  justify-content: space-between;
+}
+#tournaments-screen .at-faction-roster-result {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  font-size: 13px;
+  opacity: 0.85;
+  font-variant-numeric: tabular-nums;
+}
+#tournaments-screen .at-faction-roster-characters {
+  margin: 4px 0 0;
+  font-size: 13px;
+  opacity: 0.8;
+}
+@media (max-width: 700px) {
+  #tournaments-screen .at-faction-layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  #tournaments-screen .at-faction-panel {
+    position: static;
+    max-height: 320px;
+  }
+  #tournaments-screen .at-faction-rosters {
+    padding-left: 12px;
+  }
+}

@@ -377,6 +377,11 @@ export async function initialize() {
       ].sort((a, b) => a.localeCompare(b)),
     });
     tournaments.configure(archive, AtlasCore, CollectionCore);
+    // Leadership is chosen per game and collected separately, so the archive is
+    // usable before it exists and the tab says so when it does not.
+    json("data/leaderships.json", { cache: "no-cache" })
+      .then((rows) => tournaments.loadLeaderships(rows))
+      .catch(() => tournaments.loadLeaderships(null));
     purchases.configureArchive(archive, CollectionCore.availability);
     cardViews.configure({
       layout: window.MCP_CARD_LAYOUT,

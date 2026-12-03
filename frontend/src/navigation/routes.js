@@ -197,6 +197,13 @@ export function createRoutes(s) {
       put("roster-country", t.rosterCountry);
       put("player-limit", t.playerLimit, 60);
       put("affiliation-sort", t.affiliationSort, "points");
+      put("view", t.view, "characters");
+      if (t.view === "affiliations") {
+        put("faction", t.affiliation);
+        put("faction-cohort", t.affiliationPercentile);
+        put("faction-leadership", t.affiliationLeadership);
+        put("faction-sort", t.affiliationTableSort, "points");
+      }
       put("dialog", t.dialog);
     }
     if (ui.screen === "battle" && b.current && b.view !== "home") {

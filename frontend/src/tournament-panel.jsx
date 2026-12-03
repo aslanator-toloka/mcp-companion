@@ -11,6 +11,10 @@ import {
 } from "./tournaments.jsx";
 import { CharacterRatingPanel } from "./character-rating.jsx";
 import { useDialogBackdrop } from "./dialog-backdrop.js";
+import {
+  AffiliationWorkspace,
+  TournamentViewTabs,
+} from "./tournament-affiliations.jsx";
 function ArchiveDialog({ openState, children, ...props }) {
   const ref = useRef(null);
   const backdrop = useDialogBackdrop(() => t.closeDialog());
@@ -843,7 +847,12 @@ export const TournamentPanel = observer(function TournamentPanel() {
         <ArchiveFilters />
         <RatingDisclosure />
       </div>
-      <ArchiveSection4 />
+      <TournamentViewTabs />
+      {t.view === "affiliations" ? (
+        <AffiliationWorkspace />
+      ) : (
+        <ArchiveSection4 />
+      )}
       <ArchiveSection5 />
       <ArchiveSection6 />
       <ArchiveSection7 />{" "}

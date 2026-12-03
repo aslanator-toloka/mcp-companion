@@ -18,6 +18,13 @@ export class TournamentStore {
   playerMode = false;
   affiliations = observable.set();
   affiliationSort = "points";
+  view = "characters";
+  affiliation = "";
+  affiliationPercentile = "";
+  affiliationLeadership = "";
+  affiliationTableSort = "points";
+  leadershipUsage = null;
+  leadershipStatus = "idle";
   characterQuery = "";
   characterSort = "points";
   onlyUsed = false;
@@ -55,6 +62,7 @@ export class TournamentStore {
         core: false,
         collectionCore: false,
         geography: false,
+        leadershipUsage: observableRef,
         rating: observableRef,
         ratingClient: false,
         ratingCache: false,
@@ -110,6 +118,62 @@ export class TournamentStore {
     return this.data
       ? this.core.affiliationList(this.scopedIndex, this.affiliationSort)
       : [];
+  }
+  get affiliationCohort() {
+    return this.affiliationPercentile
+      ? Number(this.affiliationPercentile) / 100
+      : null;
+  }
+  get affiliationTableRows() {
+    return this.data
+      ? this.core.affiliationTable(this.data, this.scopedIndex, {
+          sort: this.affiliationTableSort,
+          minPercentile: this.affiliationCohort,
+          leadershipUsage: this.leadershipUsage,
+        })
+      : [];
+  }
+  get activeAffiliation() {
+    const rows = this.affiliationTableRows;
+    if (!rows.length) return "";
+    return rows.some((r) => r.name === this.affiliation)
+      ? this.affiliation
+      : rows[0].name;
+  }
+  get affiliationProfile() {
+    const name = this.activeAffiliation;
+    return name
+      ? this.core.affiliationProfile(this.data, this.scopedIndex, name, {
+          topPlayers: 10,
+          minPercentile: this.affiliationCohort,
+          leadershipUsage: this.leadershipUsage,
+          leadership: this.affiliationLeadership,
+        })
+      : null;
+  }
+  get leadershipOptions() {
+    // Options come from the faction without its own leadership filter applied,
+    // so choosing one never empties the list it was chosen from.
+    const name = this.activeAffiliation;
+    if (!name || !this.leadershipUsage) return [];
+    return this.core
+      .affiliationProfile(this.data, this.scopedIndex, name, {
+        topPlayers: 0,
+        minPercentile: this.affiliationCohort,
+        leadershipUsage: this.leadershipUsage,
+      })
+      .leaderships.filter((l) => l.leadership);
+  }
+  loadLeaderships(rows) {
+    if (!rows) {
+      this.leadershipStatus = "missing";
+      return;
+    }
+    const usage = new Map();
+    for (const row of rows)
+      usage.set(`${row.eventId}:${row.playerId}`, row.leaderships);
+    this.leadershipUsage = usage;
+    this.leadershipStatus = "ready";
   }
   get scopedCharacters() {
     return this.data
@@ -508,6 +572,16 @@ export class TournamentStore {
         ? id
         : this.core.characterList(this.data)[0].id;
     this.limit = 20;
+    this.view =
+      params.get("view") === "affiliations" ? "affiliations" : "characters";
+    this.affiliation = params.get("faction") || "";
+    this.affiliationPercentile = ["25", "50", "75", "90", "95"].includes(
+      params.get("faction-cohort"),
+    )
+      ? params.get("faction-cohort")
+      : "";
+    this.affiliationLeadership = params.get("faction-leadership") || "";
+    this.affiliationTableSort = params.get("faction-sort") || "points";
   }
   async share() {
     try {

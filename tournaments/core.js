@@ -92,6 +92,115 @@
         sort==='average'?((b.average??-Infinity)-(a.average??-Infinity)||a.name.localeCompare(b.name)):
         (b.points-a.points||a.name.localeCompare(b.name)));
   }
+  const percentileProbs=[.25,.5,.75,.9,.95];
+  // Player strength is shrunk towards zero, which is roughly a even record in
+  // this scoring, by this many prior appearances. Three keeps a sustained
+  // record above a single lucky result while scaling every player with ten or
+  // more appearances by about the same factor, so it does not reorder them.
+  const ratingPrior=3;
+  function percentileAt(sorted,p){
+    if(!sorted.length)return null;
+    const i=(sorted.length-1)*p,low=Math.floor(i),high=Math.ceil(i);
+    return low===high?sorted[low]:sorted[low]+(sorted[high]-sorted[low])*(i-low);
+  }
+  function percentileSummary(values,probs=percentileProbs){
+    const sorted=values.filter(Number.isFinite).slice().sort((a,b)=>a-b);
+    return Object.fromEntries(probs.map(p=>['p'+Math.round(p*100),percentileAt(sorted,p)]));
+  }
+  // One row per performance: roster variants of the same appearance repeat the
+  // record, place and field, so counting them would multiply a single result.
+  function performanceRows(rows){
+    const seen=new Map();
+    rows.forEach(r=>{const key=r.eventId+':'+r.playerId;if(!seen.has(key))seen.set(key,r);});
+    return [...seen.values()];
+  }
+  function record(rows){
+    return performanceRows(rows).reduce((a,r)=>({
+      wins:a.wins+(r.wins||0),losses:a.losses+(r.losses||0),draws:a.draws+(r.draws||0)}),
+      {wins:0,losses:0,draws:0});
+  }
+  // A player's strength is shrunk towards zero so a single lucky result cannot
+  // top the table; see ratingPrior.
+  function playerRatings(index,rows,prior=ratingPrior){
+    const byPlayer=new Map();
+    rows.forEach(r=>{const id=String(r.playerId);if(!byPlayer.has(id))byPlayer.set(id,[]);byPlayer.get(id).push(r);});
+    return [...byPlayer].map(([id,own])=>{
+      const summary=scoreSummary(own,0),geo=index.playerMetadata.get(id);
+      const latest=own.reduce((a,b)=>b.date>a.date?b:a);
+      return {id,name:latest.player,countryCode:geo?.countryCode||null,country:geo?.country||null,
+        rosters:own.length,results:summary.scoredResults,appearances:performanceRows(own).length,
+        points:summary.points,weight:summary.weight,
+        rating:summary.weight?summary.points/(summary.weight+prior):0,
+        raw:summary.weight?summary.points/summary.weight:0,
+        ...record(own)};
+    }).sort((a,b)=>b.rating-a.rating||b.points-a.points||a.name.localeCompare(b.name));
+  }
+  // A roster tagged with several affiliations plays individual games under one
+  // of them, and the games panel records which. Only games played as this
+  // affiliation are counted, so a shared roster does not lend its other
+  // faction's games to this one.
+  function leadershipRows(rows,usage,faction=null){
+    if(!usage)return [];
+    const totals=new Map();
+    performanceRows(rows).forEach(r=>{
+      (usage.get(r.eventId+':'+r.playerId)||[]).forEach(use=>{
+        if(faction!==null&&use.faction!==faction)return;
+        const key=(use.leadership||'')+'|'+(use.faction||'');
+        if(!totals.has(key))totals.set(key,{leadership:use.leadership,faction:use.faction,
+          games:0,wins:0,losses:0,draws:0,vpFor:0,vpAgainst:0,players:new Set(),events:new Set()});
+        const row=totals.get(key);
+        row.games+=use.games;row.wins+=use.wins;row.losses+=use.losses;row.draws+=use.draws;
+        row.vpFor+=use.vpFor||0;row.vpAgainst+=use.vpAgainst||0;
+        row.players.add(String(r.playerId));row.events.add(r.eventId);
+      });
+    });
+    return [...totals.values()].map(row=>({...row,players:row.players.size,events:row.events.size,
+      winRate:row.games?row.wins/row.games*100:0,
+      vpMargin:row.games?(row.vpFor-row.vpAgainst)/row.games:0}))
+      .sort((a,b)=>b.games-a.games||String(a.leadership||'').localeCompare(String(b.leadership||'')));
+  }
+  function affiliationProfile(data,index,name,options={}){
+    const {topPlayers=10,minPercentile=null,leadershipUsage=null,leadership='',prior=ratingPrior}=options;
+    let rows=affiliationRows(index.rosters,[name]);
+    const allRatings=playerRatings(index,rows,prior);
+    let threshold=null,cohort=null;
+    if(minPercentile!==null&&allRatings.length){
+      threshold=percentileAt(allRatings.map(p=>p.rating).slice().sort((a,b)=>a-b),minPercentile);
+      cohort=new Set(allRatings.filter(p=>p.rating>=threshold).map(p=>p.id));
+      rows=rows.filter(r=>cohort.has(String(r.playerId)));
+    }
+    if(leadership&&leadershipUsage)
+      rows=rows.filter(r=>(leadershipUsage.get(r.eventId+':'+r.playerId)||[])
+        .some(use=>(use.leadership||'')===leadership&&use.faction===name));
+    const ratings=minPercentile===null&&!leadership?allRatings:playerRatings(index,rows,prior);
+    const results=performanceRows(rows),totals=record(rows);
+    const games=totals.wins+totals.losses+totals.draws;
+    return {name,rosters:rows.length,results:results.length,
+      players:new Set(rows.map(r=>String(r.playerId))).size,
+      events:new Set(rows.map(r=>r.eventId)).size,
+      ...totals,games,winRate:games?totals.wins/games*100:0,
+      ...scoreSummary(rows),
+      playerPercentiles:percentileSummary(allRatings.map(p=>p.rating)),
+      cohortThreshold:threshold,cohortPlayers:cohort?cohort.size:allRatings.length,
+      topPlayers:ratings.slice(0,topPlayers).map(p=>({...p,
+        rosters:rows.filter(r=>String(r.playerId)===p.id)
+          .slice().sort((a,b)=>b.date.localeCompare(a.date)||a.id.localeCompare(b.id))})),
+      leaderships:leadershipRows(rows,leadershipUsage,name)};
+  }
+  function affiliationTable(data,index,options={}){
+    const {sort='points',minPercentile=null,leadershipUsage=null}=options;
+    const names=[...new Set(index.rosters.flatMap(r=>r.affiliations))];
+    const total=performanceRows(index.rosters).length;
+    return names.map(name=>{
+      const profile=affiliationProfile(data,index,name,{...options,topPlayers:0,leadershipUsage});
+      return {...profile,share:total?profile.results/total*100:0};
+    }).sort((a,b)=>sort==='name'?a.name.localeCompare(b.name):
+      sort==='results'?(b.results-a.results||a.name.localeCompare(b.name)):
+      sort==='winRate'?(b.winRate-a.winRate||a.name.localeCompare(b.name)):
+      sort==='average'?((b.average??-Infinity)-(a.average??-Infinity)||a.name.localeCompare(b.name)):
+      sort==='p90'?((b.playerPercentiles.p90??-Infinity)-(a.playerPercentiles.p90??-Infinity)||a.name.localeCompare(b.name)):
+      (b.points-a.points||a.name.localeCompare(b.name)));
+  }
   function characterList(data,query='',onlyUsed=false,sort='points'){
     const q=normalize(query);
     return data.characters.filter(c=>(!onlyUsed||c.count>0)&&(!q||normalize(c.name+' '+c.alterEgo+' '+c.id).includes(q)))
@@ -115,6 +224,6 @@
       share:total?rows.length/total*100:0,...scoreSummary(rows),
       peers:[...peers].sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0])).slice(0,4)};
   }
-  const api={normalize,createIndex,characterList,rosterList,statistics,affiliationRows,scopeRows,scoreSummary,scopedCharacters,affiliationList,playerStats,playerList,playerMinAppearances,scoring,performanceScore,scoreData};
+  const api={normalize,createIndex,characterList,ratingPrior,percentileProbs,percentileAt,percentileSummary,performanceRows,record,playerRatings,leadershipRows,affiliationProfile,affiliationTable,rosterList,statistics,affiliationRows,scopeRows,scoreSummary,scopedCharacters,affiliationList,playerStats,playerList,playerMinAppearances,scoring,performanceScore,scoreData};
   if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.AtlasCore=api;
 })(typeof window==='undefined'?globalThis:window);
