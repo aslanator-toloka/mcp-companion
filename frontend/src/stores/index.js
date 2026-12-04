@@ -11,6 +11,7 @@ import { MapStore } from "./map.js";
 import { UIStore } from "./ui.js";
 import { PhotoImportStore } from "../photo-import/store.js";
 import { AlbumStore } from "./album.js";
+import { ReleaseStore } from "./releases.js";
 configure({ enforceActions: "always" });
 export const library = new LibraryStore();
 export const catalog = new CatalogStore(library);
@@ -36,6 +37,7 @@ export const photoImport = new PhotoImportStore({
 });
 export const map = new MapStore(battle, catalog, ui);
 export const album = new AlbumStore(library, purchases, rosters, catalog);
+export const releases = new ReleaseStore();
 export const actions = new Proxy(
   {},
   {
@@ -57,5 +59,6 @@ window.MCPStores = {
   photoImport,
   map,
   album,
+  releases,
   ui,
 };

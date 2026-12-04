@@ -13,6 +13,7 @@ import { PeerModal } from "./peer.jsx";
 import { PhotoImportModal } from "./photo-import/dialog.jsx";
 import { GameCardModal, ConditionModal, RuleReferenceModal } from "./cards.jsx";
 import { TournamentPanel } from "./tournament-panel.jsx";
+import { ReleasesWorkspace } from "./releases.jsx";
 import {
   RosterWorkspace,
   RosterPickerModal,
@@ -104,6 +105,9 @@ export const StaticShell = memo(function StaticShell() {
           </Screen>
           <Screen name="album" id="album-screen">
             <AlbumWorkspace />
+          </Screen>
+          <Screen name="releases" id="releases-screen">
+            <ReleasesWorkspace />
           </Screen>
         </main>
       </div>

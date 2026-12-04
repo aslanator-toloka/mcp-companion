@@ -30,6 +30,7 @@ import {
   ui,
   photoImport,
   album,
+  releases,
 } from "./stores/index.js";
 const KEY = "mcp-companion-catalog-v1";
 let navigation;
@@ -376,6 +377,11 @@ export async function initialize() {
         ...new Set(archive.rosters.flatMap((r) => r.affiliations)),
       ].sort((a, b) => a.localeCompare(b)),
     });
+    // Release dates are their own small dataset; the screen is usable without
+    // the tournament archive and says so if it cannot be read.
+    json("data/releases.json", { cache: "no-cache" })
+      .then((rows) => releases.load(rows))
+      .catch((error) => releases.fail(error.message));
     tournaments.configure(archive, AtlasCore, CollectionCore);
     // Leadership is chosen per game and collected separately, so the archive is
     // usable before it exists and the tab says so when it does not.
@@ -429,6 +435,7 @@ export async function initialize() {
       peer,
       map,
       album,
+      releases,
       ui,
     });
     navigation = new BrowserNavigation({ window, ...routes });

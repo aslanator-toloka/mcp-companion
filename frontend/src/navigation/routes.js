@@ -108,6 +108,11 @@ export function createRoutes(s) {
       put("tab", purchases.tab, "wishlist");
       put("q", purchases.query);
     }
+    if (ui.screen === "releases") {
+      put("release-affiliation", s.releases.affiliation);
+      put("release-q", s.releases.query);
+      put("release-view", s.releases.view, "boxes");
+    }
     if (ui.screen === "album") {
       put("page", s.album.page, 1);
       put("q", s.album.query);
@@ -324,6 +329,7 @@ export function createRoutes(s) {
                 "game",
                 "purchases",
                 "album",
+                "releases",
                 "calculator",
               ],
               "tournaments",
@@ -358,6 +364,7 @@ export function createRoutes(s) {
         );
         purchases.setQuery(p.get("q") || "");
       }
+      if (screen === "releases") s.releases.applyRoute(p);
       if (screen === "album") {
         s.album.setPage(p.get("page"));
         s.album.setQuery(p.get("q") || "");

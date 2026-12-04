@@ -1,0 +1,6286 @@
+{
+ "source": "https://www.jarvis-protocol.com/api/",
+ "fetchedAt": "2026-12-04T13:20:17.629Z",
+ "boxes": [
+  {
+   "code": "MCP25",
+   "name": "Hulkling, Speed & Wiccan",
+   "type": "character_pack",
+   "releaseDate": "2027-01-29",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-hulking-speed-wiccan",
+   "characters": [
+    "hulkling",
+    "speed",
+    "wiccan"
+   ]
+  },
+  {
+   "code": "MCP28",
+   "name": "Nefarious Lawbreakers",
+   "type": "character_pack",
+   "releaseDate": "2027-01-08",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-nefarious-lawbreakers",
+   "characters": [
+    "abomination",
+    "modok-scientist-supreme",
+    "the-wrecking-crew"
+   ]
+  },
+  {
+   "code": "MCP24",
+   "name": "Blackheart, Jack O‘Lantern & Orb",
+   "type": "character_pack",
+   "releaseDate": "2026-12-18",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/collections/crisis-protocol/products/marvel-crisis-protocol-blackheart-jack-olantern-orb",
+   "characters": [
+    "blackheart-son-of-mephisto",
+    "jack-o-lantern",
+    "the-orb"
+   ]
+  },
+  {
+   "code": "MCP23",
+   "name": "Thanos",
+   "type": "ultimate_encounter",
+   "releaseDate": "2026-11-13",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-thanos-ultimate-encounter",
+   "characters": [
+    "thanos-the-mad-titan"
+   ]
+  },
+  {
+   "code": "MCP17",
+   "name": "The Leader, Red Hulk & Sensational She-Hulk",
+   "type": "character_pack",
+   "releaseDate": "2026-11-13",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-leader-red-hulk-sensational-she-hulk",
+   "characters": [
+    "red-hulk",
+    "sensational-she-hulk",
+    "the-leader"
+   ]
+  },
+  {
+   "code": "MCP27",
+   "name": "Weapon X Program",
+   "type": "affiliation_pack",
+   "releaseDate": "2026-11-13",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-weapon-x-affiliation-pack",
+   "characters": [
+    "deadpool",
+    "logan-the-wolverine",
+    "maverick",
+    "sabretooth-apex-predator",
+    "weapon-x"
+   ]
+  },
+  {
+   "code": "MCP14",
+   "name": "X-Fiends & Foes",
+   "type": "character_pack",
+   "releaseDate": "2026-11-13",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/collections/coming-soon/products/marvel-crisis-protocol-x-fiends-foes-character-pack",
+   "characters": [
+    "juggernaut",
+    "mister-sinister",
+    "omega-red",
+    "shadow-king"
+   ]
+  },
+  {
+   "code": "MCP08",
+   "name": "Mirage, Havok, Jubilee & Multiple Man",
+   "type": "character_pack",
+   "releaseDate": "2026-10-30",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-mirage-havok-jubilee-multiple-man",
+   "characters": [
+    "havok",
+    "jubilee",
+    "mirage",
+    "multiple-man",
+    "multiple-man-duplicates-grunts"
+   ]
+  },
+  {
+   "code": "MCP05",
+   "name": "Captain America & The Avengers",
+   "type": "character_pack",
+   "releaseDate": "2026-10-23",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-captain-america-the-avengers-character-pack",
+   "characters": [
+    "ant-man",
+    "captain-america-sam-wilson",
+    "she-hulk",
+    "war-machine",
+    "wasp"
+   ]
+  },
+  {
+   "code": "MCP22",
+   "name": "Avengers Brains & Brawn",
+   "type": "character_pack",
+   "releaseDate": "2026-10-09",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-avengers-brains-brawn-character-pack",
+   "characters": [
+    "hulk",
+    "hulkbuster",
+    "vision",
+    "winter-soldier"
+   ]
+  },
+  {
+   "code": "MCP20",
+   "name": "Criminal Underworld",
+   "type": "character_pack",
+   "releaseDate": "2026-10-09",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-criminal-underworld",
+   "characters": [
+    "elektra",
+    "hand-ninjas-grunts",
+    "klaw",
+    "shadowland-daredevil"
+   ]
+  },
+  {
+   "code": "MCP07",
+   "name": "Onslaught",
+   "type": "character_pack",
+   "releaseDate": "2026-09-25",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-onslaught",
+   "characters": [
+    "onslaught"
+   ]
+  },
+  {
+   "code": "MCP15",
+   "name": "Members of the Brotherhood",
+   "type": "affiliation_pack",
+   "releaseDate": "2026-09-18",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/collections/crisis-protocol/products/marvel-crisis-protocol-members-of-the-brotherhood",
+   "characters": [
+    "pyro",
+    "quicksilver",
+    "scarlet-witch",
+    "the-blob"
+   ]
+  },
+  {
+   "code": "MCA01",
+   "name": "Night of the Goblin",
+   "type": "mcp_alliances",
+   "releaseDate": "2026-09-04",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-alliances-night-of-the-goblin",
+   "characters": []
+  },
+  {
+   "code": "CP187",
+   "name": "Cosmic Motherlode",
+   "type": "terrain_pack",
+   "releaseDate": "2026-08-28",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-cosmic-motherlode-terrain-pack",
+   "characters": []
+  },
+  {
+   "code": "MCP21",
+   "name": "Hard to Hit",
+   "type": "character_pack",
+   "releaseDate": "2026-08-21",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/collections/crisis-protocol/products/marvel-crisis-protocol-hard-to-hit",
+   "characters": [
+    "black-panther-chosen-of-bast",
+    "namor-the-submariner",
+    "shang-chi",
+    "silver-sable"
+   ]
+  },
+  {
+   "code": "MCP13",
+   "name": "Uncanny Telepaths & Telekinetics",
+   "type": "character_pack",
+   "releaseDate": "2026-08-21",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/collections/crisis-protocol/products/marvel-crisis-protocol-uncanny-telepaths-telekinetics",
+   "characters": [
+    "emma-frost",
+    "jean-grey",
+    "professor-x",
+    "psylocke"
+   ]
+  },
+  {
+   "code": "MCP19",
+   "name": "Winter Guard Affiliation Pack",
+   "type": "affiliation_pack",
+   "releaseDate": "2026-08-21",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-winter-guard",
+   "characters": [
+    "crimson-dynamo",
+    "darkstar",
+    "red-guardian",
+    "ursa-major"
+   ]
+  },
+  {
+   "code": "MCP64",
+   "name": "Asgardians Starter Set",
+   "type": "starter_pack",
+   "releaseDate": "2026-07-31",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-asgardians-starter-set",
+   "characters": [
+    "angela",
+    "enchantress",
+    "heimdall-the-all-seeing",
+    "lady-sif",
+    "loki-prince-of-lies",
+    "mighty-thor",
+    "skurge-the-executioner",
+    "thor-hero-of-midgard",
+    "valkyrie-and-elendil",
+    "warriors-three"
+   ]
+  },
+  {
+   "code": "MCP12",
+   "name": "Dark Dimension Incursion",
+   "type": "terrain_pack",
+   "releaseDate": "2026-07-24",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-dark-dimension-incursion-terrain-pack",
+   "characters": []
+  },
+  {
+   "code": "MCP11",
+   "name": "Dimensional Terror",
+   "type": "terrain_pack",
+   "releaseDate": "2026-07-24",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-dimensional-terror-terrain-pack",
+   "characters": []
+  },
+  {
+   "code": "MCP65",
+   "name": "Guardians of the Galaxy Starter Set",
+   "type": "starter_pack",
+   "releaseDate": "2026-07-24",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-guardians-of-the-galaxy-starter-set",
+   "characters": [
+    "cosmic-ghost-rider",
+    "drax-the-destroyer",
+    "gamora",
+    "groot",
+    "nebula",
+    "nova",
+    "rocket-raccoon",
+    "ronan-the-accuser",
+    "star-lord",
+    "yondu"
+   ]
+  },
+  {
+   "code": "CA23",
+   "name": "Operation: Zero Tolerance",
+   "type": "character_and_crisis_card_pack",
+   "releaseDate": "2026-06-12",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-operation-zero-tolerance-character-crisis-card-pack",
+   "characters": [
+    "prime-sentinel-1",
+    "prime-sentinel-2"
+   ]
+  },
+  {
+   "code": "MCP09",
+   "name": "Bastion, Nimrod & Omega Sentinel",
+   "type": "character_pack",
+   "releaseDate": "2026-05-22",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-bastion-nimrod-omega-sentinel",
+   "characters": [
+    "bastion",
+    "nimrod",
+    "omega-sentinel"
+   ]
+  },
+  {
+   "code": "MCP03",
+   "name": "S.H.I.E.L.D. Affiliation Pack",
+   "type": "affiliation_pack",
+   "releaseDate": "2026-05-22",
+   "approximateDate": null,
+   "shop": null,
+   "characters": [
+    "black-widow-agent-of-shield",
+    "hawkeye",
+    "nick-fury",
+    "shield-agents-grunts"
+   ]
+  },
+  {
+   "code": "CK51",
+   "name": "Mephisto Convention Exclusive",
+   "type": "character_pack",
+   "releaseDate": "2026-03-28",
+   "approximateDate": null,
+   "shop": null,
+   "characters": []
+  },
+  {
+   "code": "CP217",
+   "name": "Dormammu Ultimate Encounter",
+   "type": "ultimate_encounter",
+   "releaseDate": "2026-03-27",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-dormammu-ultimate-encounter",
+   "characters": [
+    "dormammu"
+   ]
+  },
+  {
+   "code": "CP154",
+   "name": "Iron Lad, Iron Monger, Kang the Conqueror & Rescue",
+   "type": "character_pack",
+   "releaseDate": "2026-03-06",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-iron-lad-iron-monger-kang-the-conqueror-rescue",
+   "characters": [
+    "iron-lad",
+    "iron-monger",
+    "kang-the-conqueror",
+    "rescue"
+   ]
+  },
+  {
+   "code": "CP236",
+   "name": "Sentinels Affiliation Pack",
+   "type": "affiliation_pack",
+   "releaseDate": "2026-02-27",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-sentinels-affiliation-pack",
+   "characters": [
+    "cassandra-nova",
+    "sentinel-mk4",
+    "sentinel-prime-mk4"
+   ]
+  },
+  {
+   "code": "CP191",
+   "name": "Adam Warlock, Moondragon & Quasar",
+   "type": "character_pack",
+   "releaseDate": "2026-02-13",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/collections/crisis-protocol/products/marvel-crisis-protocol-adam-warlock-moondragon-quasar",
+   "characters": [
+    "adam-warlock",
+    "moondragon",
+    "quasar"
+   ]
+  },
+  {
+   "code": "CP94",
+   "name": "Valkyrie and Elendil & Warriors Three",
+   "type": "character_pack",
+   "releaseDate": "2026-02-13",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-valkyrie-on-elendil-warriors-three",
+   "characters": [
+    "valkyrie-and-elendil",
+    "warriors-three"
+   ]
+  },
+  {
+   "code": "CP224",
+   "name": "X-Force Affiliation Pack",
+   "type": "affiliation_pack",
+   "releaseDate": "2026-02-13",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-x-force-affiliation-pack",
+   "characters": [
+    "cable",
+    "domino",
+    "honey-badger",
+    "x-23"
+   ]
+  },
+  {
+   "code": "CP218",
+   "name": "Inhumans Affiliation Pack",
+   "type": "affiliation_pack",
+   "releaseDate": "2026-01-23",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-inhumans-affiliation-pack",
+   "characters": [
+    "black-bolt",
+    "crystal",
+    "lockjaw",
+    "medusa"
+   ]
+  },
+  {
+   "code": "CP226",
+   "name": "Xavier's Students Affiliation Pack",
+   "type": "affiliation_pack",
+   "releaseDate": "2026-01-23",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-xavier-s-students-affiliation-pack",
+   "characters": [
+    "bishop",
+    "colossus",
+    "magik",
+    "nightcrawler"
+   ]
+  },
+  {
+   "code": "CP129",
+   "name": "Blue Marvel & Spectrum",
+   "type": "character_pack",
+   "releaseDate": "2026-01-09",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-blue-marvel-spectrum",
+   "characters": [
+    "blue-marvel",
+    "spectrum"
+   ]
+  },
+  {
+   "code": "CP272",
+   "name": "Spider-Foes Starter Pack",
+   "type": "starter_pack",
+   "releaseDate": "2025-12-05",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-spider-foes-starter-set",
+   "characters": [
+    "carnage",
+    "electro",
+    "green-goblin",
+    "kraven-the-hunter",
+    "lizard",
+    "mysterio",
+    "rhino",
+    "sand-construct-1-grunts",
+    "sand-construct-2-grunts",
+    "sandman",
+    "shocker",
+    "vulture"
+   ]
+  },
+  {
+   "code": "CP271",
+   "name": "X-Men Starter Pack",
+   "type": "starter_pack",
+   "releaseDate": "2025-12-05",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-x-men-starter-set",
+   "characters": [
+    "beast",
+    "cyclops",
+    "gambit",
+    "magneto",
+    "mystique",
+    "rogue",
+    "sabretooth",
+    "storm",
+    "toad",
+    "wolverine"
+   ]
+  },
+  {
+   "code": "CPE06",
+   "name": "NYC City Block Terrain Collection",
+   "type": "terrain_pack",
+   "releaseDate": "2025-10-31",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-nyc-city-block-terrain-collection",
+   "characters": []
+  },
+  {
+   "code": "CP168",
+   "name": "Echo, Ronin & Tigra",
+   "type": "character_pack",
+   "releaseDate": "2025-10-03",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-echo-ronin-tigra",
+   "characters": [
+    "echo",
+    "ronin",
+    "tigra"
+   ]
+  },
+  {
+   "code": "CP169",
+   "name": "Prowler, Spider-Man 2099 & Ultimate Spider-Man",
+   "type": "character_pack",
+   "releaseDate": "2025-10-03",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-prowler-spider-man-2099-ultimate-spider-man",
+   "characters": [
+    "prowler",
+    "spider-man-2099",
+    "ultimate-spider-man"
+   ]
+  },
+  {
+   "code": "CP170",
+   "name": "Silk, Spider-Man Noir & Spider-Ham",
+   "type": "character_pack",
+   "releaseDate": "2025-10-03",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-silk-spider-ham-spider-man-noir",
+   "characters": [
+    "silk",
+    "spider-ham",
+    "spider-man-noir"
+   ]
+  },
+  {
+   "code": "CP234",
+   "name": "Web-Swinging Heroes Affiliation Pack",
+   "type": "affiliation_pack",
+   "releaseDate": "2025-09-26",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-web-swinging-heroes",
+   "characters": [
+    "agent-venom",
+    "amazing-spider-man",
+    "black-cat",
+    "spider-woman"
+   ]
+  },
+  {
+   "code": "CP221",
+   "name": "Convocation Affiliation Pack",
+   "type": "affiliation_pack",
+   "releaseDate": "2025-09-05",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-convocation-affiliation-pack",
+   "characters": [
+    "ancient-one",
+    "baron-mordo",
+    "clea",
+    "doctor-strange-sorcerer-supreme"
+   ]
+  },
+  {
+   "code": "CP219",
+   "name": "Defenders Affiliation Pack",
+   "type": "affiliation_pack",
+   "releaseDate": "2025-08-22",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-defenders-affiliation-pack",
+   "characters": [
+    "daredevil",
+    "doctor-strange",
+    "iron-fist",
+    "luke-cage",
+    "wong"
+   ]
+  },
+  {
+   "code": "CP225",
+   "name": "Warriors of Asgard Affiliation Pack",
+   "type": "affiliation_pack",
+   "releaseDate": "2025-08-22",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-warriors-of-asgard-affiliation-pack",
+   "characters": [
+    "angela",
+    "enchantress",
+    "heimdall-the-all-seeing",
+    "skurge-the-executioner"
+   ]
+  },
+  {
+   "code": "CP214",
+   "name": "Criminal Syndicate Affiliation Pack",
+   "type": "affiliation_pack",
+   "releaseDate": "2025-07-18",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-criminal-syndicate-affiliation-pack",
+   "characters": [
+    "bullseye",
+    "hood",
+    "kingpin",
+    "modok"
+   ]
+  },
+  {
+   "code": "CP173",
+   "name": "Avalanche, Exodus & Lady Mastermind",
+   "type": "character_pack",
+   "releaseDate": "2025-06-13",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-avalanche-exodus-lady-mastermind",
+   "characters": [
+    "avalanche",
+    "exodus",
+    "lady-mastermind"
+   ]
+  },
+  {
+   "code": "CP83",
+   "name": "Phoenix & Phoenix Unleashed",
+   "type": "character_pack",
+   "releaseDate": "2025-06-13",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-phoenix-phoenix-unleashed",
+   "characters": [
+    "phoenix"
+   ]
+  },
+  {
+   "code": "CP220",
+   "name": "Midnight Sons Affiliation Pack",
+   "type": "affiliation_pack",
+   "releaseDate": "2025-05-02",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-midnight-sons-affiliation-pack",
+   "characters": [
+    "blade",
+    "doctor-voodoo",
+    "ghost-rider",
+    "moon-knight"
+   ]
+  },
+  {
+   "code": "CP269",
+   "name": "Dice Pack",
+   "type": "other",
+   "releaseDate": "2025-04-18",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-dice-pack-1",
+   "characters": []
+  },
+  {
+   "code": "CP222",
+   "name": "Guardians of the Galaxy Affiliation Pack",
+   "type": "affiliation_pack",
+   "releaseDate": "2025-03-28",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/collections/marvel/products/marvel-crisis-protocol-guardians-of-the-galaxy-affiliation-pack",
+   "characters": [
+    "cosmic-ghost-rider",
+    "groot",
+    "rocket-raccoon",
+    "star-lord"
+   ]
+  },
+  {
+   "code": "CP223",
+   "name": "The Galaxy‘s Deadliest",
+   "type": "character_pack",
+   "releaseDate": "2025-03-28",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/collections/marvel/products/marvel-crisis-protocol-the-galaxy-s-deadliest-character-pack",
+   "characters": [
+    "drax-the-destroyer",
+    "gamora",
+    "nebula",
+    "ronan-the-accuser"
+   ]
+  },
+  {
+   "code": "CP166",
+   "name": "Inhuman Royal Court",
+   "type": "character_pack",
+   "releaseDate": "2025-03-14",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-inhuman-royal-court",
+   "characters": [
+    "gorgon",
+    "karnak",
+    "king-black-bolt",
+    "maximus-the-mad"
+   ]
+  },
+  {
+   "code": "CA13",
+   "name": "War of Kings",
+   "type": "character_and_crisis_card_pack",
+   "releaseDate": "2025-03-14",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-war-of-kings-character-and-crisis-card-pack",
+   "characters": [
+    "gladiator"
+   ]
+  },
+  {
+   "code": "CP186",
+   "name": "Elsa Bloodstone & Man-Thing",
+   "type": "character_pack",
+   "releaseDate": "2025-01-31",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-elsa-bloodstone-man-thing",
+   "characters": [
+    "elsa-bloodstone",
+    "man-thing"
+   ]
+  },
+  {
+   "code": "CP126",
+   "name": "Nova & Yondu",
+   "type": "character_pack",
+   "releaseDate": "2025-01-31",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-yondu-nova",
+   "characters": [
+    "nova",
+    "yondu"
+   ]
+  },
+  {
+   "code": "CP162",
+   "name": "Abomination & Wrecking Crew",
+   "type": "character_pack",
+   "releaseDate": "2024-11-08",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/collections/crisis-protocol/products/marvel-crisis-protocol-abomination-wrecking-crew",
+   "characters": [
+    "abomination",
+    "the-wrecking-crew"
+   ]
+  },
+  {
+   "code": "CP66",
+   "name": "Mephisto",
+   "type": "character_pack",
+   "releaseDate": "2024-11-08",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-mephisto",
+   "characters": [
+    "mephisto-lord-of-temptation"
+   ]
+  },
+  {
+   "code": "CP245",
+   "name": "Monsters Unleashed Character Pack",
+   "type": "character_pack",
+   "releaseDate": "2024-11-01",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/collections/crisis-protocol/products/marvel-crisis-protocol-monsters-unleashed-character-pack",
+   "characters": [
+    "dracula",
+    "frankensteins-monster",
+    "nkantu-the-living-mummy",
+    "werewolf-by-night"
+   ]
+  },
+  {
+   "code": "CPE05",
+   "name": "Tomb of Dracula Terrain Pack",
+   "type": "terrain_pack",
+   "releaseDate": "2024-11-01",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/collections/crisis-protocol/products/marvel-crisis-protocol-tomb-of-dracula-terrain-pack",
+   "characters": []
+  },
+  {
+   "code": "CP152",
+   "name": "Angel & Archangel",
+   "type": "character_pack",
+   "releaseDate": "2024-09-27",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-angel-archangel",
+   "characters": [
+    "angel",
+    "archangel"
+   ]
+  },
+  {
+   "code": "CP107",
+   "name": "Apocalypse",
+   "type": "character_pack",
+   "releaseDate": "2024-09-27",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-apocalypse",
+   "characters": [
+    "apocalypse"
+   ]
+  },
+  {
+   "code": "CP185",
+   "name": "Dark Future Terrain Pack",
+   "type": "terrain_pack",
+   "releaseDate": "2024-09-27",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-dark-future-terrain-pack",
+   "characters": []
+  },
+  {
+   "code": "CP194",
+   "name": "Rejuvenation Chamber Ultimate Encounter",
+   "type": "terrain_pack",
+   "releaseDate": "2024-09-27",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-rejuvenation-chamber-ultimate-encounter",
+   "characters": []
+  },
+  {
+   "code": "CP110",
+   "name": "Shrine to En Sabah Nur Terrain Pack",
+   "type": "terrain_pack",
+   "releaseDate": "2024-09-27",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-shrine-to-en-sabah-nur-terrain-pack",
+   "characters": []
+  },
+  {
+   "code": "CP153",
+   "name": "Sunspot & Warlock",
+   "type": "character_pack",
+   "releaseDate": "2024-09-13",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/collections/crisis-protocol/products/marvel-crisis-protocol-sunspot-warlock",
+   "characters": [
+    "sunspot",
+    "warlock"
+   ]
+  },
+  {
+   "code": "CP109",
+   "name": "Weapon X & Maverick",
+   "type": "character_pack",
+   "releaseDate": "2024-09-13",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/collections/crisis-protocol/products/marvel-crisis-protocol-weapon-x-maverick",
+   "characters": [
+    "maverick",
+    "weapon-x"
+   ]
+  },
+  {
+   "code": "CP106",
+   "name": "Asgardian Shrine Terrain Pack",
+   "type": "terrain_pack",
+   "releaseDate": "2024-08-02",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-asgardian-shrine-terrain-pack",
+   "characters": []
+  },
+  {
+   "code": "CP95",
+   "name": "Battle for Asgard Terrain Pack",
+   "type": "terrain_pack",
+   "releaseDate": "2024-08-02",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-battle-for-asgard-terrain-pack",
+   "characters": []
+  },
+  {
+   "code": "CP91",
+   "name": "Mighty Thor, Lady Sif, Thor, Hero of Midgard & Loki, Prince of Lies",
+   "type": "character_pack",
+   "releaseDate": "2024-08-02",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-mighty-thor-lady-sif-thor-hero-of-midgard-loki-prince-of-lies",
+   "characters": [
+    "lady-sif",
+    "loki-prince-of-lies",
+    "mighty-thor",
+    "thor-hero-of-midgard"
+   ]
+  },
+  {
+   "code": "CP158",
+   "name": "Black Panther Chosen of Bast & Namor the Submariner",
+   "type": "character_pack",
+   "releaseDate": "2024-07-12",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-black-panther-chosen-of-bast-namor-the-sub-mariner",
+   "characters": [
+    "black-panther-chosen-of-bast",
+    "namor-the-submariner"
+   ]
+  },
+  {
+   "code": "CA14",
+   "name": "Mojo Ball Scenario Pack",
+   "type": "scenario_pack",
+   "releaseDate": "2024-07-12",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-mojo-ball-scenario-pack",
+   "characters": []
+  },
+  {
+   "code": "CP69",
+   "name": "Shang-Chi & Silver Sable",
+   "type": "character_pack",
+   "releaseDate": "2024-07-12",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-shang-chi-silver-sable",
+   "characters": [
+    "shang-chi",
+    "silver-sable"
+   ]
+  },
+  {
+   "code": "CP156",
+   "name": "Electro & Sandman & Shocker & Vulture",
+   "type": "character_pack",
+   "releaseDate": "2024-05-17",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-electro-sandman-shocker-vulture",
+   "characters": [
+    "electro",
+    "sand-construct-1-grunts",
+    "sand-construct-2-grunts",
+    "sandman",
+    "shocker",
+    "vulture"
+   ]
+  },
+  {
+   "code": "CP155",
+   "name": "Gwenom & Scarlet-Spider",
+   "type": "character_pack",
+   "releaseDate": "2024-05-17",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-gwenom-scarlet-spider",
+   "characters": [
+    "gwenom",
+    "scarlet-spider"
+   ]
+  },
+  {
+   "code": "CP141",
+   "name": "Avengers Affiliation Pack",
+   "type": "affiliation_pack",
+   "releaseDate": "2024-05-10",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-avengers-affiliation-pack",
+   "characters": [
+    "black-widow",
+    "captain-america",
+    "captain-marvel",
+    "iron-man"
+   ]
+  },
+  {
+   "code": "CP142",
+   "name": "Cabal Affiliation Pack",
+   "type": "affiliation_pack",
+   "releaseDate": "2024-05-10",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-cabal-affiliation-pack",
+   "characters": [
+    "baron-zemo",
+    "crossbones",
+    "red-skull",
+    "ultron"
+   ]
+  },
+  {
+   "code": "CP148",
+   "name": "Spider-Foes Affiliation Pack",
+   "type": "affiliation_pack",
+   "releaseDate": "2024-05-10",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-spider-foes-affiliation-pack",
+   "characters": [
+    "doctor-octopus",
+    "green-goblin",
+    "kraven-the-hunter",
+    "lizard"
+   ]
+  },
+  {
+   "code": "CP112",
+   "name": "Bishop & Nightcrawler",
+   "type": "character_pack",
+   "releaseDate": "2024-03-01",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-bishop-nightcrawler",
+   "characters": [
+    "bishop",
+    "nightcrawler"
+   ]
+  },
+  {
+   "code": "CP96",
+   "name": "Iceman & Shadowcat",
+   "type": "character_pack",
+   "releaseDate": "2024-03-01",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-iceman-shadowcat",
+   "characters": [
+    "iceman",
+    "shadowcat"
+   ]
+  },
+  {
+   "code": "CP151",
+   "name": "Professor X & Shadow King",
+   "type": "character_pack",
+   "releaseDate": "2024-03-01",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-professor-x-shadow-king",
+   "characters": [
+    "professor-x",
+    "shadow-king"
+   ]
+  },
+  {
+   "code": "CP180",
+   "name": "Icons of Bast Terrain Pack",
+   "type": "terrain_pack",
+   "releaseDate": "2024-02-09",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-icons-of-bast-terrain-pack",
+   "characters": []
+  },
+  {
+   "code": "CP59",
+   "name": "Kingdom of Wakanda Terrain Pack",
+   "type": "terrain_pack",
+   "releaseDate": "2024-02-09",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-kingdom-of-wakanda-terrain-pack",
+   "characters": []
+  },
+  {
+   "code": "CPE04",
+   "name": "Rival Panels: Battle for the Throne",
+   "type": "character_pack",
+   "releaseDate": "2024-02-02",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-rival-panels-battle-for-the-throne",
+   "characters": [
+    "killmonger-usurper",
+    "king-tchalla"
+   ]
+  },
+  {
+   "code": "CA09",
+   "name": "2023 Crisis Pack",
+   "type": "card_pack",
+   "releaseDate": "2023-10-13",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-crisis-card-pack-2023",
+   "characters": []
+  },
+  {
+   "code": "CP143",
+   "name": "Earth's Mightiest Core Set",
+   "type": "other",
+   "releaseDate": "2023-10-13",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-earths-mightiest-core-set",
+   "characters": [
+    "baron-helmut-zemo",
+    "captain-america-first-avenger",
+    "captain-marvel-cosmic-avenger",
+    "crossbones-merciless-merc",
+    "doc-ock-sinister-scientist",
+    "invincible-iron-man",
+    "red-skull-master-of-the-world",
+    "spectacular-spider-man",
+    "the-black-widow",
+    "ultron-drones-grunts",
+    "ultron-metal-tyrant",
+    "winter-soldier-operative"
+   ]
+  },
+  {
+   "code": "CA11",
+   "name": "Movement & Range Tool Pack",
+   "type": "other",
+   "releaseDate": "2023-10-13",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-movement-range-tool-pack-1",
+   "characters": []
+  },
+  {
+   "code": "CP90",
+   "name": "Cosmic Ghost Rider",
+   "type": "character_pack",
+   "releaseDate": "2023-07-14",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-cosmic-ghost-rider",
+   "characters": [
+    "cosmic-ghost-rider"
+   ]
+  },
+  {
+   "code": "CP116",
+   "name": "Klaw & M‘Baku",
+   "type": "character_pack",
+   "releaseDate": "2023-07-14",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-klaw-mbaku",
+   "characters": [
+    "klaw",
+    "mbaku"
+   ]
+  },
+  {
+   "code": "CP137",
+   "name": "Squirrel Girl & Gwenpool",
+   "type": "character_pack",
+   "releaseDate": "2023-05-12",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-squirrel-girl-gwenpool",
+   "characters": [
+    "gwenpool",
+    "squirrel-girl"
+   ]
+  },
+  {
+   "code": "CP145",
+   "name": "M.O.D.O.K. Scientist Supreme",
+   "type": "character_pack",
+   "releaseDate": "2023-04-14",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-m-o-d-o-k-scientist-supreme",
+   "characters": [
+    "modok-scientist-supreme"
+   ]
+  },
+  {
+   "code": "CP144",
+   "name": "The Immortal Hulk",
+   "type": "character_pack",
+   "releaseDate": "2023-04-14",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-immortal-hulk",
+   "characters": [
+    "the-immortal-hulk"
+   ]
+  },
+  {
+   "code": "CP103",
+   "name": "Emma Frost & Psylocke",
+   "type": "character_pack",
+   "releaseDate": "2023-03-10",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-emma-frost-psylocke",
+   "characters": [
+    "emma-frost",
+    "psylocke"
+   ]
+  },
+  {
+   "code": "CP147",
+   "name": "Wakanda Affiliation Pack",
+   "type": "affiliation_pack",
+   "releaseDate": "2023-03-10",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-wakanda-affiliation-pack",
+   "characters": [
+    "black-panther",
+    "killmonger",
+    "okoye",
+    "shuri"
+   ]
+  },
+  {
+   "code": "CP100",
+   "name": "Agent Venom & Spider-Woman",
+   "type": "character_pack",
+   "releaseDate": "2023-02-10",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-agent-venom-spider-woman",
+   "characters": [
+    "agent-venom",
+    "spider-woman"
+   ]
+  },
+  {
+   "code": "CP130",
+   "name": "Beta Ray Bill & Ulik",
+   "type": "character_pack",
+   "releaseDate": "2023-02-10",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-beta-ray-bill-ulik",
+   "characters": [
+    "beta-ray-bill",
+    "ulik"
+   ]
+  },
+  {
+   "code": "CK18",
+   "name": "Just the Parker Luck Game Night Kit",
+   "type": "ultimate_encounter",
+   "releaseDate": "2023-02-10",
+   "approximateDate": null,
+   "shop": null,
+   "characters": []
+  },
+  {
+   "code": "CP178",
+   "name": "Hydra Power Station Terrain Pack",
+   "type": "terrain_pack",
+   "releaseDate": "2023-01-13",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-hydra-power-station-terrain-pack",
+   "characters": []
+  },
+  {
+   "code": "CP78",
+   "name": "Hydra Tank Terrain & Ultimate Encounter",
+   "type": "terrain_and_ultimate_encounter",
+   "releaseDate": "2023-01-13",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-hydra-tank-terrain-ultimate-encounter",
+   "characters": []
+  },
+  {
+   "code": "CP179",
+   "name": "Hydra Turret Terrain Pack",
+   "type": "terrain_pack",
+   "releaseDate": "2023-01-13",
+   "approximateDate": null,
+   "shop": null,
+   "characters": []
+  },
+  {
+   "code": "CP98",
+   "name": "Rhino",
+   "type": "character_pack",
+   "releaseDate": "2023-01-13",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-rhino",
+   "characters": [
+    "rhino"
+   ]
+  },
+  {
+   "code": "CP146",
+   "name": "Web Warriors Affiliation Pack",
+   "type": "affiliation_pack",
+   "releaseDate": "2023-01-13",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-web-warriors-affiliation-pack",
+   "characters": [
+    "ghost-spider",
+    "spider-man",
+    "spider-man-miles-morales",
+    "venom"
+   ]
+  },
+  {
+   "code": "CP140",
+   "name": "Brotherhood of Mutants Affiliation Pack",
+   "type": "affiliation_pack",
+   "releaseDate": "2022-12-09",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-brotherhood-of-mutants-affiliation-pack",
+   "characters": [
+    "magneto",
+    "mystique",
+    "sabretooth",
+    "toad"
+   ]
+  },
+  {
+   "code": "CPE03",
+   "name": "Rival Panels: Weapon X Program",
+   "type": "rival_panels",
+   "releaseDate": "2022-12-09",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-rivals-panels-weapon-x-program",
+   "characters": [
+    "logan-the-wolverine",
+    "sabretooth-apex-predator"
+   ]
+  },
+  {
+   "code": "CP82",
+   "name": "The Blob & Pyro",
+   "type": "character_pack",
+   "releaseDate": "2022-12-09",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-the-blob-pyro",
+   "characters": [
+    "pyro",
+    "the-blob"
+   ]
+  },
+  {
+   "code": "CP139",
+   "name": "Uncanny X-Men Affiliation Pack",
+   "type": "affiliation_pack",
+   "releaseDate": "2022-11-11",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-uncanny-x-men-affiliation-pack",
+   "characters": [
+    "beast",
+    "cyclops",
+    "storm",
+    "wolverine"
+   ]
+  },
+  {
+   "code": "CP74",
+   "name": "Red Skull & Hydra Troopers",
+   "type": "character_pack",
+   "releaseDate": "2022-10-14",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-red-skull-hydra-troops",
+   "characters": [
+    "hydra-troopers-grunts",
+    "red-skull-master-of-hydra"
+   ]
+  },
+  {
+   "code": "CP160",
+   "name": "Sentinel Prime MK4",
+   "type": "character_pack",
+   "releaseDate": "2022-10-14",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-sentinel-prime-mk4",
+   "characters": [
+    "sentinel-prime-mk4"
+   ]
+  },
+  {
+   "code": "CP51",
+   "name": "Sentinels MK4",
+   "type": "character_pack",
+   "releaseDate": "2022-10-14",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-sentinel-mk-iv",
+   "characters": [
+    "sentinel-mk4"
+   ]
+  },
+  {
+   "code": "CP76",
+   "name": "Baron Strucker & Arnim Zola",
+   "type": "character_pack",
+   "releaseDate": "2022-09-09",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-baron-strucker-arnim-zola",
+   "characters": [
+    "arnim-zola",
+    "baron-strucker"
+   ]
+  },
+  {
+   "code": "CP77",
+   "name": "Captain America & The Original Human Torch",
+   "type": "character_pack",
+   "releaseDate": "2022-09-09",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-captain-america-the-original-human-torch",
+   "characters": [
+    "steve-rogers-captain-america",
+    "the-original-human-torch"
+   ]
+  },
+  {
+   "code": "CP75",
+   "name": "Nick Fury, Sr & Howling Commandos",
+   "type": "character_pack",
+   "releaseDate": "2022-09-09",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-nick-fury-sr-howling-commandos",
+   "characters": [
+    "nick-fury-and-the-howling-commandos"
+   ]
+  },
+  {
+   "code": "CP88",
+   "name": "Crimson Dynamo & Darkstar",
+   "type": "character_pack",
+   "releaseDate": "2022-08-30",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-crimson-dynamo-dark-star-character-pack",
+   "characters": [
+    "crimson-dynamo",
+    "darkstar"
+   ]
+  },
+  {
+   "code": "CP89",
+   "name": "Ursa Major & Red Guardian",
+   "type": "character_pack",
+   "releaseDate": "2022-08-30",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-red-guardian-ursa-major",
+   "characters": [
+    "red-guardian",
+    "ursa-major"
+   ]
+  },
+  {
+   "code": "CP93",
+   "name": "Malekith",
+   "type": "character_pack",
+   "releaseDate": "2022-08-12",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-malekith",
+   "characters": [
+    "malekith-the-accursed"
+   ]
+  },
+  {
+   "code": "CP102",
+   "name": "Heimdall & Skurge",
+   "type": "character_pack",
+   "releaseDate": "2022-08-07",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-heimdall-skurge-character-pack",
+   "characters": [
+    "heimdall-the-all-seeing",
+    "skurge-the-executioner"
+   ]
+  },
+  {
+   "code": "CP22",
+   "name": "Cosmic Terrain Pack",
+   "type": "terrain_pack",
+   "releaseDate": "2022-07-17",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-cosmic-terrain-pack",
+   "characters": []
+  },
+  {
+   "code": "CP138",
+   "name": "Asgardians Affiliation Pack",
+   "type": "affiliation_pack",
+   "releaseDate": "2022-07-08",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-asgardians-affiliation-pack",
+   "characters": [
+    "hela-queen-of-hel",
+    "loki-god-of-mischief",
+    "thor-prince-of-asgard",
+    "valkyrie"
+   ]
+  },
+  {
+   "code": "CP44",
+   "name": "Crashed Sentinel Terrain Pack",
+   "type": "terrain_pack",
+   "releaseDate": "2022-06-29",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-crashed-sentinel-terrain-pack",
+   "characters": []
+  },
+  {
+   "code": "CK14",
+   "name": "Hel to Play Game Night Kit",
+   "type": "ultimate_encounter",
+   "releaseDate": "2022-06-17",
+   "approximateDate": null,
+   "shop": null,
+   "characters": []
+  },
+  {
+   "code": "CP159",
+   "name": "Black Order Affiliation Pack",
+   "type": "affiliation_pack",
+   "releaseDate": "2022-06-10",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-black-order-affiliation-pack",
+   "characters": [
+    "black-dwarf",
+    "corvus-glaive",
+    "ebony-maw",
+    "proxima-midnight"
+   ]
+  },
+  {
+   "code": "CA10",
+   "name": "Card Pack 2022",
+   "type": "card_pack",
+   "releaseDate": "2022-06-10",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-card-pack-2022",
+   "characters": []
+  },
+  {
+   "code": "CP81",
+   "name": "Black Swan & Supergiant",
+   "type": "character_pack",
+   "releaseDate": "2022-06-09",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-black-swan-supergiant",
+   "characters": [
+    "black-swan",
+    "supergiant"
+   ]
+  },
+  {
+   "code": "CP55",
+   "name": "Nick Fury & S.H.I.E.L.D. Agents",
+   "type": "character_pack",
+   "releaseDate": "2022-03-26",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-nick-fury-s-h-i-e-l-d-agents",
+   "characters": [
+    "nick-fury",
+    "shield-agents-grunts"
+   ]
+  },
+  {
+   "code": "CP79",
+   "name": "Shadowland Daredevil & Elektra",
+   "type": "character_pack",
+   "releaseDate": "2022-03-26",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-shadowland-daredevil-elektra",
+   "characters": [
+    "elektra",
+    "hand-ninjas-grunts",
+    "shadowland-daredevil"
+   ]
+  },
+  {
+   "code": "CP72",
+   "name": "Quinjet Terrain Pack",
+   "type": "terrain_pack",
+   "releaseDate": "2022-03-11",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-quinjet-terrain-pack",
+   "characters": []
+  },
+  {
+   "code": "CP57",
+   "name": "Colossus & Magik",
+   "type": "character_pack",
+   "releaseDate": "2022-02-11",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-colossus-magik",
+   "characters": [
+    "colossus",
+    "magik"
+   ]
+  },
+  {
+   "code": "CP56",
+   "name": "Juggernaut",
+   "type": "character_pack",
+   "releaseDate": "2022-02-11",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-juggernaut",
+   "characters": [
+    "juggernaut"
+   ]
+  },
+  {
+   "code": "CP60",
+   "name": "Rogue & Gambit",
+   "type": "character_pack",
+   "releaseDate": "2022-02-11",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-rogue-gambit",
+   "characters": [
+    "gambit",
+    "rogue"
+   ]
+  },
+  {
+   "code": "CK10",
+   "name": "Unstoppable Colossus Game Night Kit",
+   "type": "ultimate_encounter",
+   "releaseDate": "2022-02-11",
+   "approximateDate": null,
+   "shop": null,
+   "characters": []
+  },
+  {
+   "code": "CP71",
+   "name": "X-23 & Honey Badger",
+   "type": "character_pack",
+   "releaseDate": "2022-02-11",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-x-23-honey-badger",
+   "characters": [
+    "honey-badger",
+    "x-23"
+   ]
+  },
+  {
+   "code": "CP52",
+   "name": "Hulkbuster",
+   "type": "character_pack",
+   "releaseDate": "2022-01-15",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-hulkbuster",
+   "characters": [
+    "hulkbuster"
+   ]
+  },
+  {
+   "code": "CP62",
+   "name": "Ms. Marvel",
+   "type": "character_pack",
+   "releaseDate": "2022-01-15",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-ms-marvel",
+   "characters": [
+    "ms-marvel"
+   ]
+  },
+  {
+   "code": "CPE01",
+   "name": "Rival Panels: Spider-Man vs. Doctor Octopus",
+   "type": "character_pack",
+   "releaseDate": "2021-12-10",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-rival-panels-spider-man-vs-doctor-octopus",
+   "characters": []
+  },
+  {
+   "code": "CP68",
+   "name": "Sanctum Sanctorum Terrain Pack",
+   "type": "terrain_pack",
+   "releaseDate": "2021-12-10",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-sanctum-sanctorum-terrain-pack",
+   "characters": []
+  },
+  {
+   "code": "CK09",
+   "name": "Domain of the Dread Dormammu Organized Play Kit",
+   "type": "ultimate_encounter",
+   "releaseDate": "2021-11-12",
+   "approximateDate": null,
+   "shop": null,
+   "characters": []
+  },
+  {
+   "code": "CP36",
+   "name": "NYC Apartment Building Terrain Pack",
+   "type": "terrain_pack",
+   "releaseDate": "2021-11-10",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-nyc-apartment-building-terrain-pack",
+   "characters": []
+  },
+  {
+   "code": "CP48",
+   "name": "Blade & Moon Knight",
+   "type": "character_pack",
+   "releaseDate": "2021-09-09",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-blade-moon-knight",
+   "characters": [
+    "blade",
+    "moon-knight"
+   ]
+  },
+  {
+   "code": "CP67",
+   "name": "Doctor Strange & Clea",
+   "type": "character_pack",
+   "releaseDate": "2021-09-09",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-doctor-strange-clea",
+   "characters": [
+    "clea",
+    "doctor-strange-sorcerer-supreme"
+   ]
+  },
+  {
+   "code": "CP65",
+   "name": "Doctor Voodoo & Hood",
+   "type": "character_pack",
+   "releaseDate": "2021-09-09",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-doctor-voodoo-hood",
+   "characters": [
+    "doctor-voodoo",
+    "hood"
+   ]
+  },
+  {
+   "code": "CP33",
+   "name": "Dormammu",
+   "type": "ultimate_encounter",
+   "releaseDate": "2021-09-09",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-dormammu",
+   "characters": [
+    "dormammu"
+   ]
+  },
+  {
+   "code": "CP64",
+   "name": "Mordo & Ancient One",
+   "type": "character_pack",
+   "releaseDate": "2021-09-09",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-mordo-ancient-one",
+   "characters": [
+    "ancient-one",
+    "baron-mordo"
+   ]
+  },
+  {
+   "code": "CK07",
+   "name": "Separation Anxiety Organized Play Kit",
+   "type": "ultimate_encounter",
+   "releaseDate": "2021-07-23",
+   "approximateDate": null,
+   "shop": null,
+   "characters": []
+  },
+  {
+   "code": "CP38",
+   "name": "Captain America & War Machine",
+   "type": "character_pack",
+   "releaseDate": "2021-07-08",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-captain-america-war-machine",
+   "characters": [
+    "captain-america-sam-wilson",
+    "war-machine"
+   ]
+  },
+  {
+   "code": "CP53",
+   "name": "Jean Grey & Cassandra Nova",
+   "type": "character_pack",
+   "releaseDate": "2021-07-08",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-jean-grey-cassandra-nova",
+   "characters": [
+    "cassandra-nova",
+    "jean-grey"
+   ]
+  },
+  {
+   "code": "CP54",
+   "name": "Omega Red",
+   "type": "character_pack",
+   "releaseDate": "2021-07-08",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-omega-red",
+   "characters": [
+    "omega-red"
+   ]
+  },
+  {
+   "code": "CP37",
+   "name": "Amazing Spider-Man & Black Cat",
+   "type": "character_pack",
+   "releaseDate": "2021-06-24",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-amazing-spider-man-black-cat",
+   "characters": [
+    "amazing-spider-man",
+    "black-cat"
+   ]
+  },
+  {
+   "code": "CP58",
+   "name": "Lizard & Kraven",
+   "type": "character_pack",
+   "releaseDate": "2021-06-24",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-lizard-kraven",
+   "characters": [
+    "kraven-the-hunter",
+    "lizard"
+   ]
+  },
+  {
+   "code": "CP50",
+   "name": "Mysterio & Carnage",
+   "type": "character_pack",
+   "releaseDate": "2021-06-24",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-mysterio-carnage",
+   "characters": [
+    "carnage",
+    "mysterio"
+   ]
+  },
+  {
+   "code": "CK08",
+   "name": "Mutant Masterworks Organized Play Kit",
+   "type": "ultimate_encounter",
+   "releaseDate": "2021-06-11",
+   "approximateDate": null,
+   "shop": null,
+   "characters": []
+  },
+  {
+   "code": "CP47",
+   "name": "Cable & Domino",
+   "type": "character_pack",
+   "releaseDate": "2021-06-10",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-domino-cable",
+   "characters": [
+    "cable",
+    "domino"
+   ]
+  },
+  {
+   "code": "CP45",
+   "name": "Deadpool & Bob, Agent of Hydra",
+   "type": "character_pack",
+   "releaseDate": "2021-06-10",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-deadpool-bob-agent-of-hydra",
+   "characters": [
+    "bob-agent-of-hydra",
+    "deadpool"
+   ]
+  },
+  {
+   "code": "CP49",
+   "name": "Luke Cage & Iron Fist",
+   "type": "character_pack",
+   "releaseDate": "2021-06-10",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-luke-cage-iron-fist",
+   "characters": [
+    "iron-fist",
+    "luke-cage"
+   ]
+  },
+  {
+   "code": "CP46",
+   "name": "Mister Sinister",
+   "type": "character_pack",
+   "releaseDate": "2021-05-14",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-mr-sinister",
+   "characters": [
+    "mister-sinister"
+   ]
+  },
+  {
+   "code": "CP63",
+   "name": "Scarlet Witch & Quicksilver",
+   "type": "character_pack",
+   "releaseDate": "2021-05-06",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-scarlet-witch-quicksilver",
+   "characters": [
+    "quicksilver",
+    "scarlet-witch"
+   ]
+  },
+  {
+   "code": "CP61",
+   "name": "Sin & Viper",
+   "type": "character_pack",
+   "releaseDate": "2021-05-06",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-sin-viper",
+   "characters": [
+    "sin",
+    "viper"
+   ]
+  },
+  {
+   "code": "CK06",
+   "name": "Infinity War Organized Play Kit",
+   "type": "ultimate_encounter",
+   "releaseDate": "2021-03-12",
+   "approximateDate": null,
+   "shop": null,
+   "characters": []
+  },
+  {
+   "code": "CP34",
+   "name": "Black Bolt & Medusa",
+   "type": "character_pack",
+   "releaseDate": "2021-02-12",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-black-bolt-medusa",
+   "characters": [
+    "black-bolt",
+    "medusa"
+   ]
+  },
+  {
+   "code": "CP35",
+   "name": "Crystal & Lockjaw",
+   "type": "character_pack",
+   "releaseDate": "2021-02-12",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-crystal-lockjaw",
+   "characters": [
+    "crystal",
+    "lockjaw"
+   ]
+  },
+  {
+   "code": "CP28",
+   "name": "Angela & Enchantress",
+   "type": "character_pack",
+   "releaseDate": "2021-01-22",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-angela-enchantress",
+   "characters": [
+    "angela",
+    "enchantress"
+   ]
+  },
+  {
+   "code": "CP39",
+   "name": "She-Hulk",
+   "type": "character_pack",
+   "releaseDate": "2021-01-09",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-she-hulk",
+   "characters": [
+    "she-hulk"
+   ]
+  },
+  {
+   "code": "CP41",
+   "name": "Cyclops & Storm",
+   "type": "character_pack",
+   "releaseDate": "2020-11-13",
+   "approximateDate": null,
+   "shop": null,
+   "characters": [
+    "cyclops",
+    "storm"
+   ]
+  },
+  {
+   "code": "CP42",
+   "name": "Magneto & Toad",
+   "type": "character_pack",
+   "releaseDate": "2020-11-13",
+   "approximateDate": null,
+   "shop": null,
+   "characters": [
+    "magneto",
+    "toad"
+   ]
+  },
+  {
+   "code": "CP43",
+   "name": "Mystique & Beast",
+   "type": "character_pack",
+   "releaseDate": "2020-11-13",
+   "approximateDate": null,
+   "shop": null,
+   "characters": [
+    "beast",
+    "mystique"
+   ]
+  },
+  {
+   "code": "CP40",
+   "name": "Wolverine & Sabretooth",
+   "type": "character_pack",
+   "releaseDate": "2020-11-13",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-wolverine-sabertooth",
+   "characters": [
+    "sabretooth",
+    "wolverine"
+   ]
+  },
+  {
+   "code": "CP30",
+   "name": "Bullseye & Daredevil",
+   "type": "character_pack",
+   "releaseDate": "2020-10-23",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-bullseye-daredevil",
+   "characters": [
+    "bullseye",
+    "daredevil"
+   ]
+  },
+  {
+   "code": "CP29",
+   "name": "Kingpin",
+   "type": "character_pack",
+   "releaseDate": "2020-10-23",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-kingpin",
+   "characters": [
+    "kingpin"
+   ]
+  },
+  {
+   "code": "CP31",
+   "name": "NYC Construction Site Terrain Pack",
+   "type": "terrain_pack",
+   "releaseDate": "2020-10-09",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-nyc-construction-site-terrain-pack",
+   "characters": []
+  },
+  {
+   "code": "CK05",
+   "name": "Vibranium Heist Organized Play Kit",
+   "type": "ultimate_encounter",
+   "releaseDate": "2020-10-09",
+   "approximateDate": null,
+   "shop": null,
+   "characters": []
+  },
+  {
+   "code": "CP26",
+   "name": "Ant-Man & Wasp",
+   "type": "character_pack",
+   "releaseDate": "2020-09-12",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-ant-man-wasp",
+   "characters": [
+    "ant-man",
+    "wasp"
+   ]
+  },
+  {
+   "code": "CP27",
+   "name": "Ghost Rider",
+   "type": "character_pack",
+   "releaseDate": "2020-09-12",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-ghost-rider",
+   "characters": [
+    "ghost-rider"
+   ]
+  },
+  {
+   "code": "CP23",
+   "name": "Doctor Strange & Wong",
+   "type": "character_pack",
+   "releaseDate": "2020-09-11",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-doctor-strange-wong",
+   "characters": [
+    "doctor-strange",
+    "wong"
+   ]
+  },
+  {
+   "code": "CP32",
+   "name": "Punisher & Taskmaster",
+   "type": "character_pack",
+   "releaseDate": "2020-09-10",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-punisher-taskmaster",
+   "characters": [
+    "punisher",
+    "taskmaster"
+   ]
+  },
+  {
+   "code": "CP21",
+   "name": "Green Goblin",
+   "type": "character_pack",
+   "releaseDate": "2020-08-14",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-green-goblin",
+   "characters": [
+    "green-goblin"
+   ]
+  },
+  {
+   "code": "CP10",
+   "name": "Spider-Man & Ghost Spider",
+   "type": "character_pack",
+   "releaseDate": "2020-08-14",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-spider-man-ghost-spider",
+   "characters": [
+    "ghost-spider",
+    "spider-man-miles-morales"
+   ]
+  },
+  {
+   "code": "CP15",
+   "name": "Corvus Glaive & Proxima Midnight",
+   "type": "character_pack",
+   "releaseDate": "2020-08-01",
+   "approximateDate": null,
+   "shop": null,
+   "characters": [
+    "corvus-glaive",
+    "proxima-midnight"
+   ]
+  },
+  {
+   "code": "CP25",
+   "name": "Thanos",
+   "type": "character_pack",
+   "releaseDate": "2020-07-10",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-thanos",
+   "characters": [
+    "thanos-the-mad-titan"
+   ]
+  },
+  {
+   "code": "CP19",
+   "name": "Black Dwarf & Ebony Maw",
+   "type": "character_pack",
+   "releaseDate": "2020-06-29",
+   "approximateDate": null,
+   "shop": null,
+   "characters": [
+    "black-dwarf",
+    "ebony-maw"
+   ]
+  },
+  {
+   "code": "CP20",
+   "name": "Drax & Ronan the Accuser",
+   "type": "character_pack",
+   "releaseDate": "2020-06-11",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-drax-ronan-the-accuser",
+   "characters": [
+    "drax-the-destroyer",
+    "ronan-the-accuser"
+   ]
+  },
+  {
+   "code": "CP24",
+   "name": "Hawkeye & Black Widow Agent of S.H.I.E.L.D.",
+   "type": "character_pack",
+   "releaseDate": "2020-05-07",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-hawkeye-black-widow-agent-of-s-h-i-e-l-d",
+   "characters": [
+    "black-widow-agent-of-shield",
+    "hawkeye"
+   ]
+  },
+  {
+   "code": "CP16",
+   "name": "Gamora & Nebula",
+   "type": "character_pack",
+   "releaseDate": "2020-04-24",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-gamora-nebula",
+   "characters": [
+    "gamora",
+    "nebula"
+   ]
+  },
+  {
+   "code": "WEB02",
+   "name": "Ultimate Encounter: The Incredible Hulk",
+   "type": "ultimate_encounter",
+   "releaseDate": "2020-03-30",
+   "approximateDate": null,
+   "shop": null,
+   "characters": []
+  },
+  {
+   "code": "CP17",
+   "name": "Rocket & Groot",
+   "type": "character_pack",
+   "releaseDate": "2020-03-13",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-rocket-groot",
+   "characters": [
+    "groot",
+    "rocket-raccoon"
+   ]
+  },
+  {
+   "code": "CP18",
+   "name": "Star-Lord",
+   "type": "character_pack",
+   "releaseDate": "2020-03-13",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-star-lord",
+   "characters": [
+    "star-lord"
+   ]
+  },
+  {
+   "code": "CP13",
+   "name": "Vision & Winter Soldier",
+   "type": "character_pack",
+   "releaseDate": "2020-03-06",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-vision-winter-soldier",
+   "characters": [
+    "vision",
+    "winter-soldier"
+   ]
+  },
+  {
+   "code": "CP14",
+   "name": "NYC Commercial Truck Terrain Pack",
+   "type": "terrain_pack",
+   "releaseDate": "2020-02-14",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-nyc-commercial-truck-terrain-pack",
+   "characters": []
+  },
+  {
+   "code": "CP12",
+   "name": "Loki & Hela",
+   "type": "character_pack",
+   "releaseDate": "2020-01-31",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-loki-hela",
+   "characters": [
+    "hela-queen-of-hel",
+    "loki-god-of-mischief"
+   ]
+  },
+  {
+   "code": "CP11",
+   "name": "Thor & Valkyrie",
+   "type": "character_pack",
+   "releaseDate": "2020-01-31",
+   "approximateDate": null,
+   "shop": null,
+   "characters": [
+    "thor-prince-of-asgard",
+    "valkyrie"
+   ]
+  },
+  {
+   "code": "WEB01",
+   "name": "Ultimate Encounter: All Will Be Metal",
+   "type": "ultimate_encounter",
+   "releaseDate": "2019-12-19",
+   "approximateDate": null,
+   "shop": null,
+   "characters": []
+  },
+  {
+   "code": "CP07",
+   "name": "Black Panther & Killmonger",
+   "type": "character_pack",
+   "releaseDate": "2019-12-13",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-black-panther-killmonger",
+   "characters": [
+    "black-panther",
+    "killmonger"
+   ]
+  },
+  {
+   "code": "CP08",
+   "name": "Shuri & Okoye",
+   "type": "character_pack",
+   "releaseDate": "2019-12-13",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-shuri-okoye",
+   "characters": [
+    "okoye",
+    "shuri"
+   ]
+  },
+  {
+   "code": "CP09",
+   "name": "Venom",
+   "type": "character_pack",
+   "releaseDate": "2019-12-13",
+   "approximateDate": null,
+   "shop": null,
+   "characters": [
+    "venom"
+   ]
+  },
+  {
+   "code": "CP01",
+   "name": "Core Set",
+   "type": "other",
+   "releaseDate": "2019-11-15",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-miniatures-game-core-set",
+   "characters": [
+    "baron-zemo",
+    "black-widow",
+    "captain-america",
+    "captain-marvel",
+    "crossbones",
+    "doctor-octopus",
+    "iron-man",
+    "red-skull",
+    "spider-man",
+    "ultron"
+   ]
+  },
+  {
+   "code": "CP02",
+   "name": "Dice Pack",
+   "type": "other",
+   "releaseDate": "2019-11-15",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-dice-pack",
+   "characters": []
+  },
+  {
+   "code": "CP04",
+   "name": "Hulk",
+   "type": "character_pack",
+   "releaseDate": "2019-11-15",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-hulk",
+   "characters": [
+    "hulk"
+   ]
+  },
+  {
+   "code": "CP05",
+   "name": "M.O.D.O.K.",
+   "type": "character_pack",
+   "releaseDate": "2019-11-15",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-m-o-d-o-k",
+   "characters": [
+    "modok"
+   ]
+  },
+  {
+   "code": "CP03",
+   "name": "Movement & Range Tool Pack",
+   "type": "other",
+   "releaseDate": "2019-11-15",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-movement-range-tool-pack",
+   "characters": []
+  },
+  {
+   "code": "CP06",
+   "name": "NYC Terrain Pack",
+   "type": "terrain_pack",
+   "releaseDate": "2019-11-15",
+   "approximateDate": null,
+   "shop": "https://store.asmodee.com/products/marvel-crisis-protocol-nyc-terrain-pack",
+   "characters": []
+  },
+  {
+   "code": "MCP26",
+   "name": "America Chavez, Kate Bishop & Patriot",
+   "type": "character_pack",
+   "releaseDate": null,
+   "approximateDate": "2026",
+   "shop": null,
+   "characters": []
+  }
+ ],
+ "characters": [
+  {
+   "slug": "hulkling",
+   "name": "Hulkling",
+   "alterEgo": null,
+   "threat": null,
+   "affiliations": [
+    "Young Avengers"
+   ],
+   "releaseDate": "2027-01-29",
+   "approximateDate": null,
+   "boxes": [
+    "MCP25"
+   ]
+  },
+  {
+   "slug": "speed",
+   "name": "Speed",
+   "alterEgo": null,
+   "threat": null,
+   "affiliations": [
+    "Young Avengers"
+   ],
+   "releaseDate": "2027-01-29",
+   "approximateDate": null,
+   "boxes": [
+    "MCP25"
+   ]
+  },
+  {
+   "slug": "wiccan",
+   "name": "Wiccan",
+   "alterEgo": null,
+   "threat": null,
+   "affiliations": [
+    "Young Avengers"
+   ],
+   "releaseDate": "2027-01-29",
+   "approximateDate": null,
+   "boxes": [
+    "MCP25"
+   ]
+  },
+  {
+   "slug": "blackheart-son-of-mephisto",
+   "name": "Blackheart, Son of Mephisto",
+   "alterEgo": "Blackheart",
+   "threat": 5,
+   "affiliations": [
+    "Legion of the Lost"
+   ],
+   "releaseDate": "2026-12-18",
+   "approximateDate": null,
+   "boxes": [
+    "MCP24"
+   ]
+  },
+  {
+   "slug": "jack-o-lantern",
+   "name": "Jack O'Lantern",
+   "alterEgo": "Jack",
+   "threat": 3,
+   "affiliations": [
+    "Criminal Syndicate"
+   ],
+   "releaseDate": "2026-12-18",
+   "approximateDate": null,
+   "boxes": [
+    "MCP24"
+   ]
+  },
+  {
+   "slug": "the-orb",
+   "name": "The Orb",
+   "alterEgo": "Orb",
+   "threat": 3,
+   "affiliations": [
+    "Cabal",
+    "Criminal Syndicate"
+   ],
+   "releaseDate": "2026-12-18",
+   "approximateDate": null,
+   "boxes": [
+    "MCP24"
+   ]
+  },
+  {
+   "slug": "red-hulk",
+   "name": "Red Hulk",
+   "alterEgo": "Thaddeus Ross",
+   "threat": 5,
+   "affiliations": [
+    "Thunderbolts"
+   ],
+   "releaseDate": "2026-11-13",
+   "approximateDate": null,
+   "boxes": [
+    "MCP17"
+   ]
+  },
+  {
+   "slug": "sensational-she-hulk",
+   "name": "Sensational She-Hulk",
+   "alterEgo": "Jennifer Walters",
+   "threat": 4,
+   "affiliations": [
+    "Avengers",
+    "Defenders"
+   ],
+   "releaseDate": "2026-11-13",
+   "approximateDate": null,
+   "boxes": [
+    "MCP17"
+   ]
+  },
+  {
+   "slug": "the-leader",
+   "name": "The Leader",
+   "alterEgo": "Samuel Sterns",
+   "threat": 3,
+   "affiliations": [
+    "Intelligencia",
+    "Cabal",
+    "Criminal Syndicate"
+   ],
+   "releaseDate": "2026-11-13",
+   "approximateDate": null,
+   "boxes": [
+    "MCP17"
+   ]
+  },
+  {
+   "slug": "havok",
+   "name": "Havok",
+   "alterEgo": "Alexander Summers",
+   "threat": 4,
+   "affiliations": [
+    "X-Factor",
+    "Uncanny X-Men"
+   ],
+   "releaseDate": "2026-10-30",
+   "approximateDate": null,
+   "boxes": [
+    "MCP08"
+   ]
+  },
+  {
+   "slug": "jubilee",
+   "name": "Jubilee",
+   "alterEgo": "Jubilation Lee",
+   "threat": 2,
+   "affiliations": [
+    "Uncanny X-Men"
+   ],
+   "releaseDate": "2026-10-30",
+   "approximateDate": null,
+   "boxes": [
+    "MCP08"
+   ]
+  },
+  {
+   "slug": "mirage",
+   "name": "Mirage",
+   "alterEgo": "Danielle \"Dani\" Moonstar",
+   "threat": 3,
+   "affiliations": [
+    "New Mutants",
+    "S.H.I.E.L.D.",
+    "X-Force"
+   ],
+   "releaseDate": "2026-10-30",
+   "approximateDate": null,
+   "boxes": [
+    "MCP08"
+   ]
+  },
+  {
+   "slug": "multiple-man",
+   "name": "Multiple Man",
+   "alterEgo": "Jamie Madrox",
+   "threat": 4,
+   "affiliations": [
+    "X-Factor",
+    "Uncanny X-Men"
+   ],
+   "releaseDate": "2026-10-30",
+   "approximateDate": null,
+   "boxes": [
+    "MCP08"
+   ]
+  },
+  {
+   "slug": "multiple-man-duplicates-grunts",
+   "name": "Multiple Man Duplicates",
+   "alterEgo": null,
+   "threat": 0,
+   "affiliations": [],
+   "releaseDate": "2026-10-30",
+   "approximateDate": null,
+   "boxes": [
+    "MCP08"
+   ]
+  },
+  {
+   "slug": "onslaught",
+   "name": "Onslaught",
+   "alterEgo": "Max Eisenhardt; Charles Xavier",
+   "threat": 8,
+   "affiliations": [
+    "Onslaught's Grip"
+   ],
+   "releaseDate": "2026-09-25",
+   "approximateDate": null,
+   "boxes": [
+    "MCP07"
+   ]
+  },
+  {
+   "slug": "prime-sentinel-1",
+   "name": "Prime Sentinel",
+   "alterEgo": "Prime Sentinel",
+   "threat": 3,
+   "affiliations": [
+    "Sentinels"
+   ],
+   "releaseDate": "2026-06-12",
+   "approximateDate": null,
+   "boxes": [
+    "CA23"
+   ]
+  },
+  {
+   "slug": "prime-sentinel-2",
+   "name": "Prime Sentinel",
+   "alterEgo": "Prime Sentinel",
+   "threat": 3,
+   "affiliations": [
+    "Sentinels"
+   ],
+   "releaseDate": "2026-06-12",
+   "approximateDate": null,
+   "boxes": [
+    "CA23"
+   ]
+  },
+  {
+   "slug": "bastion",
+   "name": "Bastion",
+   "alterEgo": "Sebastion Gilberti",
+   "threat": 4,
+   "affiliations": [
+    "Sentinels"
+   ],
+   "releaseDate": "2026-05-22",
+   "approximateDate": null,
+   "boxes": [
+    "MCP09"
+   ]
+  },
+  {
+   "slug": "nimrod",
+   "name": "Nimrod, the Hunter",
+   "alterEgo": "Nimrod",
+   "threat": 5,
+   "affiliations": [
+    "Sentinels"
+   ],
+   "releaseDate": "2026-05-22",
+   "approximateDate": null,
+   "boxes": [
+    "MCP09"
+   ]
+  },
+  {
+   "slug": "omega-sentinel",
+   "name": "Omega Sentinel",
+   "alterEgo": "Karima Shapandar",
+   "threat": 4,
+   "affiliations": [
+    "Sentinels"
+   ],
+   "releaseDate": "2026-05-22",
+   "approximateDate": null,
+   "boxes": [
+    "MCP09"
+   ]
+  },
+  {
+   "slug": "iron-lad",
+   "name": "Iron Lad",
+   "alterEgo": "Nathaniel Richards",
+   "threat": 3,
+   "affiliations": [
+    "Young Avengers"
+   ],
+   "releaseDate": "2026-03-06",
+   "approximateDate": null,
+   "boxes": [
+    "CP154"
+   ]
+  },
+  {
+   "slug": "iron-monger",
+   "name": "Iron Monger",
+   "alterEgo": "Obadiah Stane",
+   "threat": 3,
+   "affiliations": [
+    "Cabal",
+    "Criminal Syndicate",
+    "Intelligencia"
+   ],
+   "releaseDate": "2026-03-06",
+   "approximateDate": null,
+   "boxes": [
+    "CP154"
+   ]
+  },
+  {
+   "slug": "kang-the-conqueror",
+   "name": "Kang the Conqueror",
+   "alterEgo": "Nathaniel Richards",
+   "threat": 6,
+   "affiliations": [
+    "Cabal"
+   ],
+   "releaseDate": "2026-03-06",
+   "approximateDate": null,
+   "boxes": [
+    "CP154"
+   ]
+  },
+  {
+   "slug": "rescue",
+   "name": "Rescue",
+   "alterEgo": "Pepper Potts",
+   "threat": 3,
+   "affiliations": [
+    "A-Force",
+    "Avengers",
+    "S.H.I.E.L.D."
+   ],
+   "releaseDate": "2026-03-06",
+   "approximateDate": null,
+   "boxes": [
+    "CP154"
+   ]
+  },
+  {
+   "slug": "adam-warlock",
+   "name": "Adam Warlock",
+   "alterEgo": "Adam Warlock",
+   "threat": 7,
+   "affiliations": [
+    "Guardians of the Galaxy"
+   ],
+   "releaseDate": "2026-02-13",
+   "approximateDate": null,
+   "boxes": [
+    "CP191"
+   ]
+  },
+  {
+   "slug": "moondragon",
+   "name": "Moondragon",
+   "alterEgo": "Heather Douglas",
+   "threat": 3,
+   "affiliations": [
+    "Avengers",
+    "Defenders",
+    "Guardians of the Galaxy"
+   ],
+   "releaseDate": "2026-02-13",
+   "approximateDate": null,
+   "boxes": [
+    "CP191"
+   ]
+  },
+  {
+   "slug": "quasar",
+   "name": "Quasar",
+   "alterEgo": "Phyla-Vell",
+   "threat": 4,
+   "affiliations": [
+    "Guardians of the Galaxy"
+   ],
+   "releaseDate": "2026-02-13",
+   "approximateDate": null,
+   "boxes": [
+    "CP191"
+   ]
+  },
+  {
+   "slug": "valkyrie-and-elendil",
+   "name": "Valkyrie and Elendil",
+   "alterEgo": "Valkyrie",
+   "threat": 4,
+   "affiliations": [
+    "Asgard"
+   ],
+   "releaseDate": "2026-02-13",
+   "approximateDate": null,
+   "boxes": [
+    "CP94",
+    "MCP64"
+   ]
+  },
+  {
+   "slug": "warriors-three",
+   "name": "Warriors Three",
+   "alterEgo": "Fandral, Hogun, Volstagg",
+   "threat": 3,
+   "affiliations": [
+    "Asgard"
+   ],
+   "releaseDate": "2026-02-13",
+   "approximateDate": null,
+   "boxes": [
+    "CP94",
+    "MCP64"
+   ]
+  },
+  {
+   "slug": "blue-marvel",
+   "name": "Blue Marvel",
+   "alterEgo": "Adam Brashear",
+   "threat": 5,
+   "affiliations": [
+    "Defenders",
+    "Mighty Avengers"
+   ],
+   "releaseDate": "2026-01-09",
+   "approximateDate": null,
+   "boxes": [
+    "CP129"
+   ]
+  },
+  {
+   "slug": "spectrum",
+   "name": "Spectrum",
+   "alterEgo": "Monica Rambeau",
+   "threat": 4,
+   "affiliations": [
+    "Mighty Avengers"
+   ],
+   "releaseDate": "2026-01-09",
+   "approximateDate": null,
+   "boxes": [
+    "CP129"
+   ]
+  },
+  {
+   "slug": "echo",
+   "name": "Echo",
+   "alterEgo": "Maya Lopez",
+   "threat": 3,
+   "affiliations": [
+    "Criminal Syndicate",
+    "Defenders"
+   ],
+   "releaseDate": "2025-10-03",
+   "approximateDate": null,
+   "boxes": [
+    "CP168"
+   ]
+  },
+  {
+   "slug": "prowler",
+   "name": "Prowler",
+   "alterEgo": "Aaron Davis",
+   "threat": 4,
+   "affiliations": [
+    "Criminal Syndicate",
+    "Spider Foes"
+   ],
+   "releaseDate": "2025-10-03",
+   "approximateDate": null,
+   "boxes": [
+    "CP169"
+   ]
+  },
+  {
+   "slug": "ronin",
+   "name": "Ronin",
+   "alterEgo": "Clinton Barton",
+   "threat": 4,
+   "affiliations": [
+    "Avengers",
+    "Defenders"
+   ],
+   "releaseDate": "2025-10-03",
+   "approximateDate": null,
+   "boxes": [
+    "CP168"
+   ]
+  },
+  {
+   "slug": "silk",
+   "name": "Silk",
+   "alterEgo": "Cindy Moon",
+   "threat": 4,
+   "affiliations": [
+    "Web Warriors"
+   ],
+   "releaseDate": "2025-10-03",
+   "approximateDate": null,
+   "boxes": [
+    "CP170"
+   ]
+  },
+  {
+   "slug": "spider-ham",
+   "name": "Spider-Ham",
+   "alterEgo": "Peter Porker",
+   "threat": 2,
+   "affiliations": [
+    "Web Warriors"
+   ],
+   "releaseDate": "2025-10-03",
+   "approximateDate": null,
+   "boxes": [
+    "CP170"
+   ]
+  },
+  {
+   "slug": "spider-man-2099",
+   "name": "Spider-Man 2099",
+   "alterEgo": "Miguel O‘Hara",
+   "threat": 5,
+   "affiliations": [
+    "Web Warriors"
+   ],
+   "releaseDate": "2025-10-03",
+   "approximateDate": null,
+   "boxes": [
+    "CP169"
+   ]
+  },
+  {
+   "slug": "spider-man-noir",
+   "name": "Spider-Man Noir",
+   "alterEgo": "Peter Parker Earth-90214",
+   "threat": 3,
+   "affiliations": [
+    "Web Warriors"
+   ],
+   "releaseDate": "2025-10-03",
+   "approximateDate": null,
+   "boxes": [
+    "CP170"
+   ]
+  },
+  {
+   "slug": "tigra",
+   "name": "Tigra",
+   "alterEgo": "Greer Nelson",
+   "threat": 4,
+   "affiliations": [
+    "Avengers",
+    "Defenders"
+   ],
+   "releaseDate": "2025-10-03",
+   "approximateDate": null,
+   "boxes": [
+    "CP168"
+   ]
+  },
+  {
+   "slug": "ultimate-spider-man",
+   "name": "Ultimate Spider-Man",
+   "alterEgo": "Miles Morales",
+   "threat": 4,
+   "affiliations": [
+    "Web Warriors"
+   ],
+   "releaseDate": "2025-10-03",
+   "approximateDate": null,
+   "boxes": [
+    "CP169"
+   ]
+  },
+  {
+   "slug": "avalanche",
+   "name": "Avalanche",
+   "alterEgo": "Dominikos Petrakis",
+   "threat": 3,
+   "affiliations": [
+    "Brotherhood of Mutants"
+   ],
+   "releaseDate": "2025-06-13",
+   "approximateDate": null,
+   "boxes": [
+    "CP173"
+   ]
+  },
+  {
+   "slug": "exodus",
+   "name": "Exodus",
+   "alterEgo": "Bennet du Paris",
+   "threat": 5,
+   "affiliations": [
+    "Brotherhood of Mutants"
+   ],
+   "releaseDate": "2025-06-13",
+   "approximateDate": null,
+   "boxes": [
+    "CP173"
+   ]
+  },
+  {
+   "slug": "lady-mastermind",
+   "name": "Lady Mastermind",
+   "alterEgo": "Regan Wyngarde",
+   "threat": 4,
+   "affiliations": [
+    "Brotherhood of Mutants",
+    "Hellfire Club"
+   ],
+   "releaseDate": "2025-06-13",
+   "approximateDate": null,
+   "boxes": [
+    "CP173"
+   ]
+  },
+  {
+   "slug": "phoenix",
+   "name": "Phoenix",
+   "alterEgo": "Jean Grey",
+   "threat": 6,
+   "affiliations": [
+    "Uncanny X-Men"
+   ],
+   "releaseDate": "2025-06-13",
+   "approximateDate": null,
+   "boxes": [
+    "CP83"
+   ]
+  },
+  {
+   "slug": "gladiator",
+   "name": "Gladiator",
+   "alterEgo": "Kallark",
+   "threat": 6,
+   "affiliations": [],
+   "releaseDate": "2025-03-14",
+   "approximateDate": null,
+   "boxes": [
+    "CA13"
+   ]
+  },
+  {
+   "slug": "gorgon",
+   "name": "Gorgon",
+   "alterEgo": "Gorgon Petragon",
+   "threat": 3,
+   "affiliations": [
+    "Inhumans"
+   ],
+   "releaseDate": "2025-03-14",
+   "approximateDate": null,
+   "boxes": [
+    "CP166"
+   ]
+  },
+  {
+   "slug": "karnak",
+   "name": "Karnak",
+   "alterEgo": "Karnak Mander-Azur",
+   "threat": 3,
+   "affiliations": [
+    "Inhumans"
+   ],
+   "releaseDate": "2025-03-14",
+   "approximateDate": null,
+   "boxes": [
+    "CP166"
+   ]
+  },
+  {
+   "slug": "king-black-bolt",
+   "name": "King Black Bolt",
+   "alterEgo": "Blackagar Boltagon",
+   "threat": 6,
+   "affiliations": [
+    "Inhumans"
+   ],
+   "releaseDate": "2025-03-14",
+   "approximateDate": null,
+   "boxes": [
+    "CP166"
+   ]
+  },
+  {
+   "slug": "maximus-the-mad",
+   "name": "Maximus the Mad",
+   "alterEgo": "Maximus Boltagon",
+   "threat": 4,
+   "affiliations": [
+    "Inhumans"
+   ],
+   "releaseDate": "2025-03-14",
+   "approximateDate": null,
+   "boxes": [
+    "CP166"
+   ]
+  },
+  {
+   "slug": "elsa-bloodstone",
+   "name": "Elsa Bloodstone",
+   "alterEgo": "Elsa Bloodstone",
+   "threat": 4,
+   "affiliations": [
+    "Midnight Sons",
+    "Defenders"
+   ],
+   "releaseDate": "2025-01-31",
+   "approximateDate": null,
+   "boxes": [
+    "CP186"
+   ]
+  },
+  {
+   "slug": "man-thing",
+   "name": "Man-Thing",
+   "alterEgo": "Theodore Sallis",
+   "threat": 3,
+   "affiliations": [
+    "Defenders",
+    "Midnight Sons"
+   ],
+   "releaseDate": "2025-01-31",
+   "approximateDate": null,
+   "boxes": [
+    "CP186"
+   ]
+  },
+  {
+   "slug": "nova",
+   "name": "Nova",
+   "alterEgo": "Richard Rider",
+   "threat": 5,
+   "affiliations": [
+    "Guardians of the Galaxy"
+   ],
+   "releaseDate": "2025-01-31",
+   "approximateDate": null,
+   "boxes": [
+    "CP126",
+    "MCP65"
+   ]
+  },
+  {
+   "slug": "yondu",
+   "name": "Yondu",
+   "alterEgo": "Yondu Udonta",
+   "threat": 4,
+   "affiliations": [
+    "Guardians of the Galaxy"
+   ],
+   "releaseDate": "2025-01-31",
+   "approximateDate": null,
+   "boxes": [
+    "CP126",
+    "MCP65"
+   ]
+  },
+  {
+   "slug": "abomination",
+   "name": "Abomination",
+   "alterEgo": "Emil Blonsky",
+   "threat": 5,
+   "affiliations": [
+    "Criminal Syndicate",
+    "Hydra",
+    "Intelligencia"
+   ],
+   "releaseDate": "2024-11-08",
+   "approximateDate": null,
+   "boxes": [
+    "CP162",
+    "MCP28"
+   ]
+  },
+  {
+   "slug": "mephisto-lord-of-temptation",
+   "name": "Mephisto, Lord of Temptation",
+   "alterEgo": "Mephisto",
+   "threat": 5,
+   "affiliations": [
+    "Legion of the Lost",
+    "Cabal",
+    "Criminal Syndicate"
+   ],
+   "releaseDate": "2024-11-08",
+   "approximateDate": null,
+   "boxes": [
+    "CP66"
+   ]
+  },
+  {
+   "slug": "the-wrecking-crew",
+   "name": "The Wrecking Crew",
+   "alterEgo": "Brian Calusky, Dirk Garthwaite, Eliot Franklin, Henry Camp",
+   "threat": 4,
+   "affiliations": [
+    "Cabal",
+    "Criminal Syndicate",
+    "Intelligencia"
+   ],
+   "releaseDate": "2024-11-08",
+   "approximateDate": null,
+   "boxes": [
+    "CP162",
+    "MCP28"
+   ]
+  },
+  {
+   "slug": "dracula",
+   "name": "Dracula",
+   "alterEgo": "Vlad Dracula",
+   "threat": 5,
+   "affiliations": [
+    "Thralls of Dracula",
+    "Cabal"
+   ],
+   "releaseDate": "2024-11-01",
+   "approximateDate": null,
+   "boxes": [
+    "CP245"
+   ]
+  },
+  {
+   "slug": "frankensteins-monster",
+   "name": "Frankenstein‘s Monster",
+   "alterEgo": "Adam",
+   "threat": 4,
+   "affiliations": [
+    "Midnight Sons"
+   ],
+   "releaseDate": "2024-11-01",
+   "approximateDate": null,
+   "boxes": [
+    "CP245"
+   ]
+  },
+  {
+   "slug": "nkantu-the-living-mummy",
+   "name": "N‘Kantu, the Living Mummy",
+   "alterEgo": "N‘Kantu",
+   "threat": 3,
+   "affiliations": [
+    "Midnight Sons"
+   ],
+   "releaseDate": "2024-11-01",
+   "approximateDate": null,
+   "boxes": [
+    "CP245"
+   ]
+  },
+  {
+   "slug": "werewolf-by-night",
+   "name": "Werewolf by Night",
+   "alterEgo": "Jack Russel",
+   "threat": 5,
+   "affiliations": [
+    "Midnight Sons"
+   ],
+   "releaseDate": "2024-11-01",
+   "approximateDate": null,
+   "boxes": [
+    "CP245"
+   ]
+  },
+  {
+   "slug": "angel",
+   "name": "Angel",
+   "alterEgo": "Warren Worthington III",
+   "threat": 3,
+   "affiliations": [
+    "Hellfire Club",
+    "Uncanny X-Men",
+    "X-Factor"
+   ],
+   "releaseDate": "2024-09-27",
+   "approximateDate": null,
+   "boxes": [
+    "CP152"
+   ]
+  },
+  {
+   "slug": "apocalypse",
+   "name": "Apocalypse",
+   "alterEgo": "En Sabah Nur",
+   "threat": 6,
+   "affiliations": [
+    "Servants of the Apocalypse"
+   ],
+   "releaseDate": "2024-09-27",
+   "approximateDate": null,
+   "boxes": [
+    "CP107"
+   ]
+  },
+  {
+   "slug": "archangel",
+   "name": "Archangel",
+   "alterEgo": "Warren Worthington III",
+   "threat": 4,
+   "affiliations": [
+    "Hellfire Club",
+    "Servants of the Apocalypse",
+    "X-Force"
+   ],
+   "releaseDate": "2024-09-27",
+   "approximateDate": null,
+   "boxes": [
+    "CP152"
+   ]
+  },
+  {
+   "slug": "maverick",
+   "name": "Maverick",
+   "alterEgo": "Christoph Nord",
+   "threat": 3,
+   "affiliations": [
+    "Weapon X"
+   ],
+   "releaseDate": "2024-09-13",
+   "approximateDate": null,
+   "boxes": [
+    "CP109",
+    "MCP27"
+   ]
+  },
+  {
+   "slug": "sunspot",
+   "name": "Sunspot",
+   "alterEgo": "Roberto da Costa",
+   "threat": 4,
+   "affiliations": [
+    "Hellfire Club",
+    "New Mutants",
+    "X-Force"
+   ],
+   "releaseDate": "2024-09-13",
+   "approximateDate": null,
+   "boxes": [
+    "CP153"
+   ]
+  },
+  {
+   "slug": "warlock",
+   "name": "Warlock",
+   "alterEgo": "Warlock",
+   "threat": 3,
+   "affiliations": [
+    "New Mutants",
+    "X-Force"
+   ],
+   "releaseDate": "2024-09-13",
+   "approximateDate": null,
+   "boxes": [
+    "CP153"
+   ]
+  },
+  {
+   "slug": "weapon-x",
+   "name": "Weapon X",
+   "alterEgo": "James Logan Howlett",
+   "threat": 3,
+   "affiliations": [
+    "Weapon X"
+   ],
+   "releaseDate": "2024-09-13",
+   "approximateDate": null,
+   "boxes": [
+    "CP109",
+    "MCP27"
+   ]
+  },
+  {
+   "slug": "lady-sif",
+   "name": "Lady Sif",
+   "alterEgo": "Sif",
+   "threat": 4,
+   "affiliations": [
+    "Asgard"
+   ],
+   "releaseDate": "2024-08-02",
+   "approximateDate": null,
+   "boxes": [
+    "CP91",
+    "MCP64"
+   ]
+  },
+  {
+   "slug": "loki-prince-of-lies",
+   "name": "Loki, Prince of Lies",
+   "alterEgo": "Loki Laufeyson",
+   "threat": 5,
+   "affiliations": [
+    "Asgard",
+    "Criminal Syndicate"
+   ],
+   "releaseDate": "2024-08-02",
+   "approximateDate": null,
+   "boxes": [
+    "CP91",
+    "MCP64"
+   ]
+  },
+  {
+   "slug": "mighty-thor",
+   "name": "The Mighty Thor",
+   "alterEgo": "Jane Foster",
+   "threat": 5,
+   "affiliations": [
+    "Asgard",
+    "A-Force"
+   ],
+   "releaseDate": "2024-08-02",
+   "approximateDate": null,
+   "boxes": [
+    "CP91",
+    "MCP64"
+   ]
+  },
+  {
+   "slug": "thor-hero-of-midgard",
+   "name": "Thor, Hero of Midgard",
+   "alterEgo": "Thor Odinson",
+   "threat": 6,
+   "affiliations": [
+    "Asgard"
+   ],
+   "releaseDate": "2024-08-02",
+   "approximateDate": null,
+   "boxes": [
+    "CP91",
+    "MCP64"
+   ]
+  },
+  {
+   "slug": "black-panther-chosen-of-bast",
+   "name": "Black Panther, Chosen of Bast",
+   "alterEgo": "T‘Challa",
+   "threat": 3,
+   "affiliations": [
+    "Avengers",
+    "Defenders",
+    "Midnight Sons",
+    "Mighty Avengers",
+    "Wakanda"
+   ],
+   "releaseDate": "2024-07-12",
+   "approximateDate": null,
+   "boxes": [
+    "CP158",
+    "MCP21"
+   ]
+  },
+  {
+   "slug": "namor-the-submariner",
+   "name": "Namor, the Sub-Mariner",
+   "alterEgo": "Namor McKenzie",
+   "threat": 5,
+   "affiliations": [
+    "S.H.I.E.L.D.",
+    "Defenders"
+   ],
+   "releaseDate": "2024-07-12",
+   "approximateDate": null,
+   "boxes": [
+    "CP158",
+    "MCP21"
+   ]
+  },
+  {
+   "slug": "shang-chi",
+   "name": "Shang-Chi",
+   "alterEgo": "Zheng Shang-Chi",
+   "threat": 4,
+   "affiliations": [
+    "Avengers",
+    "Defenders"
+   ],
+   "releaseDate": "2024-07-12",
+   "approximateDate": null,
+   "boxes": [
+    "CP69",
+    "MCP21"
+   ]
+  },
+  {
+   "slug": "silver-sable",
+   "name": "Silver Sable",
+   "alterEgo": "Silvija Sablinova",
+   "threat": 4,
+   "affiliations": [
+    "Criminal Syndicate",
+    "Defenders",
+    "Web Warriors"
+   ],
+   "releaseDate": "2024-07-12",
+   "approximateDate": null,
+   "boxes": [
+    "CP69",
+    "MCP21"
+   ]
+  },
+  {
+   "slug": "electro",
+   "name": "Electro",
+   "alterEgo": "Max Dillon",
+   "threat": 4,
+   "affiliations": [
+    "Criminal Syndicate",
+    "Spider Foes"
+   ],
+   "releaseDate": "2024-05-17",
+   "approximateDate": null,
+   "boxes": [
+    "CP156",
+    "CP272"
+   ]
+  },
+  {
+   "slug": "gwenom",
+   "name": "Gwenom",
+   "alterEgo": "Gwen Stacy",
+   "threat": 4,
+   "affiliations": [
+    "Web Warriors"
+   ],
+   "releaseDate": "2024-05-17",
+   "approximateDate": null,
+   "boxes": [
+    "CP155"
+   ]
+  },
+  {
+   "slug": "sand-construct-2-grunts",
+   "name": "Sand Construct",
+   "alterEgo": null,
+   "threat": 0,
+   "affiliations": [],
+   "releaseDate": "2024-05-17",
+   "approximateDate": null,
+   "boxes": [
+    "CP156",
+    "CP272"
+   ]
+  },
+  {
+   "slug": "sand-construct-1-grunts",
+   "name": "Sand Construct",
+   "alterEgo": null,
+   "threat": 0,
+   "affiliations": [],
+   "releaseDate": "2024-05-17",
+   "approximateDate": null,
+   "boxes": [
+    "CP156",
+    "CP272"
+   ]
+  },
+  {
+   "slug": "sandman",
+   "name": "Sandman",
+   "alterEgo": "Flint Marko",
+   "threat": 4,
+   "affiliations": [
+    "Criminal Syndicate",
+    "Spider Foes"
+   ],
+   "releaseDate": "2024-05-17",
+   "approximateDate": null,
+   "boxes": [
+    "CP156",
+    "CP272"
+   ]
+  },
+  {
+   "slug": "scarlet-spider",
+   "name": "Scarlet Spider",
+   "alterEgo": "Ben Reilly",
+   "threat": 4,
+   "affiliations": [
+    "Web Warriors"
+   ],
+   "releaseDate": "2024-05-17",
+   "approximateDate": null,
+   "boxes": [
+    "CP155"
+   ]
+  },
+  {
+   "slug": "shocker",
+   "name": "Shocker",
+   "alterEgo": "Herman Schultz",
+   "threat": 3,
+   "affiliations": [
+    "Criminal Syndicate",
+    "Spider Foes"
+   ],
+   "releaseDate": "2024-05-17",
+   "approximateDate": null,
+   "boxes": [
+    "CP156",
+    "CP272"
+   ]
+  },
+  {
+   "slug": "vulture",
+   "name": "Vulture",
+   "alterEgo": "Adrian Toomes",
+   "threat": 3,
+   "affiliations": [
+    "Criminal Syndicate",
+    "Spider Foes"
+   ],
+   "releaseDate": "2024-05-17",
+   "approximateDate": null,
+   "boxes": [
+    "CP156",
+    "CP272"
+   ]
+  },
+  {
+   "slug": "bishop",
+   "name": "Bishop",
+   "alterEgo": "Lucas Bishop",
+   "threat": 4,
+   "affiliations": [
+    "Uncanny X-Men",
+    "X-Force"
+   ],
+   "releaseDate": "2024-03-01",
+   "approximateDate": null,
+   "boxes": [
+    "CP112",
+    "CP226"
+   ]
+  },
+  {
+   "slug": "iceman",
+   "name": "Iceman",
+   "alterEgo": "Bobby Drake",
+   "threat": 3,
+   "affiliations": [
+    "Servants of the Apocalypse",
+    "Uncanny X-Men"
+   ],
+   "releaseDate": "2024-03-01",
+   "approximateDate": null,
+   "boxes": [
+    "CP96"
+   ]
+  },
+  {
+   "slug": "nightcrawler",
+   "name": "Nightcrawler",
+   "alterEgo": "Kurt Wagner",
+   "threat": 4,
+   "affiliations": [
+    "Uncanny X-Men"
+   ],
+   "releaseDate": "2024-03-01",
+   "approximateDate": null,
+   "boxes": [
+    "CP112",
+    "CP226"
+   ]
+  },
+  {
+   "slug": "professor-x",
+   "name": "Professor X",
+   "alterEgo": "Charles Xavier",
+   "threat": 4,
+   "affiliations": [
+    "Uncanny X-Men"
+   ],
+   "releaseDate": "2024-03-01",
+   "approximateDate": null,
+   "boxes": [
+    "CP151",
+    "MCP13"
+   ]
+  },
+  {
+   "slug": "shadow-king",
+   "name": "Shadow King",
+   "alterEgo": "Amahl Farouk",
+   "threat": 5,
+   "affiliations": [
+    "Brotherhood of Mutants",
+    "Hellfire Club"
+   ],
+   "releaseDate": "2024-03-01",
+   "approximateDate": null,
+   "boxes": [
+    "CP151",
+    "MCP14"
+   ]
+  },
+  {
+   "slug": "shadowcat",
+   "name": "Shadowcat",
+   "alterEgo": "Katherine “Kitty“ Pryde",
+   "threat": 3,
+   "affiliations": [
+    "New Mutants",
+    "Uncanny X-Men"
+   ],
+   "releaseDate": "2024-03-01",
+   "approximateDate": null,
+   "boxes": [
+    "CP96"
+   ]
+  },
+  {
+   "slug": "killmonger-usurper",
+   "name": "Killmonger, Usurper",
+   "alterEgo": "N‘Jadaka",
+   "threat": 4,
+   "affiliations": [
+    "Wakanda",
+    "Criminal Syndicate"
+   ],
+   "releaseDate": "2024-02-02",
+   "approximateDate": null,
+   "boxes": [
+    "CPE04"
+   ]
+  },
+  {
+   "slug": "king-tchalla",
+   "name": "King T‘Challa",
+   "alterEgo": "T‘Challa",
+   "threat": 5,
+   "affiliations": [
+    "Wakanda",
+    "Avengers"
+   ],
+   "releaseDate": "2024-02-02",
+   "approximateDate": null,
+   "boxes": [
+    "CPE04"
+   ]
+  },
+  {
+   "slug": "baron-helmut-zemo",
+   "name": "Baron Helmut Zemo",
+   "alterEgo": "Helmut Zemo",
+   "threat": 4,
+   "affiliations": [
+    "Hydra",
+    "Cabal"
+   ],
+   "releaseDate": "2023-10-13",
+   "approximateDate": null,
+   "boxes": [
+    "CP143"
+   ]
+  },
+  {
+   "slug": "captain-america-first-avenger",
+   "name": "Captain America, First Avenger",
+   "alterEgo": "Steve Rogers",
+   "threat": 4,
+   "affiliations": [
+    "Avengers",
+    "S.H.I.E.L.D."
+   ],
+   "releaseDate": "2023-10-13",
+   "approximateDate": null,
+   "boxes": [
+    "CP143"
+   ]
+  },
+  {
+   "slug": "captain-marvel-cosmic-avenger",
+   "name": "Captain Marvel, Cosmic Avenger",
+   "alterEgo": "Carol Danvers",
+   "threat": 5,
+   "affiliations": [
+    "A-Force",
+    "Avengers",
+    "Mighty Avengers"
+   ],
+   "releaseDate": "2023-10-13",
+   "approximateDate": null,
+   "boxes": [
+    "CP143"
+   ]
+  },
+  {
+   "slug": "crossbones-merciless-merc",
+   "name": "Crossbones, Merciless Merc",
+   "alterEgo": "Brock Rumlow",
+   "threat": 3,
+   "affiliations": [
+    "Cabal",
+    "Criminal Syndicate",
+    "Hydra",
+    "Intelligencia"
+   ],
+   "releaseDate": "2023-10-13",
+   "approximateDate": null,
+   "boxes": [
+    "CP143"
+   ]
+  },
+  {
+   "slug": "doc-ock-sinister-scientist",
+   "name": "Doc Ock, Sinister Scientist",
+   "alterEgo": "Otto Octavius",
+   "threat": 4,
+   "affiliations": [
+    "Spider Foes"
+   ],
+   "releaseDate": "2023-10-13",
+   "approximateDate": null,
+   "boxes": [
+    "CP143"
+   ]
+  },
+  {
+   "slug": "invincible-iron-man",
+   "name": "Invincible Iron Man",
+   "alterEgo": "Tony Stark",
+   "threat": 4,
+   "affiliations": [
+    "S.H.I.E.L.D.",
+    "Avengers"
+   ],
+   "releaseDate": "2023-10-13",
+   "approximateDate": null,
+   "boxes": [
+    "CP143"
+   ]
+  },
+  {
+   "slug": "red-skull-master-of-the-world",
+   "name": "Red Skull, Master of the World",
+   "alterEgo": "Johann Schmidt",
+   "threat": 4,
+   "affiliations": [
+    "Cabal",
+    "Hydra"
+   ],
+   "releaseDate": "2023-10-13",
+   "approximateDate": null,
+   "boxes": [
+    "CP143"
+   ]
+  },
+  {
+   "slug": "spectacular-spider-man",
+   "name": "Spectacular Spider-Man",
+   "alterEgo": "Peter Parker",
+   "threat": 3,
+   "affiliations": [
+    "S.H.I.E.L.D.",
+    "Web Warriors"
+   ],
+   "releaseDate": "2023-10-13",
+   "approximateDate": null,
+   "boxes": [
+    "CP143"
+   ]
+  },
+  {
+   "slug": "the-black-widow",
+   "name": "The Black Widow",
+   "alterEgo": "Natasha Romanoff",
+   "threat": 4,
+   "affiliations": [
+    "A-Force",
+    "Avengers",
+    "S.H.I.E.L.D.",
+    "Thunderbolts"
+   ],
+   "releaseDate": "2023-10-13",
+   "approximateDate": null,
+   "boxes": [
+    "CP143"
+   ]
+  },
+  {
+   "slug": "ultron-drones-grunts",
+   "name": "Ultron Drones",
+   "alterEgo": "Ultron Drones",
+   "threat": 0,
+   "affiliations": [],
+   "releaseDate": "2023-10-13",
+   "approximateDate": null,
+   "boxes": [
+    "CP143"
+   ]
+  },
+  {
+   "slug": "ultron-metal-tyrant",
+   "name": "Ultron, Metal Tyrant",
+   "alterEgo": "Ultron",
+   "threat": 5,
+   "affiliations": [
+    "Cabal"
+   ],
+   "releaseDate": "2023-10-13",
+   "approximateDate": null,
+   "boxes": [
+    "CP143"
+   ]
+  },
+  {
+   "slug": "winter-soldier-operative",
+   "name": "Winter Soldier, Operative",
+   "alterEgo": "James \"Bucky\" Barnes",
+   "threat": 4,
+   "affiliations": [
+    "Avengers",
+    "Cabal",
+    "Hydra",
+    "S.H.I.E.L.D.",
+    "Thunderbolts",
+    "Winter Guard"
+   ],
+   "releaseDate": "2023-10-13",
+   "approximateDate": null,
+   "boxes": [
+    "CP143"
+   ]
+  },
+  {
+   "slug": "cosmic-ghost-rider",
+   "name": "Cosmic Ghost Rider",
+   "alterEgo": "Frank Castle",
+   "threat": 6,
+   "affiliations": [
+    "Black Order",
+    "Guardians of the Galaxy"
+   ],
+   "releaseDate": "2023-07-14",
+   "approximateDate": null,
+   "boxes": [
+    "CP90",
+    "CP222",
+    "MCP65"
+   ]
+  },
+  {
+   "slug": "klaw",
+   "name": "Klaw",
+   "alterEgo": "Ulysses Klaw",
+   "threat": 5,
+   "affiliations": [
+    "Criminal Syndicate",
+    "Cabal",
+    "Intelligencia"
+   ],
+   "releaseDate": "2023-07-14",
+   "approximateDate": null,
+   "boxes": [
+    "CP116",
+    "MCP20"
+   ]
+  },
+  {
+   "slug": "mbaku",
+   "name": "M‘Baku",
+   "alterEgo": "M‘Baku",
+   "threat": 4,
+   "affiliations": [
+    "Wakanda",
+    "Criminal Syndicate"
+   ],
+   "releaseDate": "2023-07-14",
+   "approximateDate": null,
+   "boxes": [
+    "CP116"
+   ]
+  },
+  {
+   "slug": "gwenpool",
+   "name": "Gwenpool",
+   "alterEgo": "Gwendolyn Poole",
+   "threat": 4,
+   "affiliations": [
+    "A-Force",
+    "Avengers",
+    "Criminal Syndicate"
+   ],
+   "releaseDate": "2023-05-12",
+   "approximateDate": null,
+   "boxes": [
+    "CP137"
+   ]
+  },
+  {
+   "slug": "squirrel-girl",
+   "name": "Squirrel Girl",
+   "alterEgo": "Doreen Greene",
+   "threat": 4,
+   "affiliations": [
+    "A-Force",
+    "Avengers"
+   ],
+   "releaseDate": "2023-05-12",
+   "approximateDate": null,
+   "boxes": [
+    "CP137"
+   ]
+  },
+  {
+   "slug": "modok-scientist-supreme",
+   "name": "M.O.D.O.K. Scientist Supreme",
+   "alterEgo": "George Tarleton",
+   "threat": 4,
+   "affiliations": [
+    "Criminal Syndicate",
+    "Hydra",
+    "Intelligencia"
+   ],
+   "releaseDate": "2023-04-14",
+   "approximateDate": null,
+   "boxes": [
+    "CP145",
+    "MCP28"
+   ]
+  },
+  {
+   "slug": "the-immortal-hulk",
+   "name": "The Immortal Hulk",
+   "alterEgo": "Bruce Banner",
+   "threat": 7,
+   "affiliations": [
+    "Defenders",
+    "Midnight Sons"
+   ],
+   "releaseDate": "2023-04-14",
+   "approximateDate": null,
+   "boxes": [
+    "CP144"
+   ]
+  },
+  {
+   "slug": "emma-frost",
+   "name": "Emma Frost",
+   "alterEgo": "Emma Frost",
+   "threat": 4,
+   "affiliations": [
+    "Hellfire Club",
+    "Brotherhood of Mutants",
+    "New Mutants",
+    "Uncanny X-Men"
+   ],
+   "releaseDate": "2023-03-10",
+   "approximateDate": null,
+   "boxes": [
+    "CP103",
+    "MCP13"
+   ]
+  },
+  {
+   "slug": "psylocke",
+   "name": "Psylocke",
+   "alterEgo": "Elizabeth Braddock",
+   "threat": 4,
+   "affiliations": [
+    "Hellfire Club",
+    "Servants of the Apocalypse",
+    "Uncanny X-Men",
+    "X-Force"
+   ],
+   "releaseDate": "2023-03-10",
+   "approximateDate": null,
+   "boxes": [
+    "CP103",
+    "MCP13"
+   ]
+  },
+  {
+   "slug": "agent-venom",
+   "name": "Agent Venom",
+   "alterEgo": "Flash Thompson",
+   "threat": 4,
+   "affiliations": [
+    "Guardians of the Galaxy",
+    "S.H.I.E.L.D.",
+    "Thunderbolts",
+    "Web Warriors"
+   ],
+   "releaseDate": "2023-02-10",
+   "approximateDate": null,
+   "boxes": [
+    "CP100",
+    "CP234"
+   ]
+  },
+  {
+   "slug": "beta-ray-bill",
+   "name": "Beta Ray Bill",
+   "alterEgo": "Bill",
+   "threat": 4,
+   "affiliations": [
+    "Asgard",
+    "Guardians of the Galaxy"
+   ],
+   "releaseDate": "2023-02-10",
+   "approximateDate": null,
+   "boxes": [
+    "CP130"
+   ]
+  },
+  {
+   "slug": "spider-woman",
+   "name": "Spider-Woman",
+   "alterEgo": "Jessica Drew",
+   "threat": 4,
+   "affiliations": [
+    "A-Force",
+    "Avengers",
+    "Hydra",
+    "S.H.I.E.L.D.",
+    "Web Warriors"
+   ],
+   "releaseDate": "2023-02-10",
+   "approximateDate": null,
+   "boxes": [
+    "CP100",
+    "CP234"
+   ]
+  },
+  {
+   "slug": "ulik",
+   "name": "Ulik",
+   "alterEgo": "Ulik",
+   "threat": 5,
+   "affiliations": [
+    "Cabal",
+    "Criminal Syndicate"
+   ],
+   "releaseDate": "2023-02-10",
+   "approximateDate": null,
+   "boxes": [
+    "CP130"
+   ]
+  },
+  {
+   "slug": "rhino",
+   "name": "Rhino",
+   "alterEgo": "Aleksei Sytsevich",
+   "threat": 4,
+   "affiliations": [
+    "Criminal Syndicate",
+    "Spider Foes"
+   ],
+   "releaseDate": "2023-01-13",
+   "approximateDate": null,
+   "boxes": [
+    "CP98",
+    "CP272"
+   ]
+  },
+  {
+   "slug": "logan-the-wolverine",
+   "name": "Logan, the Wolverine",
+   "alterEgo": "James Logan Howlett",
+   "threat": 4,
+   "affiliations": [
+    "Weapon X",
+    "Uncanny X-Men"
+   ],
+   "releaseDate": "2022-12-09",
+   "approximateDate": null,
+   "boxes": [
+    "CPE03",
+    "MCP27"
+   ]
+  },
+  {
+   "slug": "pyro",
+   "name": "Pyro",
+   "alterEgo": "St. John Allerdyce",
+   "threat": 3,
+   "affiliations": [
+    "Brotherhood of Mutants"
+   ],
+   "releaseDate": "2022-12-09",
+   "approximateDate": null,
+   "boxes": [
+    "CP82",
+    "MCP15"
+   ]
+  },
+  {
+   "slug": "sabretooth-apex-predator",
+   "name": "Sabretooth, Apex Predator",
+   "alterEgo": "Victor Creed",
+   "threat": 4,
+   "affiliations": [
+    "Brotherhood of Mutants",
+    "Weapon X",
+    "X-Factor"
+   ],
+   "releaseDate": "2022-12-09",
+   "approximateDate": null,
+   "boxes": [
+    "CPE03",
+    "MCP27"
+   ]
+  },
+  {
+   "slug": "the-blob",
+   "name": "The Blob",
+   "alterEgo": "Fred Dukes",
+   "threat": 3,
+   "affiliations": [
+    "Brotherhood of Mutants",
+    "Servants of the Apocalypse"
+   ],
+   "releaseDate": "2022-12-09",
+   "approximateDate": null,
+   "boxes": [
+    "CP82",
+    "MCP15"
+   ]
+  },
+  {
+   "slug": "hydra-troopers-grunts",
+   "name": "Hydra Troopers",
+   "alterEgo": null,
+   "threat": 0,
+   "affiliations": [],
+   "releaseDate": "2022-10-14",
+   "approximateDate": null,
+   "boxes": [
+    "CP74"
+   ]
+  },
+  {
+   "slug": "red-skull-master-of-hydra",
+   "name": "Red Skull, Master of Hydra",
+   "alterEgo": "Johann Schmidt",
+   "threat": 5,
+   "affiliations": [
+    "Hydra",
+    "Cabal"
+   ],
+   "releaseDate": "2022-10-14",
+   "approximateDate": null,
+   "boxes": [
+    "CP74"
+   ]
+  },
+  {
+   "slug": "sentinel-mk4",
+   "name": "Sentinel MK4",
+   "alterEgo": "Sentinel MK4",
+   "threat": 4,
+   "affiliations": [
+    "Sentinels"
+   ],
+   "releaseDate": "2022-10-14",
+   "approximateDate": null,
+   "boxes": [
+    "CP51",
+    "CP236"
+   ]
+  },
+  {
+   "slug": "sentinel-prime-mk4",
+   "name": "Sentinel Prime MK4",
+   "alterEgo": "Sentinel Prime MK4",
+   "threat": 5,
+   "affiliations": [
+    "Sentinels"
+   ],
+   "releaseDate": "2022-10-14",
+   "approximateDate": null,
+   "boxes": [
+    "CP160",
+    "CP236"
+   ]
+  },
+  {
+   "slug": "arnim-zola",
+   "name": "Arnim Zola",
+   "alterEgo": "Arnim Zola",
+   "threat": 3,
+   "affiliations": [
+    "Cabal",
+    "Hydra"
+   ],
+   "releaseDate": "2022-09-09",
+   "approximateDate": null,
+   "boxes": [
+    "CP76"
+   ]
+  },
+  {
+   "slug": "baron-strucker",
+   "name": "Baron Strucker",
+   "alterEgo": "Wolfgang von Strucker",
+   "threat": 3,
+   "affiliations": [
+    "Hydra",
+    "Cabal"
+   ],
+   "releaseDate": "2022-09-09",
+   "approximateDate": null,
+   "boxes": [
+    "CP76"
+   ]
+  },
+  {
+   "slug": "nick-fury-and-the-howling-commandos",
+   "name": "Nick Fury & The Howling Commandos",
+   "alterEgo": "Nicholas Fury, Sr., Timothy \"Dum Dum\" Dugan, Gabriel Jones",
+   "threat": 3,
+   "affiliations": [
+    "S.H.I.E.L.D."
+   ],
+   "releaseDate": "2022-09-09",
+   "approximateDate": null,
+   "boxes": [
+    "CP75"
+   ]
+  },
+  {
+   "slug": "steve-rogers-captain-america",
+   "name": "Steve Rogers, Captain America",
+   "alterEgo": "Steve Rogers",
+   "threat": 4,
+   "affiliations": [
+    "S.H.I.E.L.D.",
+    "Mighty Avengers"
+   ],
+   "releaseDate": "2022-09-09",
+   "approximateDate": null,
+   "boxes": [
+    "CP77"
+   ]
+  },
+  {
+   "slug": "the-original-human-torch",
+   "name": "The Original Human Torch",
+   "alterEgo": "Jim Hammond",
+   "threat": 3,
+   "affiliations": [
+    "S.H.I.E.L.D."
+   ],
+   "releaseDate": "2022-09-09",
+   "approximateDate": null,
+   "boxes": [
+    "CP77"
+   ]
+  },
+  {
+   "slug": "crimson-dynamo",
+   "name": "Crimson Dynamo",
+   "alterEgo": "Dimitri Bukharin",
+   "threat": 4,
+   "affiliations": [
+    "Winter Guard"
+   ],
+   "releaseDate": "2022-08-30",
+   "approximateDate": null,
+   "boxes": [
+    "CP88",
+    "MCP19"
+   ]
+  },
+  {
+   "slug": "darkstar",
+   "name": "Darkstar",
+   "alterEgo": "Laynia Petrovna",
+   "threat": 3,
+   "affiliations": [
+    "Winter Guard"
+   ],
+   "releaseDate": "2022-08-30",
+   "approximateDate": null,
+   "boxes": [
+    "CP88",
+    "MCP19"
+   ]
+  },
+  {
+   "slug": "red-guardian",
+   "name": "Red Guardian",
+   "alterEgo": "Nikolai Krylenko",
+   "threat": 3,
+   "affiliations": [
+    "Winter Guard"
+   ],
+   "releaseDate": "2022-08-30",
+   "approximateDate": null,
+   "boxes": [
+    "CP89",
+    "MCP19"
+   ]
+  },
+  {
+   "slug": "ursa-major",
+   "name": "Ursa Major",
+   "alterEgo": "Mikhail Ursus",
+   "threat": 4,
+   "affiliations": [
+    "Winter Guard"
+   ],
+   "releaseDate": "2022-08-30",
+   "approximateDate": null,
+   "boxes": [
+    "CP89",
+    "MCP19"
+   ]
+  },
+  {
+   "slug": "malekith-the-accursed",
+   "name": "Malekith The Accursed",
+   "alterEgo": "Malekith",
+   "threat": 7,
+   "affiliations": [
+    "Cabal"
+   ],
+   "releaseDate": "2022-08-12",
+   "approximateDate": null,
+   "boxes": [
+    "CP93"
+   ]
+  },
+  {
+   "slug": "heimdall-the-all-seeing",
+   "name": "Heimdall, The All-Seeing",
+   "alterEgo": "Heimdall",
+   "threat": 3,
+   "affiliations": [
+    "Asgard"
+   ],
+   "releaseDate": "2022-08-07",
+   "approximateDate": null,
+   "boxes": [
+    "CP102",
+    "CP225",
+    "MCP64"
+   ]
+  },
+  {
+   "slug": "skurge-the-executioner",
+   "name": "Skurge, The Executioner",
+   "alterEgo": "Skurge",
+   "threat": 3,
+   "affiliations": [
+    "Asgard",
+    "Cabal"
+   ],
+   "releaseDate": "2022-08-07",
+   "approximateDate": null,
+   "boxes": [
+    "CP102",
+    "CP225",
+    "MCP64"
+   ]
+  },
+  {
+   "slug": "black-swan",
+   "name": "Black Swan",
+   "alterEgo": "Black Swan",
+   "threat": 4,
+   "affiliations": [
+    "Black Order"
+   ],
+   "releaseDate": "2022-06-09",
+   "approximateDate": null,
+   "boxes": [
+    "CP81"
+   ]
+  },
+  {
+   "slug": "supergiant",
+   "name": "Supergiant",
+   "alterEgo": "Supergiant",
+   "threat": 3,
+   "affiliations": [
+    "Black Order"
+   ],
+   "releaseDate": "2022-06-09",
+   "approximateDate": null,
+   "boxes": [
+    "CP81"
+   ]
+  },
+  {
+   "slug": "elektra",
+   "name": "Elektra",
+   "alterEgo": "Elektra Natchios",
+   "threat": 4,
+   "affiliations": [
+    "Criminal Syndicate",
+    "Defenders",
+    "Thunderbolts"
+   ],
+   "releaseDate": "2022-03-26",
+   "approximateDate": null,
+   "boxes": [
+    "CP79",
+    "MCP20"
+   ]
+  },
+  {
+   "slug": "hand-ninjas-grunts",
+   "name": "Hand Ninjas",
+   "alterEgo": null,
+   "threat": 0,
+   "affiliations": [],
+   "releaseDate": "2022-03-26",
+   "approximateDate": null,
+   "boxes": [
+    "CP79",
+    "MCP20"
+   ]
+  },
+  {
+   "slug": "nick-fury",
+   "name": "Nick Fury",
+   "alterEgo": "Nicholas J. Fury, Junior",
+   "threat": 4,
+   "affiliations": [
+    "S.H.I.E.L.D."
+   ],
+   "releaseDate": "2022-03-26",
+   "approximateDate": null,
+   "boxes": [
+    "CP55",
+    "MCP03"
+   ]
+  },
+  {
+   "slug": "shield-agents-grunts",
+   "name": "S.H.I.E.L.D. Agents",
+   "alterEgo": null,
+   "threat": 0,
+   "affiliations": [],
+   "releaseDate": "2022-03-26",
+   "approximateDate": null,
+   "boxes": [
+    "CP55",
+    "MCP03"
+   ]
+  },
+  {
+   "slug": "shadowland-daredevil",
+   "name": "Shadowland Daredevil",
+   "alterEgo": "Matt Murdock",
+   "threat": 4,
+   "affiliations": [
+    "Criminal Syndicate"
+   ],
+   "releaseDate": "2022-03-26",
+   "approximateDate": null,
+   "boxes": [
+    "CP79",
+    "MCP20"
+   ]
+  },
+  {
+   "slug": "colossus",
+   "name": "Colossus",
+   "alterEgo": "Piotr Rasputin",
+   "threat": 4,
+   "affiliations": [
+    "Brotherhood of Mutants",
+    "Servants of the Apocalypse",
+    "Uncanny X-Men",
+    "X-Force"
+   ],
+   "releaseDate": "2022-02-11",
+   "approximateDate": null,
+   "boxes": [
+    "CP57",
+    "CP226"
+   ]
+  },
+  {
+   "slug": "gambit",
+   "name": "Gambit",
+   "alterEgo": "Remy LeBeau",
+   "threat": 3,
+   "affiliations": [
+    "Brotherhood of Mutants",
+    "Servants of the Apocalypse",
+    "Uncanny X-Men"
+   ],
+   "releaseDate": "2022-02-11",
+   "approximateDate": null,
+   "boxes": [
+    "CP60",
+    "CP271"
+   ]
+  },
+  {
+   "slug": "honey-badger",
+   "name": "Honey Badger",
+   "alterEgo": "Gabrielle Kinney",
+   "threat": 2,
+   "affiliations": [
+    "New Mutants",
+    "Servants of the Apocalypse",
+    "Uncanny X-Men",
+    "Weapon X",
+    "X-Force"
+   ],
+   "releaseDate": "2022-02-11",
+   "approximateDate": null,
+   "boxes": [
+    "CP71",
+    "CP224"
+   ]
+  },
+  {
+   "slug": "juggernaut",
+   "name": "Juggernaut",
+   "alterEgo": "Cain Marko",
+   "threat": 5,
+   "affiliations": [
+    "Brotherhood of Mutants"
+   ],
+   "releaseDate": "2022-02-11",
+   "approximateDate": null,
+   "boxes": [
+    "CP56",
+    "MCP14"
+   ]
+  },
+  {
+   "slug": "magik",
+   "name": "Magik",
+   "alterEgo": "Illyana Rasputin",
+   "threat": 3,
+   "affiliations": [
+    "Convocation",
+    "New Mutants",
+    "Defenders",
+    "Servants of the Apocalypse",
+    "Uncanny X-Men"
+   ],
+   "releaseDate": "2022-02-11",
+   "approximateDate": null,
+   "boxes": [
+    "CP57",
+    "CP226"
+   ]
+  },
+  {
+   "slug": "rogue",
+   "name": "Rogue",
+   "alterEgo": "Anna Marie LeBeau",
+   "threat": 4,
+   "affiliations": [
+    "Brotherhood of Mutants",
+    "Uncanny X-Men"
+   ],
+   "releaseDate": "2022-02-11",
+   "approximateDate": null,
+   "boxes": [
+    "CP60",
+    "CP271"
+   ]
+  },
+  {
+   "slug": "x-23",
+   "name": "X-23",
+   "alterEgo": "Laura Kinney",
+   "threat": 3,
+   "affiliations": [
+    "Weapon X",
+    "New Mutants",
+    "Uncanny X-Men",
+    "X-Force"
+   ],
+   "releaseDate": "2022-02-11",
+   "approximateDate": null,
+   "boxes": [
+    "CP71",
+    "CP224"
+   ]
+  },
+  {
+   "slug": "hulkbuster",
+   "name": "Hulkbuster",
+   "alterEgo": "Tony Stark",
+   "threat": 6,
+   "affiliations": [
+    "Avengers"
+   ],
+   "releaseDate": "2022-01-15",
+   "approximateDate": null,
+   "boxes": [
+    "CP52",
+    "MCP22"
+   ]
+  },
+  {
+   "slug": "ms-marvel",
+   "name": "Ms. Marvel",
+   "alterEgo": "Kamala Khan",
+   "threat": 3,
+   "affiliations": [
+    "Avengers",
+    "Inhumans"
+   ],
+   "releaseDate": "2022-01-15",
+   "approximateDate": null,
+   "boxes": [
+    "CP62"
+   ]
+  },
+  {
+   "slug": "ancient-one",
+   "name": "Ancient One",
+   "alterEgo": "Ancient One",
+   "threat": 4,
+   "affiliations": [
+    "Convocation",
+    "Defenders"
+   ],
+   "releaseDate": "2021-09-09",
+   "approximateDate": null,
+   "boxes": [
+    "CP64",
+    "CP221"
+   ]
+  },
+  {
+   "slug": "baron-mordo",
+   "name": "Baron Mordo",
+   "alterEgo": "Karl Amadeus Mordo",
+   "threat": 3,
+   "affiliations": [
+    "Convocation",
+    "Cabal"
+   ],
+   "releaseDate": "2021-09-09",
+   "approximateDate": null,
+   "boxes": [
+    "CP64",
+    "CP221"
+   ]
+  },
+  {
+   "slug": "blade",
+   "name": "Blade",
+   "alterEgo": "Eric Brooks",
+   "threat": 4,
+   "affiliations": [
+    "Midnight Sons",
+    "Avengers",
+    "Defenders"
+   ],
+   "releaseDate": "2021-09-09",
+   "approximateDate": null,
+   "boxes": [
+    "CP48",
+    "CP220"
+   ]
+  },
+  {
+   "slug": "clea",
+   "name": "Clea",
+   "alterEgo": "Clea Strange",
+   "threat": 3,
+   "affiliations": [
+    "Convocation",
+    "Defenders"
+   ],
+   "releaseDate": "2021-09-09",
+   "approximateDate": null,
+   "boxes": [
+    "CP67",
+    "CP221"
+   ]
+  },
+  {
+   "slug": "doctor-strange-sorcerer-supreme",
+   "name": "Doctor Strange, Sorcerer Supreme",
+   "alterEgo": "Stephen Vincent Strange",
+   "threat": 5,
+   "affiliations": [
+    "Convocation",
+    "Defenders"
+   ],
+   "releaseDate": "2021-09-09",
+   "approximateDate": null,
+   "boxes": [
+    "CP67",
+    "CP221"
+   ]
+  },
+  {
+   "slug": "doctor-voodoo",
+   "name": "Doctor Voodoo",
+   "alterEgo": "Jericho Drumm",
+   "threat": 4,
+   "affiliations": [
+    "Convocation",
+    "Avengers",
+    "Midnight Sons"
+   ],
+   "releaseDate": "2021-09-09",
+   "approximateDate": null,
+   "boxes": [
+    "CP65",
+    "CP220"
+   ]
+  },
+  {
+   "slug": "dormammu",
+   "name": "Dormammu",
+   "alterEgo": "Dormammu",
+   "threat": 8,
+   "affiliations": [
+    "Dark Dimension"
+   ],
+   "releaseDate": "2021-09-09",
+   "approximateDate": null,
+   "boxes": [
+    "CP33",
+    "CP217"
+   ]
+  },
+  {
+   "slug": "hood",
+   "name": "Hood",
+   "alterEgo": "Parker Robbins",
+   "threat": 3,
+   "affiliations": [
+    "Cabal",
+    "Criminal Syndicate",
+    "Intelligencia"
+   ],
+   "releaseDate": "2021-09-09",
+   "approximateDate": null,
+   "boxes": [
+    "CP65",
+    "CP214"
+   ]
+  },
+  {
+   "slug": "moon-knight",
+   "name": "Moon Knight",
+   "alterEgo": "Marc Spector",
+   "threat": 3,
+   "affiliations": [
+    "Defenders",
+    "Midnight Sons",
+    "Web Warriors"
+   ],
+   "releaseDate": "2021-09-09",
+   "approximateDate": null,
+   "boxes": [
+    "CP48",
+    "CP220"
+   ]
+  },
+  {
+   "slug": "captain-america-sam-wilson",
+   "name": "Captain America",
+   "alterEgo": "Sam Wilson",
+   "threat": 3,
+   "affiliations": [
+    "Avengers",
+    "Mighty Avengers"
+   ],
+   "releaseDate": "2021-07-08",
+   "approximateDate": null,
+   "boxes": [
+    "CP38",
+    "MCP05"
+   ]
+  },
+  {
+   "slug": "cassandra-nova",
+   "name": "Cassandra Nova",
+   "alterEgo": "Cassandra Nova Xavier",
+   "threat": 5,
+   "affiliations": [
+    "Cabal",
+    "Hellfire Club",
+    "Sentinels",
+    "Servants of the Apocalypse"
+   ],
+   "releaseDate": "2021-07-08",
+   "approximateDate": null,
+   "boxes": [
+    "CP53",
+    "CP236"
+   ]
+  },
+  {
+   "slug": "jean-grey",
+   "name": "Jean Grey",
+   "alterEgo": "Jean Grey",
+   "threat": 5,
+   "affiliations": [
+    "Uncanny X-Men"
+   ],
+   "releaseDate": "2021-07-08",
+   "approximateDate": null,
+   "boxes": [
+    "CP53",
+    "MCP13"
+   ]
+  },
+  {
+   "slug": "omega-red",
+   "name": "Omega Red",
+   "alterEgo": "Arkady Gregorivich Rossovich",
+   "threat": 4,
+   "affiliations": [
+    "Cabal",
+    "Criminal Syndicate",
+    "Hellfire Club",
+    "Winter Guard"
+   ],
+   "releaseDate": "2021-07-08",
+   "approximateDate": null,
+   "boxes": [
+    "CP54",
+    "MCP14"
+   ]
+  },
+  {
+   "slug": "war-machine",
+   "name": "War Machine",
+   "alterEgo": "James Rhodes",
+   "threat": 3,
+   "affiliations": [
+    "Avengers",
+    "S.H.I.E.L.D."
+   ],
+   "releaseDate": "2021-07-08",
+   "approximateDate": null,
+   "boxes": [
+    "CP38",
+    "MCP05"
+   ]
+  },
+  {
+   "slug": "amazing-spider-man",
+   "name": "Amazing Spider-Man",
+   "alterEgo": "Peter Parker",
+   "threat": 5,
+   "affiliations": [
+    "Web Warriors",
+    "Defenders"
+   ],
+   "releaseDate": "2021-06-24",
+   "approximateDate": null,
+   "boxes": [
+    "CP37",
+    "CP234"
+   ]
+  },
+  {
+   "slug": "black-cat",
+   "name": "Black Cat",
+   "alterEgo": "Felicia Hardy",
+   "threat": 3,
+   "affiliations": [
+    "A-Force",
+    "Criminal Syndicate",
+    "Midnight Sons",
+    "Spider Foes",
+    "Web Warriors"
+   ],
+   "releaseDate": "2021-06-24",
+   "approximateDate": null,
+   "boxes": [
+    "CP37",
+    "CP234"
+   ]
+  },
+  {
+   "slug": "carnage",
+   "name": "Carnage",
+   "alterEgo": "Cletus Kasady",
+   "threat": 4,
+   "affiliations": [
+    "Spider Foes"
+   ],
+   "releaseDate": "2021-06-24",
+   "approximateDate": null,
+   "boxes": [
+    "CP50",
+    "CP272"
+   ]
+  },
+  {
+   "slug": "kraven-the-hunter",
+   "name": "Kraven the Hunter",
+   "alterEgo": "Sergei Nikolaevich Kravinoff",
+   "threat": 3,
+   "affiliations": [
+    "Criminal Syndicate",
+    "Spider Foes"
+   ],
+   "releaseDate": "2021-06-24",
+   "approximateDate": null,
+   "boxes": [
+    "CP58",
+    "CP148",
+    "CP272"
+   ]
+  },
+  {
+   "slug": "lizard",
+   "name": "Lizard",
+   "alterEgo": "Curtis Connors",
+   "threat": 3,
+   "affiliations": [
+    "Spider Foes"
+   ],
+   "releaseDate": "2021-06-24",
+   "approximateDate": null,
+   "boxes": [
+    "CP58",
+    "CP148",
+    "CP272"
+   ]
+  },
+  {
+   "slug": "mysterio",
+   "name": "Mysterio",
+   "alterEgo": "Quentin Beck",
+   "threat": 3,
+   "affiliations": [
+    "Cabal",
+    "Criminal Syndicate",
+    "Spider Foes"
+   ],
+   "releaseDate": "2021-06-24",
+   "approximateDate": null,
+   "boxes": [
+    "CP50",
+    "CP272"
+   ]
+  },
+  {
+   "slug": "bob-agent-of-hydra",
+   "name": "Bob, Agent of Hydra",
+   "alterEgo": "Robert Dobalina",
+   "threat": 2,
+   "affiliations": [
+    "Cabal",
+    "Hydra"
+   ],
+   "releaseDate": "2021-06-10",
+   "approximateDate": null,
+   "boxes": [
+    "CP45"
+   ]
+  },
+  {
+   "slug": "cable",
+   "name": "Cable",
+   "alterEgo": "Nathan Summers",
+   "threat": 5,
+   "affiliations": [
+    "X-Force",
+    "Avengers",
+    "New Mutants",
+    "Servants of the Apocalypse",
+    "Uncanny X-Men"
+   ],
+   "releaseDate": "2021-06-10",
+   "approximateDate": null,
+   "boxes": [
+    "CP47",
+    "CP224"
+   ]
+  },
+  {
+   "slug": "deadpool",
+   "name": "Deadpool",
+   "alterEgo": "Wade Wilson",
+   "threat": 3,
+   "affiliations": [
+    "Avengers",
+    "Servants of the Apocalypse",
+    "Thunderbolts",
+    "Weapon X",
+    "X-Force"
+   ],
+   "releaseDate": "2021-06-10",
+   "approximateDate": null,
+   "boxes": [
+    "CP45",
+    "MCP27"
+   ]
+  },
+  {
+   "slug": "domino",
+   "name": "Domino",
+   "alterEgo": "Neena Thurman",
+   "threat": 3,
+   "affiliations": [
+    "A-Force",
+    "Uncanny X-Men",
+    "Weapon X",
+    "X-Force"
+   ],
+   "releaseDate": "2021-06-10",
+   "approximateDate": null,
+   "boxes": [
+    "CP47",
+    "CP224"
+   ]
+  },
+  {
+   "slug": "iron-fist",
+   "name": "Iron Fist",
+   "alterEgo": "Danny Rand",
+   "threat": 3,
+   "affiliations": [
+    "Avengers",
+    "Defenders",
+    "Midnight Sons",
+    "Thunderbolts"
+   ],
+   "releaseDate": "2021-06-10",
+   "approximateDate": null,
+   "boxes": [
+    "CP49",
+    "CP219"
+   ]
+  },
+  {
+   "slug": "luke-cage",
+   "name": "Luke Cage",
+   "alterEgo": "Carl Lucas",
+   "threat": 3,
+   "affiliations": [
+    "Avengers",
+    "Defenders",
+    "Mighty Avengers",
+    "Thunderbolts"
+   ],
+   "releaseDate": "2021-06-10",
+   "approximateDate": null,
+   "boxes": [
+    "CP49",
+    "CP219"
+   ]
+  },
+  {
+   "slug": "mister-sinister",
+   "name": "Mister Sinister",
+   "alterEgo": "Nathaniel Essex",
+   "threat": 4,
+   "affiliations": [
+    "Cabal",
+    "Hellfire Club",
+    "Servants of the Apocalypse"
+   ],
+   "releaseDate": "2021-05-14",
+   "approximateDate": null,
+   "boxes": [
+    "CP46",
+    "MCP14"
+   ]
+  },
+  {
+   "slug": "quicksilver",
+   "name": "Quicksilver",
+   "alterEgo": "Pietro Maximoff",
+   "threat": 3,
+   "affiliations": [
+    "Avengers",
+    "Brotherhood of Mutants",
+    "Inhumans",
+    "X-Factor"
+   ],
+   "releaseDate": "2021-05-06",
+   "approximateDate": null,
+   "boxes": [
+    "CP63",
+    "MCP15"
+   ]
+  },
+  {
+   "slug": "scarlet-witch",
+   "name": "Scarlet Witch",
+   "alterEgo": "Wanda Maximoff",
+   "threat": 5,
+   "affiliations": [
+    "Convocation",
+    "A-Force",
+    "Avengers",
+    "Brotherhood of Mutants",
+    "Defenders"
+   ],
+   "releaseDate": "2021-05-06",
+   "approximateDate": null,
+   "boxes": [
+    "CP63",
+    "MCP15"
+   ]
+  },
+  {
+   "slug": "sin",
+   "name": "Sin",
+   "alterEgo": "Sinthea Schmidt",
+   "threat": 3,
+   "affiliations": [
+    "Cabal",
+    "Criminal Syndicate",
+    "Hydra"
+   ],
+   "releaseDate": "2021-05-06",
+   "approximateDate": null,
+   "boxes": [
+    "CP61"
+   ]
+  },
+  {
+   "slug": "viper",
+   "name": "Viper",
+   "alterEgo": "Ophelia Sarkissian",
+   "threat": 3,
+   "affiliations": [
+    "Cabal",
+    "Hydra",
+    "Intelligencia"
+   ],
+   "releaseDate": "2021-05-06",
+   "approximateDate": null,
+   "boxes": [
+    "CP61"
+   ]
+  },
+  {
+   "slug": "black-bolt",
+   "name": "Black Bolt",
+   "alterEgo": "Blackagar Boltagon",
+   "threat": 5,
+   "affiliations": [
+    "Inhumans"
+   ],
+   "releaseDate": "2021-02-12",
+   "approximateDate": null,
+   "boxes": [
+    "CP34",
+    "CP218"
+   ]
+  },
+  {
+   "slug": "crystal",
+   "name": "Crystal",
+   "alterEgo": "Crystalia Amaquelin",
+   "threat": 3,
+   "affiliations": [
+    "A-Force",
+    "Inhumans"
+   ],
+   "releaseDate": "2021-02-12",
+   "approximateDate": null,
+   "boxes": [
+    "CP35",
+    "CP218"
+   ]
+  },
+  {
+   "slug": "lockjaw",
+   "name": "Lockjaw",
+   "alterEgo": "Lockjaw",
+   "threat": 3,
+   "affiliations": [
+    "Inhumans"
+   ],
+   "releaseDate": "2021-02-12",
+   "approximateDate": null,
+   "boxes": [
+    "CP35",
+    "CP218"
+   ]
+  },
+  {
+   "slug": "medusa",
+   "name": "Medusa",
+   "alterEgo": "Medusalith Amaquelin-Boltagon",
+   "threat": 4,
+   "affiliations": [
+    "Inhumans",
+    "A-Force"
+   ],
+   "releaseDate": "2021-02-12",
+   "approximateDate": null,
+   "boxes": [
+    "CP34",
+    "CP218"
+   ]
+  },
+  {
+   "slug": "angela",
+   "name": "Angela",
+   "alterEgo": "Aldrif Odinsdottir",
+   "threat": 5,
+   "affiliations": [
+    "A-Force",
+    "Asgard",
+    "Guardians of the Galaxy"
+   ],
+   "releaseDate": "2021-01-22",
+   "approximateDate": null,
+   "boxes": [
+    "CP28",
+    "CP225",
+    "MCP64"
+   ]
+  },
+  {
+   "slug": "enchantress",
+   "name": "Enchantress",
+   "alterEgo": "Amora",
+   "threat": 4,
+   "affiliations": [
+    "Asgard",
+    "Cabal"
+   ],
+   "releaseDate": "2021-01-22",
+   "approximateDate": null,
+   "boxes": [
+    "CP28",
+    "CP225",
+    "MCP64"
+   ]
+  },
+  {
+   "slug": "she-hulk",
+   "name": "She-Hulk",
+   "alterEgo": "Jennifer Walters",
+   "threat": 6,
+   "affiliations": [
+    "A-Force",
+    "Avengers",
+    "Mighty Avengers",
+    "S.H.I.E.L.D."
+   ],
+   "releaseDate": "2021-01-09",
+   "approximateDate": null,
+   "boxes": [
+    "CP39",
+    "MCP05"
+   ]
+  },
+  {
+   "slug": "beast",
+   "name": "Beast",
+   "alterEgo": "Henry McCoy",
+   "threat": 3,
+   "affiliations": [
+    "Avengers",
+    "Inhumans",
+    "Servants of the Apocalypse",
+    "Uncanny X-Men"
+   ],
+   "releaseDate": "2020-11-13",
+   "approximateDate": null,
+   "boxes": [
+    "CP43",
+    "CP139",
+    "CP271"
+   ]
+  },
+  {
+   "slug": "cyclops",
+   "name": "Cyclops",
+   "alterEgo": "Scott Summers",
+   "threat": 4,
+   "affiliations": [
+    "Uncanny X-Men"
+   ],
+   "releaseDate": "2020-11-13",
+   "approximateDate": null,
+   "boxes": [
+    "CP41",
+    "CP139",
+    "CP271"
+   ]
+  },
+  {
+   "slug": "magneto",
+   "name": "Magneto",
+   "alterEgo": "Max Eisenhardt",
+   "threat": 6,
+   "affiliations": [
+    "Brotherhood of Mutants",
+    "Cabal",
+    "Hellfire Club"
+   ],
+   "releaseDate": "2020-11-13",
+   "approximateDate": null,
+   "boxes": [
+    "CP42",
+    "CP140",
+    "CP271"
+   ]
+  },
+  {
+   "slug": "mystique",
+   "name": "Mystique",
+   "alterEgo": "Raven Darkhölme",
+   "threat": 3,
+   "affiliations": [
+    "Brotherhood of Mutants",
+    "Cabal",
+    "Hellfire Club",
+    "X-Factor"
+   ],
+   "releaseDate": "2020-11-13",
+   "approximateDate": null,
+   "boxes": [
+    "CP43",
+    "CP140",
+    "CP271"
+   ]
+  },
+  {
+   "slug": "sabretooth",
+   "name": "Sabretooth",
+   "alterEgo": "Victor Creed",
+   "threat": 4,
+   "affiliations": [
+    "Brotherhood of Mutants",
+    "Cabal",
+    "Servants of the Apocalypse",
+    "X-Force"
+   ],
+   "releaseDate": "2020-11-13",
+   "approximateDate": null,
+   "boxes": [
+    "CP40",
+    "CP140",
+    "CP271"
+   ]
+  },
+  {
+   "slug": "storm",
+   "name": "Storm",
+   "alterEgo": "Ororo Munroe",
+   "threat": 3,
+   "affiliations": [
+    "Uncanny X-Men",
+    "A-Force",
+    "Hellfire Club",
+    "Wakanda"
+   ],
+   "releaseDate": "2020-11-13",
+   "approximateDate": null,
+   "boxes": [
+    "CP41",
+    "CP139",
+    "CP271"
+   ]
+  },
+  {
+   "slug": "toad",
+   "name": "Toad",
+   "alterEgo": "Mortimer Toynbee",
+   "threat": 2,
+   "affiliations": [
+    "Brotherhood of Mutants",
+    "Servants of the Apocalypse"
+   ],
+   "releaseDate": "2020-11-13",
+   "approximateDate": null,
+   "boxes": [
+    "CP42",
+    "CP140",
+    "CP271"
+   ]
+  },
+  {
+   "slug": "wolverine",
+   "name": "Wolverine",
+   "alterEgo": "James Logan Howlett",
+   "threat": 4,
+   "affiliations": [
+    "Avengers",
+    "Defenders",
+    "Servants of the Apocalypse",
+    "Uncanny X-Men",
+    "X-Force"
+   ],
+   "releaseDate": "2020-11-13",
+   "approximateDate": null,
+   "boxes": [
+    "CP40",
+    "CP139",
+    "CP271"
+   ]
+  },
+  {
+   "slug": "bullseye",
+   "name": "Bullseye",
+   "alterEgo": "Benjamin Poindexter",
+   "threat": 2,
+   "affiliations": [
+    "Cabal",
+    "Criminal Syndicate",
+    "Intelligencia"
+   ],
+   "releaseDate": "2020-10-23",
+   "approximateDate": null,
+   "boxes": [
+    "CP30",
+    "CP214"
+   ]
+  },
+  {
+   "slug": "daredevil",
+   "name": "Daredevil",
+   "alterEgo": "Matt Murdock",
+   "threat": 4,
+   "affiliations": [
+    "Defenders",
+    "Web Warriors"
+   ],
+   "releaseDate": "2020-10-23",
+   "approximateDate": null,
+   "boxes": [
+    "CP30",
+    "CP219"
+   ]
+  },
+  {
+   "slug": "kingpin",
+   "name": "Kingpin",
+   "alterEgo": "Wilson Fisk",
+   "threat": 4,
+   "affiliations": [
+    "Criminal Syndicate",
+    "Cabal",
+    "Spider Foes"
+   ],
+   "releaseDate": "2020-10-23",
+   "approximateDate": null,
+   "boxes": [
+    "CP29",
+    "CP214"
+   ]
+  },
+  {
+   "slug": "ant-man",
+   "name": "Ant-Man",
+   "alterEgo": "Scott Lang",
+   "threat": 3,
+   "affiliations": [
+    "Avengers",
+    "Mighty Avengers"
+   ],
+   "releaseDate": "2020-09-12",
+   "approximateDate": null,
+   "boxes": [
+    "CP26",
+    "MCP05"
+   ]
+  },
+  {
+   "slug": "ghost-rider",
+   "name": "Ghost Rider",
+   "alterEgo": "Johnathon Blaze",
+   "threat": 5,
+   "affiliations": [
+    "Defenders",
+    "Midnight Sons",
+    "Thunderbolts"
+   ],
+   "releaseDate": "2020-09-12",
+   "approximateDate": null,
+   "boxes": [
+    "CP27",
+    "CP220"
+   ]
+  },
+  {
+   "slug": "wasp",
+   "name": "Wasp",
+   "alterEgo": "Janet Van Dyne",
+   "threat": 3,
+   "affiliations": [
+    "A-Force",
+    "Avengers"
+   ],
+   "releaseDate": "2020-09-12",
+   "approximateDate": null,
+   "boxes": [
+    "CP26",
+    "MCP05"
+   ]
+  },
+  {
+   "slug": "doctor-strange",
+   "name": "Doctor Strange",
+   "alterEgo": "Stephen Vincent Strange",
+   "threat": 5,
+   "affiliations": [
+    "Defenders",
+    "Convocation",
+    "Midnight Sons"
+   ],
+   "releaseDate": "2020-09-11",
+   "approximateDate": null,
+   "boxes": [
+    "CP23",
+    "CP219"
+   ]
+  },
+  {
+   "slug": "wong",
+   "name": "Wong",
+   "alterEgo": "Wong",
+   "threat": 2,
+   "affiliations": [
+    "Convocation",
+    "Defenders",
+    "Midnight Sons"
+   ],
+   "releaseDate": "2020-09-11",
+   "approximateDate": null,
+   "boxes": [
+    "CP23",
+    "CP219"
+   ]
+  },
+  {
+   "slug": "punisher",
+   "name": "Punisher",
+   "alterEgo": "Frank Castle",
+   "threat": 3,
+   "affiliations": [
+    "Defenders",
+    "Thunderbolts"
+   ],
+   "releaseDate": "2020-09-10",
+   "approximateDate": null,
+   "boxes": [
+    "CP32"
+   ]
+  },
+  {
+   "slug": "taskmaster",
+   "name": "Taskmaster",
+   "alterEgo": "Anthony Masters",
+   "threat": 3,
+   "affiliations": [
+    "Criminal Syndicate",
+    "Hydra",
+    "S.H.I.E.L.D.",
+    "Thunderbolts"
+   ],
+   "releaseDate": "2020-09-10",
+   "approximateDate": null,
+   "boxes": [
+    "CP32"
+   ]
+  },
+  {
+   "slug": "ghost-spider",
+   "name": "Ghost-Spider",
+   "alterEgo": "Gwen Stacy",
+   "threat": 3,
+   "affiliations": [
+    "Web Warriors"
+   ],
+   "releaseDate": "2020-08-14",
+   "approximateDate": null,
+   "boxes": [
+    "CP10",
+    "CP146"
+   ]
+  },
+  {
+   "slug": "green-goblin",
+   "name": "Green Goblin",
+   "alterEgo": "Norman Osborn",
+   "threat": 4,
+   "affiliations": [
+    "Spider Foes",
+    "Criminal Syndicate"
+   ],
+   "releaseDate": "2020-08-14",
+   "approximateDate": null,
+   "boxes": [
+    "CP21",
+    "CP148",
+    "CP272"
+   ]
+  },
+  {
+   "slug": "spider-man-miles-morales",
+   "name": "Spider-Man",
+   "alterEgo": "Miles Morales",
+   "threat": 3,
+   "affiliations": [
+    "Web Warriors"
+   ],
+   "releaseDate": "2020-08-14",
+   "approximateDate": null,
+   "boxes": [
+    "CP10",
+    "CP146"
+   ]
+  },
+  {
+   "slug": "corvus-glaive",
+   "name": "Corvus Glaive",
+   "alterEgo": "Corvus Glaive",
+   "threat": 4,
+   "affiliations": [
+    "Black Order"
+   ],
+   "releaseDate": "2020-08-01",
+   "approximateDate": null,
+   "boxes": [
+    "CP15",
+    "CP159"
+   ]
+  },
+  {
+   "slug": "proxima-midnight",
+   "name": "Proxima Midnight",
+   "alterEgo": "Proxima Midnight",
+   "threat": 3,
+   "affiliations": [
+    "Black Order"
+   ],
+   "releaseDate": "2020-08-01",
+   "approximateDate": null,
+   "boxes": [
+    "CP15",
+    "CP159"
+   ]
+  },
+  {
+   "slug": "thanos-the-mad-titan",
+   "name": "Thanos, The Mad Titan",
+   "alterEgo": "Thanos",
+   "threat": 6,
+   "affiliations": [
+    "Black Order"
+   ],
+   "releaseDate": "2020-07-10",
+   "approximateDate": null,
+   "boxes": [
+    "CP25",
+    "MCP23"
+   ]
+  },
+  {
+   "slug": "black-dwarf",
+   "name": "Black Dwarf",
+   "alterEgo": "Black Dwarf",
+   "threat": 4,
+   "affiliations": [
+    "Black Order"
+   ],
+   "releaseDate": "2020-06-29",
+   "approximateDate": null,
+   "boxes": [
+    "CP19",
+    "CP159"
+   ]
+  },
+  {
+   "slug": "ebony-maw",
+   "name": "Ebony Maw",
+   "alterEgo": "Ebony Maw",
+   "threat": 5,
+   "affiliations": [
+    "Black Order"
+   ],
+   "releaseDate": "2020-06-29",
+   "approximateDate": null,
+   "boxes": [
+    "CP19",
+    "CP159"
+   ]
+  },
+  {
+   "slug": "drax-the-destroyer",
+   "name": "Drax the Destroyer",
+   "alterEgo": "Drax",
+   "threat": 3,
+   "affiliations": [
+    "Guardians of the Galaxy"
+   ],
+   "releaseDate": "2020-06-11",
+   "approximateDate": null,
+   "boxes": [
+    "CP20",
+    "CP223",
+    "MCP65"
+   ]
+  },
+  {
+   "slug": "ronan-the-accuser",
+   "name": "Ronan the Accuser",
+   "alterEgo": "Ronan the Accuser",
+   "threat": 4,
+   "affiliations": [
+    "Guardians of the Galaxy",
+    "Inhumans"
+   ],
+   "releaseDate": "2020-06-11",
+   "approximateDate": null,
+   "boxes": [
+    "CP20",
+    "CP223",
+    "MCP65"
+   ]
+  },
+  {
+   "slug": "black-widow-agent-of-shield",
+   "name": "Black Widow, Agent of S.H.I.E.L.D.",
+   "alterEgo": "Natasha Romanoff",
+   "threat": 3,
+   "affiliations": [
+    "A-Force",
+    "Avengers",
+    "S.H.I.E.L.D."
+   ],
+   "releaseDate": "2020-05-07",
+   "approximateDate": null,
+   "boxes": [
+    "CP24",
+    "MCP03"
+   ]
+  },
+  {
+   "slug": "hawkeye",
+   "name": "Hawkeye",
+   "alterEgo": "Clinton Barton",
+   "threat": 3,
+   "affiliations": [
+    "Avengers",
+    "Defenders",
+    "S.H.I.E.L.D."
+   ],
+   "releaseDate": "2020-05-07",
+   "approximateDate": null,
+   "boxes": [
+    "CP24",
+    "MCP03"
+   ]
+  },
+  {
+   "slug": "gamora",
+   "name": "Gamora",
+   "alterEgo": "Gamora",
+   "threat": 4,
+   "affiliations": [
+    "A-Force",
+    "Guardians of the Galaxy"
+   ],
+   "releaseDate": "2020-04-24",
+   "approximateDate": null,
+   "boxes": [
+    "CP16",
+    "CP223",
+    "MCP65"
+   ]
+  },
+  {
+   "slug": "nebula",
+   "name": "Nebula",
+   "alterEgo": "Nebula",
+   "threat": 2,
+   "affiliations": [
+    "Black Order",
+    "Guardians of the Galaxy"
+   ],
+   "releaseDate": "2020-04-24",
+   "approximateDate": null,
+   "boxes": [
+    "CP16",
+    "CP223",
+    "MCP65"
+   ]
+  },
+  {
+   "slug": "groot",
+   "name": "Groot",
+   "alterEgo": "I Am Groot",
+   "threat": 3,
+   "affiliations": [
+    "Guardians of the Galaxy"
+   ],
+   "releaseDate": "2020-03-13",
+   "approximateDate": null,
+   "boxes": [
+    "CP17",
+    "CP222",
+    "MCP65"
+   ]
+  },
+  {
+   "slug": "rocket-raccoon",
+   "name": "Rocket Raccoon",
+   "alterEgo": "Rocket Raccoon",
+   "threat": 2,
+   "affiliations": [
+    "Guardians of the Galaxy"
+   ],
+   "releaseDate": "2020-03-13",
+   "approximateDate": null,
+   "boxes": [
+    "CP17",
+    "CP222",
+    "MCP65"
+   ]
+  },
+  {
+   "slug": "star-lord",
+   "name": "Star-Lord",
+   "alterEgo": "Peter Quill",
+   "threat": 3,
+   "affiliations": [
+    "Guardians of the Galaxy"
+   ],
+   "releaseDate": "2020-03-13",
+   "approximateDate": null,
+   "boxes": [
+    "CP18",
+    "CP222",
+    "MCP65"
+   ]
+  },
+  {
+   "slug": "vision",
+   "name": "Vision",
+   "alterEgo": "Victor Shade",
+   "threat": 4,
+   "affiliations": [
+    "Avengers"
+   ],
+   "releaseDate": "2020-03-06",
+   "approximateDate": null,
+   "boxes": [
+    "CP13",
+    "MCP22"
+   ]
+  },
+  {
+   "slug": "winter-soldier",
+   "name": "Winter Soldier",
+   "alterEgo": "James \"Bucky\" Barnes",
+   "threat": 3,
+   "affiliations": [
+    "S.H.I.E.L.D."
+   ],
+   "releaseDate": "2020-03-06",
+   "approximateDate": null,
+   "boxes": [
+    "CP13",
+    "MCP22"
+   ]
+  },
+  {
+   "slug": "hela-queen-of-hel",
+   "name": "Hela, Queen of Hel",
+   "alterEgo": "Hela",
+   "threat": 4,
+   "affiliations": [
+    "Asgard"
+   ],
+   "releaseDate": "2020-01-31",
+   "approximateDate": null,
+   "boxes": [
+    "CP12",
+    "CP138"
+   ]
+  },
+  {
+   "slug": "loki-god-of-mischief",
+   "name": "Loki, God of Mischief",
+   "alterEgo": "Loki Laufeyson",
+   "threat": 4,
+   "affiliations": [
+    "Asgard",
+    "Cabal"
+   ],
+   "releaseDate": "2020-01-31",
+   "approximateDate": null,
+   "boxes": [
+    "CP12",
+    "CP138"
+   ]
+  },
+  {
+   "slug": "thor-prince-of-asgard",
+   "name": "Thor, Prince of Asgard",
+   "alterEgo": "Thor Odinson",
+   "threat": 5,
+   "affiliations": [
+    "Asgard",
+    "Avengers"
+   ],
+   "releaseDate": "2020-01-31",
+   "approximateDate": null,
+   "boxes": [
+    "CP11",
+    "CP138"
+   ]
+  },
+  {
+   "slug": "valkyrie",
+   "name": "Valkyrie",
+   "alterEgo": "Brunnhilde",
+   "threat": 3,
+   "affiliations": [
+    "A-Force",
+    "Asgard",
+    "Defenders"
+   ],
+   "releaseDate": "2020-01-31",
+   "approximateDate": null,
+   "boxes": [
+    "CP11",
+    "CP138"
+   ]
+  },
+  {
+   "slug": "black-panther",
+   "name": "Black Panther",
+   "alterEgo": "T‘Challa",
+   "threat": 4,
+   "affiliations": [
+    "Wakanda",
+    "Avengers"
+   ],
+   "releaseDate": "2019-12-13",
+   "approximateDate": null,
+   "boxes": [
+    "CP07",
+    "CP147"
+   ]
+  },
+  {
+   "slug": "killmonger",
+   "name": "Killmonger",
+   "alterEgo": "N‘Jadaka",
+   "threat": 4,
+   "affiliations": [
+    "Cabal",
+    "Criminal Syndicate",
+    "Intelligencia",
+    "Wakanda"
+   ],
+   "releaseDate": "2019-12-13",
+   "approximateDate": null,
+   "boxes": [
+    "CP07",
+    "CP147"
+   ]
+  },
+  {
+   "slug": "okoye",
+   "name": "Okoye",
+   "alterEgo": "Okoye",
+   "threat": 2,
+   "affiliations": [
+    "A-Force",
+    "Wakanda"
+   ],
+   "releaseDate": "2019-12-13",
+   "approximateDate": null,
+   "boxes": [
+    "CP08",
+    "CP147"
+   ]
+  },
+  {
+   "slug": "shuri",
+   "name": "Shuri",
+   "alterEgo": "Shuri",
+   "threat": 3,
+   "affiliations": [
+    "A-Force",
+    "Wakanda"
+   ],
+   "releaseDate": "2019-12-13",
+   "approximateDate": null,
+   "boxes": [
+    "CP08",
+    "CP147"
+   ]
+  },
+  {
+   "slug": "venom",
+   "name": "Venom",
+   "alterEgo": "Eddie Brock",
+   "threat": 4,
+   "affiliations": [
+    "Spider Foes",
+    "Web Warriors"
+   ],
+   "releaseDate": "2019-12-13",
+   "approximateDate": null,
+   "boxes": [
+    "CP09",
+    "CP146"
+   ]
+  },
+  {
+   "slug": "baron-zemo",
+   "name": "Baron Zemo",
+   "alterEgo": "Helmut Zemo",
+   "threat": 3,
+   "affiliations": [
+    "Cabal",
+    "Hydra"
+   ],
+   "releaseDate": "2019-11-15",
+   "approximateDate": null,
+   "boxes": [
+    "CP01",
+    "CP142"
+   ]
+  },
+  {
+   "slug": "black-widow",
+   "name": "Black Widow",
+   "alterEgo": "Natasha Romanoff",
+   "threat": 2,
+   "affiliations": [
+    "A-Force",
+    "Avengers",
+    "Mighty Avengers",
+    "S.H.I.E.L.D.",
+    "Winter Guard"
+   ],
+   "releaseDate": "2019-11-15",
+   "approximateDate": null,
+   "boxes": [
+    "CP01",
+    "CP141"
+   ]
+  },
+  {
+   "slug": "captain-america",
+   "name": "Captain America",
+   "alterEgo": "Steve Rogers",
+   "threat": 4,
+   "affiliations": [
+    "Avengers"
+   ],
+   "releaseDate": "2019-11-15",
+   "approximateDate": null,
+   "boxes": [
+    "CP01",
+    "CP141"
+   ]
+  },
+  {
+   "slug": "captain-marvel",
+   "name": "Captain Marvel",
+   "alterEgo": "Carol Danvers",
+   "threat": 4,
+   "affiliations": [
+    "A-Force",
+    "Avengers"
+   ],
+   "releaseDate": "2019-11-15",
+   "approximateDate": null,
+   "boxes": [
+    "CP01",
+    "CP141"
+   ]
+  },
+  {
+   "slug": "crossbones",
+   "name": "Crossbones",
+   "alterEgo": "Brock Rumlow",
+   "threat": 3,
+   "affiliations": [
+    "Cabal",
+    "Criminal Syndicate",
+    "Hydra",
+    "Intelligencia"
+   ],
+   "releaseDate": "2019-11-15",
+   "approximateDate": null,
+   "boxes": [
+    "CP01",
+    "CP142"
+   ]
+  },
+  {
+   "slug": "doctor-octopus",
+   "name": "Doctor Octopus",
+   "alterEgo": "Otto Octavius",
+   "threat": 3,
+   "affiliations": [
+    "Spider Foes"
+   ],
+   "releaseDate": "2019-11-15",
+   "approximateDate": null,
+   "boxes": [
+    "CP01",
+    "CP148"
+   ]
+  },
+  {
+   "slug": "hulk",
+   "name": "Hulk",
+   "alterEgo": "Bruce Banner",
+   "threat": 6,
+   "affiliations": [
+    "Avengers",
+    "Defenders"
+   ],
+   "releaseDate": "2019-11-15",
+   "approximateDate": null,
+   "boxes": [
+    "CP04",
+    "MCP22"
+   ]
+  },
+  {
+   "slug": "iron-man",
+   "name": "Iron Man",
+   "alterEgo": "Tony Stark",
+   "threat": 3,
+   "affiliations": [
+    "Avengers",
+    "Mighty Avengers",
+    "S.H.I.E.L.D."
+   ],
+   "releaseDate": "2019-11-15",
+   "approximateDate": null,
+   "boxes": [
+    "CP01",
+    "CP141"
+   ]
+  },
+  {
+   "slug": "modok",
+   "name": "M.O.D.O.K.",
+   "alterEgo": "George Tarleton",
+   "threat": 5,
+   "affiliations": [
+    "Cabal",
+    "Criminal Syndicate",
+    "Intelligencia"
+   ],
+   "releaseDate": "2019-11-15",
+   "approximateDate": null,
+   "boxes": [
+    "CP05",
+    "CP214"
+   ]
+  },
+  {
+   "slug": "red-skull",
+   "name": "Red Skull",
+   "alterEgo": "Johann Schmidt",
+   "threat": 4,
+   "affiliations": [
+    "Cabal",
+    "Hydra"
+   ],
+   "releaseDate": "2019-11-15",
+   "approximateDate": null,
+   "boxes": [
+    "CP01",
+    "CP142"
+   ]
+  },
+  {
+   "slug": "spider-man",
+   "name": "Spider-Man",
+   "alterEgo": "Peter Parker",
+   "threat": 4,
+   "affiliations": [
+    "Defenders",
+    "Web Warriors"
+   ],
+   "releaseDate": "2019-11-15",
+   "approximateDate": null,
+   "boxes": [
+    "CP01",
+    "CP146"
+   ]
+  },
+  {
+   "slug": "ultron",
+   "name": "Ultron",
+   "alterEgo": "Ultron",
+   "threat": 4,
+   "affiliations": [
+    "Cabal"
+   ],
+   "releaseDate": "2019-11-15",
+   "approximateDate": null,
+   "boxes": [
+    "CP01",
+    "CP142"
+   ]
+  }
+ ]
+}

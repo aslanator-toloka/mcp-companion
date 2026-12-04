@@ -36,6 +36,28 @@ npm run test:e2e
 
 JSON requests revalidate cached data. The build versions the JS/CSS and tournament snapshot URLs. Publishing changes no browser localStorage collection, wishlist, roster or battle records.
 
+### Release dates
+
+`data/releases.json` is the release timeline behind the Релизы screen: every
+model and box set with its release date, rebuilt from the same Jarvis API as the
+catalogue.
+
+```
+node scripts/refresh-releases.mjs
+```
+
+It reads `/api/box_sets` and `/api/characters` only, carries no gameplay data,
+and drops alternate sculpts so a model is not counted twice. It refuses to
+publish if a model or box that was present has disappeared, since that would
+rewrite history rather than extend it.
+
+It is deliberately separate from `data/catalog.json`, which holds only released
+models because character roles and their provenance must stay in step with it.
+`data/releases.json` also carries announced-but-unreleased models and boxes, and
+`tests/releases.test.cjs` checks that the two agree on every model that has
+shipped. Nothing stores an "upcoming" flag: the screen compares the stored dates
+with the current day, so the file cannot go stale on the shelf.
+
 ### Character roles after a catalog refresh
 
 Role assignments live in `data/character-roles.json`; their internal card versions,

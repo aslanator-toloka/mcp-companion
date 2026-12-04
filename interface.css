@@ -1438,3 +1438,223 @@ dialog {
     padding-left: 12px;
   }
 }
+
+/* Releases screen: upcoming boxes, then the shipped timeline by year. */
+#releases-screen .rel-workspace {
+  display: grid;
+  gap: 18px;
+}
+#releases-screen .rel-head h1 {
+  margin: 2px 0 6px;
+}
+#releases-screen .rel-head p {
+  margin: 0;
+  opacity: 0.8;
+}
+#releases-screen .rel-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+  background: var(--surface, #141b26);
+  border: 1px solid var(--border, #2a3444);
+  border-radius: 14px;
+  padding: 12px;
+}
+#releases-screen .rel-filters label {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+#releases-screen .rel-search input {
+  min-width: 200px;
+}
+#releases-screen .rel-count {
+  margin: 0;
+  margin-left: auto;
+  opacity: 0.8;
+  font-variant-numeric: tabular-nums;
+}
+#releases-screen .rel-filters button {
+  border: 1px solid var(--border, #2a3444);
+  background: transparent;
+  color: inherit;
+  border-radius: 999px;
+  padding: 8px 16px;
+  font: inherit;
+  cursor: pointer;
+  min-height: 40px;
+}
+#releases-screen .rel-section h2 {
+  margin: 0 0 4px;
+}
+#releases-screen .rel-note {
+  margin: 0 0 10px;
+  font-size: 13px;
+  opacity: 0.8;
+}
+#releases-screen .rel-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 12px;
+}
+#releases-screen .rel-year {
+  margin-top: 18px;
+}
+/* Only the year heading sticks; a descendant selector would also catch every
+   box title inside the year. */
+#releases-screen .rel-year > h3 {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  margin: 0 0 8px;
+  position: sticky;
+  top: calc(var(--app-chrome-height) + 4px);
+  background: var(--bg, #0d131c);
+  padding: 6px 0;
+  z-index: 1;
+}
+#releases-screen .rel-year > h3 small {
+  font-weight: 400;
+  opacity: 0.7;
+}
+#releases-screen .rel-box {
+  background: var(--surface, #141b26);
+  border: 1px solid var(--border, #2a3444);
+  border-radius: 14px;
+  padding: 12px;
+  display: grid;
+  gap: 8px;
+  align-content: start;
+}
+#releases-screen .rel-box.is-upcoming {
+  border-color: color-mix(in srgb, var(--accent, #2563eb) 60%, transparent);
+  background: color-mix(in srgb, var(--accent, #2563eb) 10%, var(--surface, #141b26));
+}
+#releases-screen .rel-box-head {
+  display: flex;
+  gap: 10px;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+#releases-screen .rel-box-head h3 {
+  margin: 0;
+  font-size: 16px;
+}
+#releases-screen .rel-box-meta {
+  margin: 2px 0 0;
+  font-size: 12px;
+  opacity: 0.75;
+}
+#releases-screen .rel-countdown {
+  white-space: nowrap;
+  font-size: 12px;
+  font-weight: 650;
+  border-radius: 999px;
+  padding: 4px 10px;
+  background: var(--accent, #2563eb);
+  color: #fff;
+}
+#releases-screen .rel-models {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 6px;
+}
+#releases-screen .rel-model {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+  border-top: 1px solid var(--border, #2a3444);
+  padding-top: 6px;
+}
+#releases-screen .rel-model-name {
+  display: grid;
+}
+#releases-screen .rel-model-name small {
+  opacity: 0.7;
+}
+#releases-screen .rel-model-meta {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  opacity: 0.85;
+}
+#releases-screen .rel-threat {
+  display: inline-grid;
+  place-items: center;
+  min-width: 22px;
+  height: 22px;
+  border-radius: 999px;
+  border: 1px solid var(--border, #2a3444);
+  font-size: 12px;
+  font-variant-numeric: tabular-nums;
+}
+#releases-screen .rel-empty {
+  margin: 0;
+  opacity: 0.75;
+  font-size: 13px;
+}
+#releases-screen .rel-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+#releases-screen .rel-table th,
+#releases-screen .rel-table td {
+  text-align: left;
+  padding: 8px 10px;
+  border-bottom: 1px solid var(--border, #2a3444);
+  vertical-align: top;
+}
+#releases-screen .rel-table thead th {
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  opacity: 0.75;
+  position: sticky;
+  top: calc(var(--app-chrome-height) + 4px);
+  background: var(--bg, #0d131c);
+}
+#releases-screen .rel-table th[scope="row"] {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+#releases-screen .rel-table tr.is-upcoming {
+  background: color-mix(in srgb, var(--accent, #2563eb) 12%, transparent);
+}
+#releases-screen .rel-soon {
+  margin-left: 8px;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  border-radius: 999px;
+  padding: 2px 8px;
+  background: var(--accent, #2563eb);
+  color: #fff;
+}
+@media (max-width: 700px) {
+  #releases-screen .rel-count {
+    margin-left: 0;
+  }
+  #releases-screen .rel-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  #releases-screen .rel-table thead {
+    display: none;
+  }
+  #releases-screen .rel-table tr {
+    display: grid;
+    gap: 2px;
+    padding: 8px 0;
+    border-bottom: 1px solid var(--border, #2a3444);
+  }
+  #releases-screen .rel-table td,
+  #releases-screen .rel-table th {
+    border: 0;
+    padding: 2px 0;
+  }
+}
