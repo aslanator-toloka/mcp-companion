@@ -2,7 +2,7 @@
   "version": "player-adjusted-v1",
   "archivePeriod": [
     "2026-08-10",
-    "2026-12-06"
+    "2026-12-09"
   ],
   "parameters": {
     "version": "player-adjusted-v1",
@@ -13,25 +13,25 @@
     "rosterSize": 10
   },
   "diagnostics": {
-    "performances": 3566,
-    "players": 1824,
-    "events": 357,
+    "performances": 3581,
+    "players": 1829,
+    "events": 359,
     "excluded": {
       "variants": 60,
       "incomplete": 174,
       "nonIndividual": 16,
-      "provisional": 40
+      "provisional": 25
     },
     "iterations": 46,
-    "residual": 4.3385113959719915e-8
+    "residual": 5.45819959951781e-8
   },
   "validation": {
     "cutoff": "2026-11-14",
     "train": 2785,
-    "test": 781,
-    "knownPlayers": 615,
-    "adjustedWinFractionRMSE": 0.26371788283688885,
-    "skillOnlyWinFractionRMSE": 0.25866113894671,
+    "test": 796,
+    "knownPlayers": 625,
+    "adjustedWinFractionRMSE": 0.2641150268821285,
+    "skillOnlyWinFractionRMSE": 0.2601128455092109,
     "note": "Chronological, whole events; win-fraction prediction is not validation of causal character effects. Baseline uses the same player/event model with character coefficients suppressed."
   },
   "bootstrap": {
@@ -42,54 +42,80 @@
   },
   "estimates": [
     {
+      "id": "blade",
+      "appearances": 122,
+      "players": 99,
+      "switchers": 48,
+      "permanent": 51,
+      "value": 7.280517631379338,
+      "bootstrap90": [
+        2.0773007246265305,
+        10.344220097600957
+      ],
+      "signAgreement": 0.99
+    },
+    {
+      "id": "ultimate-spider-man",
+      "appearances": 713,
+      "players": 449,
+      "switchers": 237,
+      "permanent": 212,
+      "value": 7.224057740958402,
+      "bootstrap90": [
+        5.2644212434989655,
+        9.239284969898199
+      ],
+      "signAgreement": 1
+    },
+    {
       "id": "the-leader",
       "appearances": 42,
       "players": 39,
       "switchers": 34,
       "permanent": 5,
-      "value": 7.364484634454442,
+      "value": 7.189330726556603,
       "bootstrap90": [
-        3.4549097363777204,
-        10.33531059715325
-      ],
-      "signAgreement": 0.99
-    },
-    {
-      "id": "blade",
-      "appearances": 121,
-      "players": 98,
-      "switchers": 48,
-      "permanent": 50,
-      "value": 7.1381218629942556,
-      "bootstrap90": [
-        2.749929477792481,
-        10.202847805830082
-      ],
-      "signAgreement": 1
-    },
-    {
-      "id": "ultimate-spider-man",
-      "appearances": 709,
-      "players": 445,
-      "switchers": 234,
-      "permanent": 211,
-      "value": 6.863723581869878,
-      "bootstrap90": [
-        5.232868074377598,
-        9.085246213306176
+        3.4073553788549953,
+        10.23191647511424
       ],
       "signAgreement": 1
     },
     {
       "id": "spider-man-noir",
-      "appearances": 195,
-      "players": 120,
-      "switchers": 49,
+      "appearances": 197,
+      "players": 121,
+      "switchers": 50,
       "permanent": 71,
-      "value": 6.672246784848787,
+      "value": 6.482113696510142,
       "bootstrap90": [
-        2.3980955035003633,
-        10.67111063143158
+        3.02358758523976,
+        9.544422442179663
+      ],
+      "signAgreement": 1
+    },
+    {
+      "id": "emma-frost",
+      "appearances": 632,
+      "players": 415,
+      "switchers": 197,
+      "permanent": 218,
+      "value": 5.313347092061583,
+      "bootstrap90": [
+        3.162521462676933,
+        7.070169437515593
+      ],
+      "signAgreement": 1
+    },
+    {
+      "id": "angel",
+      "appearances": 193,
+      "players": 131,
+      "switchers": 81,
+      "permanent": 50,
+      "value": 5.2508119376769375,
+      "bootstrap90": [
+        2.2455957525462917,
+        9.08295868209063
       ],
       "signAgreement": 1
     },
@@ -99,12 +125,12 @@
       "players": 61,
       "switchers": 25,
       "permanent": 36,
-      "value": 5.251096197196555,
+      "value": 5.1766782536605005,
       "bootstrap90": [
-        1.9235449084287093,
-        7.883567969122633
+        1.7492963165518227,
+        7.726407491727384
       ],
-      "signAgreement": 1
+      "signAgreement": 0.99
     },
     {
       "id": "ms-marvel",
@@ -112,62 +138,49 @@
       "players": 36,
       "switchers": 21,
       "permanent": 15,
-      "value": 5.087702560157451,
+      "value": 5.041916502203665,
       "bootstrap90": [
-        1.0200045687203139,
-        8.372331551121318
+        1.462137146465323,
+        8.76189375054173
       ],
-      "signAgreement": 0.98
+      "signAgreement": 1
     },
     {
       "id": "spider-ham",
-      "appearances": 95,
+      "appearances": 96,
       "players": 68,
       "switchers": 28,
       "permanent": 40,
-      "value": 5.033385934974246,
+      "value": 5.039005778188359,
       "bootstrap90": [
-        0.9891462530332084,
-        9.83109356491281
+        0.6530162393345166,
+        8.906902567700467
       ],
-      "signAgreement": 0.99
+      "signAgreement": 0.97
     },
     {
-      "id": "emma-frost",
-      "appearances": 629,
-      "players": 413,
-      "switchers": 194,
-      "permanent": 219,
-      "value": 5.026802381665183,
+      "id": "nick-fury-and-the-howling-commandos",
+      "appearances": 19,
+      "players": 15,
+      "switchers": 10,
+      "permanent": 5,
+      "value": 5.009810828861391,
       "bootstrap90": [
-        2.91719912396385,
-        7.067958644271161
+        0.407002813971054,
+        8.421790482547133
       ],
-      "signAgreement": 1
-    },
-    {
-      "id": "angel",
-      "appearances": 191,
-      "players": 129,
-      "switchers": 79,
-      "permanent": 50,
-      "value": 4.981296571092988,
-      "bootstrap90": [
-        1.6917018029671802,
-        7.9853597512871675
-      ],
-      "signAgreement": 1
+      "signAgreement": 0.97
     },
     {
       "id": "juggernaut",
       "appearances": 404,
       "players": 284,
-      "switchers": 157,
-      "permanent": 127,
-      "value": 4.967508634168956,
+      "switchers": 158,
+      "permanent": 126,
+      "value": 4.888329664307281,
       "bootstrap90": [
-        2.8143523022033703,
-        7.295524636385169
+        2.609082602729506,
+        6.856984452435332
       ],
       "signAgreement": 1
     },
@@ -177,12 +190,12 @@
       "players": 55,
       "switchers": 22,
       "permanent": 33,
-      "value": 4.961309616142822,
+      "value": 4.886793362860345,
       "bootstrap90": [
-        1.7387083918233508,
-        8.24788909797836
+        1.5814297120749807,
+        8.676098413476153
       ],
-      "signAgreement": 0.99
+      "signAgreement": 1
     },
     {
       "id": "black-panther-chosen-of-bast",
@@ -190,38 +203,25 @@
       "players": 132,
       "switchers": 77,
       "permanent": 55,
-      "value": 4.942732484630588,
+      "value": 4.859629458534504,
       "bootstrap90": [
-        2.1700220889006827,
-        8.108757158324499
+        2.2166760950857656,
+        8.031669125403777
       ],
       "signAgreement": 0.99
-    },
-    {
-      "id": "nick-fury-and-the-howling-commandos",
-      "appearances": 19,
-      "players": 15,
-      "switchers": 10,
-      "permanent": 5,
-      "value": 4.846466989929625,
-      "bootstrap90": [
-        0.5205826618739459,
-        7.833230537520724
-      ],
-      "signAgreement": 0.96
     },
     {
       "id": "agent-venom",
       "appearances": 264,
       "players": 185,
-      "switchers": 105,
-      "permanent": 80,
-      "value": 4.732425649015462,
+      "switchers": 106,
+      "permanent": 79,
+      "value": 4.64775124684156,
       "bootstrap90": [
-        1.899608530428167,
-        7.062597714585081
+        1.5589870780335437,
+        7.51064803190173
       ],
-      "signAgreement": 1
+      "signAgreement": 0.99
     },
     {
       "id": "sin",
@@ -229,12 +229,12 @@
       "players": 137,
       "switchers": 82,
       "permanent": 55,
-      "value": 4.699516606930766,
+      "value": 4.566161439095684,
       "bootstrap90": [
-        1.643865299099976,
-        7.667183448981346
+        1.098465052602222,
+        7.107985813979408
       ],
-      "signAgreement": 0.99
+      "signAgreement": 1
     },
     {
       "id": "black-swan",
@@ -242,12 +242,12 @@
       "players": 70,
       "switchers": 38,
       "permanent": 32,
-      "value": 4.4652524512402625,
+      "value": 4.4723461373757205,
       "bootstrap90": [
-        0.7589216511108535,
-        7.559777223055465
+        -0.36447616846307984,
+        6.769727526980585
       ],
-      "signAgreement": 0.96
+      "signAgreement": 0.93
     },
     {
       "id": "bastion",
@@ -255,51 +255,51 @@
       "players": 64,
       "switchers": 29,
       "permanent": 35,
-      "value": 4.316228303910802,
+      "value": 4.4585689206014765,
       "bootstrap90": [
-        0.40603582281623235,
-        7.199542197726837
+        -0.2123053000145836,
+        6.76661685866592
       ],
-      "signAgreement": 0.97
+      "signAgreement": 0.91
+    },
+    {
+      "id": "gladiator",
+      "appearances": 41,
+      "players": 34,
+      "switchers": 20,
+      "permanent": 14,
+      "value": 4.196681919197446,
+      "bootstrap90": [
+        -0.8218765382207884,
+        8.710485104160739
+      ],
+      "signAgreement": 0.94
+    },
+    {
+      "id": "okoye",
+      "appearances": 275,
+      "players": 196,
+      "switchers": 109,
+      "permanent": 87,
+      "value": 4.087924590900452,
+      "bootstrap90": [
+        0.8862581729806531,
+        6.513389424687988
+      ],
+      "signAgreement": 0.98
     },
     {
       "id": "avalanche",
       "appearances": 30,
       "players": 25,
-      "switchers": 9,
-      "permanent": 16,
-      "value": 4.199170573344753,
+      "switchers": 10,
+      "permanent": 15,
+      "value": 4.0237949760860525,
       "bootstrap90": [
-        -0.09615361300985051,
-        7.365590608075155
+        -0.4829629456540047,
+        7.630977982367973
       ],
       "signAgreement": 0.94
-    },
-    {
-      "id": "kingpin",
-      "appearances": 301,
-      "players": 196,
-      "switchers": 98,
-      "permanent": 98,
-      "value": 3.9954959259633007,
-      "bootstrap90": [
-        0.7656620867076089,
-        6.966669473300491
-      ],
-      "signAgreement": 0.97
-    },
-    {
-      "id": "okoye",
-      "appearances": 274,
-      "players": 195,
-      "switchers": 109,
-      "permanent": 86,
-      "value": 3.940323893140273,
-      "bootstrap90": [
-        0.939997882744446,
-        6.583308755445777
-      ],
-      "signAgreement": 0.98
     },
     {
       "id": "modok",
@@ -307,12 +307,12 @@
       "players": 38,
       "switchers": 26,
       "permanent": 12,
-      "value": 3.8785379308852237,
+      "value": 3.8499789551351395,
       "bootstrap90": [
-        0.3522932909682678,
-        8.356072285591944
+        -0.887226197612996,
+        7.209434808942605
       ],
-      "signAgreement": 0.96
+      "signAgreement": 0.94
     },
     {
       "id": "mirage",
@@ -320,64 +320,116 @@
       "players": 41,
       "switchers": 35,
       "permanent": 6,
-      "value": 3.845370314023342,
+      "value": 3.7193741060793983,
       "bootstrap90": [
-        0.4019034176872168,
-        6.770247133520803
+        -0.9470934111821079,
+        7.482327958663783
       ],
-      "signAgreement": 0.95
+      "signAgreement": 0.89
     },
     {
       "id": "nick-fury",
-      "appearances": 202,
-      "players": 139,
-      "switchers": 80,
+      "appearances": 204,
+      "players": 140,
+      "switchers": 81,
       "permanent": 59,
-      "value": 3.7907078021136478,
+      "value": 3.6834070131198793,
       "bootstrap90": [
-        1.1297941932819804,
-        7.014628751514082
+        1.1576039051414795,
+        6.506132637896692
       ],
-      "signAgreement": 0.98
+      "signAgreement": 0.99
+    },
+    {
+      "id": "hulkbuster",
+      "appearances": 311,
+      "players": 235,
+      "switchers": 135,
+      "permanent": 100,
+      "value": 3.582243019038621,
+      "bootstrap90": [
+        1.5255917406107715,
+        5.894197830082113
+      ],
+      "signAgreement": 0.99
+    },
+    {
+      "id": "kingpin",
+      "appearances": 301,
+      "players": 196,
+      "switchers": 101,
+      "permanent": 95,
+      "value": 3.5500073754719947,
+      "bootstrap90": [
+        -0.21880974230715947,
+        7.26582733183759
+      ],
+      "signAgreement": 0.94
     },
     {
       "id": "ursa-major",
-      "appearances": 35,
-      "players": 25,
+      "appearances": 36,
+      "players": 26,
       "switchers": 10,
-      "permanent": 15,
-      "value": 3.573319036979935,
+      "permanent": 16,
+      "value": 3.4825035784900362,
       "bootstrap90": [
-        0.4159723312254021,
-        5.917139969015701
+        0.8564417568960748,
+        6.071775112537908
       ],
       "signAgreement": 0.98
     },
     {
-      "id": "logan-the-wolverine",
-      "appearances": 189,
-      "players": 123,
-      "switchers": 73,
-      "permanent": 50,
-      "value": 3.503822253828036,
+      "id": "viper",
+      "appearances": 128,
+      "players": 95,
+      "switchers": 60,
+      "permanent": 35,
+      "value": 3.4787596242038914,
       "bootstrap90": [
-        0.41045133224813424,
-        6.458039701184408
+        0.30969014387949567,
+        7.656137134887472
+      ],
+      "signAgreement": 0.96
+    },
+    {
+      "id": "beta-ray-bill",
+      "appearances": 445,
+      "players": 306,
+      "switchers": 158,
+      "permanent": 148,
+      "value": 3.461924788147201,
+      "bootstrap90": [
+        1.3437972741924757,
+        6.076965850571991
+      ],
+      "signAgreement": 1
+    },
+    {
+      "id": "loki-prince-of-lies",
+      "appearances": 314,
+      "players": 209,
+      "switchers": 104,
+      "permanent": 105,
+      "value": 3.439762051656334,
+      "bootstrap90": [
+        0.30256816307342516,
+        5.848536308316728
       ],
       "signAgreement": 0.97
     },
     {
-      "id": "loki-prince-of-lies",
-      "appearances": 313,
-      "players": 208,
-      "switchers": 102,
-      "permanent": 106,
-      "value": 3.421871719704624,
+      "id": "logan-the-wolverine",
+      "appearances": 190,
+      "players": 123,
+      "switchers": 73,
+      "permanent": 50,
+      "value": 3.4012040746107397,
       "bootstrap90": [
-        0.45759013606507076,
-        6.606685082276903
+        -0.4827662140474719,
+        6.304368451758602
       ],
-      "signAgreement": 0.98
+      "signAgreement": 0.92
     },
     {
       "id": "warriors-three",
@@ -385,36 +437,23 @@
       "players": 135,
       "switchers": 73,
       "permanent": 62,
-      "value": 3.3960142385361864,
+      "value": 3.2741963678650556,
       "bootstrap90": [
-        0.23859182887116231,
-        6.236220943630465
+        -0.2568622104895248,
+        5.923763437600724
       ],
-      "signAgreement": 0.96
+      "signAgreement": 0.94
     },
     {
-      "id": "captain-marvel",
-      "appearances": 25,
-      "players": 18,
-      "switchers": 12,
-      "permanent": 6,
-      "value": 3.382926841266388,
+      "id": "beast",
+      "appearances": 353,
+      "players": 249,
+      "switchers": 118,
+      "permanent": 131,
+      "value": 3.2476032635672003,
       "bootstrap90": [
-        -0.876386326514071,
-        6.2076283517274495
-      ],
-      "signAgreement": 0.92
-    },
-    {
-      "id": "hulkbuster",
-      "appearances": 310,
-      "players": 235,
-      "switchers": 135,
-      "permanent": 100,
-      "value": 3.3761427456993753,
-      "bootstrap90": [
-        0.8202192294635101,
-        5.536397827214532
+        0.8027744079134046,
+        5.621635286700114
       ],
       "signAgreement": 0.99
     },
@@ -424,64 +463,12 @@
       "players": 86,
       "switchers": 42,
       "permanent": 44,
-      "value": 3.374045537263644,
+      "value": 3.2321132643031913,
       "bootstrap90": [
-        -0.2900225874169609,
-        7.104656825067668
+        -0.9364949462412518,
+        6.8686167894195505
       ],
-      "signAgreement": 0.92
-    },
-    {
-      "id": "beta-ray-bill",
-      "appearances": 445,
-      "players": 306,
-      "switchers": 157,
-      "permanent": 149,
-      "value": 3.3687928466719295,
-      "bootstrap90": [
-        0.6740789558921467,
-        6.140023850700538
-      ],
-      "signAgreement": 0.99
-    },
-    {
-      "id": "nova",
-      "appearances": 288,
-      "players": 191,
-      "switchers": 93,
-      "permanent": 98,
-      "value": 3.3625916394193505,
-      "bootstrap90": [
-        0.7215089794894158,
-        6.500893950079766
-      ],
-      "signAgreement": 0.99
-    },
-    {
-      "id": "man-thing",
-      "appearances": 186,
-      "players": 150,
-      "switchers": 78,
-      "permanent": 72,
-      "value": 3.2165038467131777,
-      "bootstrap90": [
-        0.25396617025155394,
-        6.736881516266659
-      ],
-      "signAgreement": 0.95
-    },
-    {
-      "id": "beast",
-      "appearances": 353,
-      "players": 249,
-      "switchers": 118,
-      "permanent": 131,
-      "value": 3.21275775098529,
-      "bootstrap90": [
-        0.3113020761318224,
-        5.788381507286284
-      ],
-      "signAgreement": 0.97
+      "signAgreement": 0.86
     },
     {
       "id": "doctor-voodoo",
@@ -489,12 +476,51 @@
       "players": 154,
       "switchers": 80,
       "permanent": 74,
-      "value": 3.1911292938345137,
+      "value": 3.209776590504279,
       "bootstrap90": [
-        -0.02537434049072698,
-        6.58011163046425
+        -0.9556521270275817,
+        6.373632822889304
       ],
-      "signAgreement": 0.94
+      "signAgreement": 0.93
+    },
+    {
+      "id": "ghost-spider",
+      "appearances": 300,
+      "players": 191,
+      "switchers": 104,
+      "permanent": 87,
+      "value": 3.173912550687394,
+      "bootstrap90": [
+        0.8826748291959303,
+        6.38272166721371
+      ],
+      "signAgreement": 1
+    },
+    {
+      "id": "man-thing",
+      "appearances": 187,
+      "players": 151,
+      "switchers": 78,
+      "permanent": 73,
+      "value": 3.16907177185383,
+      "bootstrap90": [
+        -1.0794703598872006,
+        7.074845844761341
+      ],
+      "signAgreement": 0.9
+    },
+    {
+      "id": "nova",
+      "appearances": 288,
+      "players": 191,
+      "switchers": 93,
+      "permanent": 98,
+      "value": 3.167280985076161,
+      "bootstrap90": [
+        0.4529232438599307,
+        6.149771346866151
+      ],
+      "signAgreement": 0.96
     },
     {
       "id": "loki-god-of-mischief",
@@ -502,77 +528,38 @@
       "players": 81,
       "switchers": 49,
       "permanent": 32,
-      "value": 3.090862895828349,
+      "value": 3.1301693072057715,
       "bootstrap90": [
-        -0.0008136940397064622,
-        6.44742838785661
+        0.3728896865825752,
+        7.671005588433532
       ],
-      "signAgreement": 0.94
+      "signAgreement": 0.98
     },
     {
       "id": "lizard",
-      "appearances": 263,
-      "players": 186,
+      "appearances": 265,
+      "players": 187,
       "switchers": 99,
-      "permanent": 87,
-      "value": 3.0759562873836988,
+      "permanent": 88,
+      "value": 3.071570155883463,
       "bootstrap90": [
-        -0.1102001313023606,
-        5.348608615126734
-      ],
-      "signAgreement": 0.93
-    },
-    {
-      "id": "cyclops",
-      "appearances": 131,
-      "players": 100,
-      "switchers": 38,
-      "permanent": 62,
-      "value": 3.0735839131573384,
-      "bootstrap90": [
-        -0.25012050845674905,
-        6.763464692670882
+        -0.12871223823826625,
+        5.272417821658829
       ],
       "signAgreement": 0.94
     },
     {
-      "id": "gladiator",
-      "appearances": 40,
-      "players": 33,
-      "switchers": 19,
-      "permanent": 14,
-      "value": 3.038681000022927,
+      "id": "quicksilver",
+      "appearances": 183,
+      "players": 135,
+      "switchers": 75,
+      "permanent": 60,
+      "value": 2.9781833429258056,
       "bootstrap90": [
-        -0.9962927772998235,
-        6.225247916233383
+        -0.7379005211748983,
+        6.237386034291718
       ],
       "signAgreement": 0.89
-    },
-    {
-      "id": "ghost-spider",
-      "appearances": 297,
-      "players": 189,
-      "switchers": 103,
-      "permanent": 86,
-      "value": 2.899691475926032,
-      "bootstrap90": [
-        0.9893625261452882,
-        6.210661413988129
-      ],
-      "signAgreement": 1
-    },
-    {
-      "id": "quicksilver",
-      "appearances": 181,
-      "players": 133,
-      "switchers": 73,
-      "permanent": 60,
-      "value": 2.8233307443231643,
-      "bootstrap90": [
-        -0.7554931442097477,
-        6.057385065579337
-      ],
-      "signAgreement": 0.85
     },
     {
       "id": "arnim-zola",
@@ -580,194 +567,90 @@
       "players": 55,
       "switchers": 37,
       "permanent": 18,
-      "value": 2.811422018710632,
+      "value": 2.813692114734382,
       "bootstrap90": [
-        -1.5775598069698489,
-        6.573258742335679
+        -0.5446828867759349,
+        6.692389034167803
       ],
-      "signAgreement": 0.87
+      "signAgreement": 0.89
     },
     {
-      "id": "viper",
-      "appearances": 126,
-      "players": 93,
-      "switchers": 58,
-      "permanent": 35,
-      "value": 2.739632034549985,
+      "id": "cyclops",
+      "appearances": 132,
+      "players": 100,
+      "switchers": 38,
+      "permanent": 62,
+      "value": 2.806371551749641,
       "bootstrap90": [
-        -1.340023677351568,
-        5.700604457515005
+        -0.6218907378303107,
+        6.442415371572807
       ],
       "signAgreement": 0.91
     },
     {
       "id": "moondragon",
-      "appearances": 473,
-      "players": 309,
-      "switchers": 157,
+      "appearances": 474,
+      "players": 310,
+      "switchers": 158,
       "permanent": 152,
-      "value": 2.6649414208614868,
+      "value": 2.7612477338689922,
       "bootstrap90": [
-        0.504094481756878,
-        4.96337595380075
+        0.4363049688570107,
+        4.6905649022120395
       ],
-      "signAgreement": 0.96
+      "signAgreement": 0.95
     },
     {
-      "id": "deadpool",
-      "appearances": 176,
-      "players": 134,
-      "switchers": 59,
-      "permanent": 75,
-      "value": 2.526467147392472,
+      "id": "captain-marvel",
+      "appearances": 27,
+      "players": 20,
+      "switchers": 13,
+      "permanent": 7,
+      "value": 2.70329926131439,
       "bootstrap90": [
-        -0.3865203055128305,
-        5.623082513392705
-      ],
-      "signAgreement": 0.89
-    },
-    {
-      "id": "captain-america-sam-wilson",
-      "appearances": 271,
-      "players": 198,
-      "switchers": 117,
-      "permanent": 81,
-      "value": 2.5122246236895784,
-      "bootstrap90": [
-        -0.591323894688545,
-        5.860673092108999
-      ],
-      "signAgreement": 0.92
-    },
-    {
-      "id": "shocker",
-      "appearances": 63,
-      "players": 48,
-      "switchers": 22,
-      "permanent": 26,
-      "value": 2.4208374416244434,
-      "bootstrap90": [
-        -2.4017200397466905,
-        6.2960946711295405
-      ],
-      "signAgreement": 0.8
-    },
-    {
-      "id": "spider-woman",
-      "appearances": 332,
-      "players": 234,
-      "switchers": 140,
-      "permanent": 94,
-      "value": 2.387704652883921,
-      "bootstrap90": [
-        0.3769551349455078,
-        4.9177713461850034
-      ],
-      "signAgreement": 0.98
-    },
-    {
-      "id": "shuri",
-      "appearances": 287,
-      "players": 198,
-      "switchers": 130,
-      "permanent": 68,
-      "value": 2.374120044858058,
-      "bootstrap90": [
-        -0.4456855832755764,
-        5.160914836447124
-      ],
-      "signAgreement": 0.9
-    },
-    {
-      "id": "red-skull-master-of-hydra",
-      "appearances": 75,
-      "players": 53,
-      "switchers": 33,
-      "permanent": 20,
-      "value": 2.3245183966016656,
-      "bootstrap90": [
-        -0.6612581901198866,
-        5.126115658052731
-      ],
-      "signAgreement": 0.87
-    },
-    {
-      "id": "invincible-iron-man",
-      "appearances": 118,
-      "players": 99,
-      "switchers": 69,
-      "permanent": 30,
-      "value": 2.261340512916703,
-      "bootstrap90": [
-        -0.5696731206161839,
-        6.149806073909541
-      ],
-      "signAgreement": 0.85
-    },
-    {
-      "id": "storm",
-      "appearances": 327,
-      "players": 223,
-      "switchers": 119,
-      "permanent": 104,
-      "value": 2.219772372493261,
-      "bootstrap90": [
-        -0.41697291536341796,
-        4.557984618464588
-      ],
-      "signAgreement": 0.91
-    },
-    {
-      "id": "elektra",
-      "appearances": 65,
-      "players": 50,
-      "switchers": 25,
-      "permanent": 25,
-      "value": 2.1703869396582793,
-      "bootstrap90": [
-        -2.016491134536541,
-        5.301689037345176
-      ],
-      "signAgreement": 0.79
-    },
-    {
-      "id": "iceman",
-      "appearances": 212,
-      "players": 131,
-      "switchers": 70,
-      "permanent": 61,
-      "value": 2.1122533081880577,
-      "bootstrap90": [
-        -0.7569648881824277,
-        5.019056293998319
+        -1.3096205204907951,
+        5.2230204177577475
       ],
       "signAgreement": 0.84
     },
     {
-      "id": "rhino",
-      "appearances": 207,
-      "players": 150,
-      "switchers": 62,
-      "permanent": 88,
-      "value": 2.086980583392097,
+      "id": "deadpool",
+      "appearances": 177,
+      "players": 134,
+      "switchers": 59,
+      "permanent": 75,
+      "value": 2.5771602614330145,
       "bootstrap90": [
-        -2.693300906038816,
-        5.638576121252825
+        0.0028125924029690913,
+        5.96788642221608
       ],
-      "signAgreement": 0.72
+      "signAgreement": 0.95
     },
     {
-      "id": "jubilee",
-      "appearances": 25,
-      "players": 23,
-      "switchers": 19,
-      "permanent": 4,
-      "value": 2.072982917022157,
+      "id": "captain-america-sam-wilson",
+      "appearances": 272,
+      "players": 199,
+      "switchers": 118,
+      "permanent": 81,
+      "value": 2.5124775917650943,
       "bootstrap90": [
-        -2.541869943062477,
-        6.8257527751528935
+        -0.10184504424765896,
+        5.594535881287902
       ],
-      "signAgreement": 0.79
+      "signAgreement": 0.94
+    },
+    {
+      "id": "shuri",
+      "appearances": 288,
+      "players": 199,
+      "switchers": 130,
+      "permanent": 69,
+      "value": 2.4755627149550636,
+      "bootstrap90": [
+        -0.2900926585106853,
+        5.1953342712107355
+      ],
+      "signAgreement": 0.94
     },
     {
       "id": "wasp",
@@ -775,38 +658,129 @@
       "players": 36,
       "switchers": 23,
       "permanent": 13,
-      "value": 2.049267578504435,
+      "value": 2.3794442718416593,
       "bootstrap90": [
-        -1.0462781832199497,
-        5.218333300298326
+        -1.078076716276129,
+        6.639225751945806
       ],
-      "signAgreement": 0.77
+      "signAgreement": 0.82
     },
     {
-      "id": "the-original-human-torch",
-      "appearances": 9,
-      "players": 7,
-      "switchers": 4,
-      "permanent": 3,
-      "value": 2.0434812233565833,
+      "id": "red-skull-master-of-hydra",
+      "appearances": 75,
+      "players": 53,
+      "switchers": 33,
+      "permanent": 20,
+      "value": 2.33826327485734,
       "bootstrap90": [
-        -2.728837284459636,
-        5.200884702398173
+        -0.8372580939565706,
+        5.326120084728698
       ],
-      "signAgreement": 0.72
+      "signAgreement": 0.84
     },
     {
-      "id": "hawkeye",
-      "appearances": 246,
-      "players": 181,
-      "switchers": 102,
-      "permanent": 79,
-      "value": 1.9723560223644208,
+      "id": "storm",
+      "appearances": 328,
+      "players": 224,
+      "switchers": 120,
+      "permanent": 104,
+      "value": 2.2900798291962716,
       "bootstrap90": [
-        -1.308232678003778,
-        4.422401623175298
+        -0.30929675622194425,
+        4.512511463690676
       ],
-      "signAgreement": 0.76
+      "signAgreement": 0.94
+    },
+    {
+      "id": "elektra",
+      "appearances": 65,
+      "players": 50,
+      "switchers": 25,
+      "permanent": 25,
+      "value": 2.2437229617201937,
+      "bootstrap90": [
+        -2.330079920310681,
+        5.394656668953156
+      ],
+      "signAgreement": 0.82
+    },
+    {
+      "id": "mephisto-lord-of-temptation",
+      "appearances": 138,
+      "players": 109,
+      "switchers": 66,
+      "permanent": 43,
+      "value": 2.1957125649149027,
+      "bootstrap90": [
+        -1.2243258929207532,
+        5.255288588562515
+      ],
+      "signAgreement": 0.78
+    },
+    {
+      "id": "shocker",
+      "appearances": 64,
+      "players": 49,
+      "switchers": 22,
+      "permanent": 27,
+      "value": 2.1585193474114273,
+      "bootstrap90": [
+        -3.921610374692526,
+        6.557113386565732
+      ],
+      "signAgreement": 0.75
+    },
+    {
+      "id": "spider-woman",
+      "appearances": 335,
+      "players": 237,
+      "switchers": 141,
+      "permanent": 96,
+      "value": 2.126986839010818,
+      "bootstrap90": [
+        -0.004417257044221508,
+        4.101568096934912
+      ],
+      "signAgreement": 0.94
+    },
+    {
+      "id": "iceman",
+      "appearances": 212,
+      "players": 131,
+      "switchers": 70,
+      "permanent": 61,
+      "value": 2.1148346028684166,
+      "bootstrap90": [
+        -0.6416190644882485,
+        4.937012766415179
+      ],
+      "signAgreement": 0.89
+    },
+    {
+      "id": "invincible-iron-man",
+      "appearances": 119,
+      "players": 100,
+      "switchers": 70,
+      "permanent": 30,
+      "value": 2.0078322552776617,
+      "bootstrap90": [
+        -1.3901545718828894,
+        5.475754214434174
+      ],
+      "signAgreement": 0.81
+    },
+    {
+      "id": "skurge-the-executioner",
+      "appearances": 41,
+      "players": 36,
+      "switchers": 21,
+      "permanent": 15,
+      "value": 1.977511713227851,
+      "bootstrap90": [
+        -2.486232972860376,
+        5.848043802038229
+      ],
+      "signAgreement": 0.73
     },
     {
       "id": "bishop",
@@ -814,62 +788,179 @@
       "players": 59,
       "switchers": 26,
       "permanent": 33,
-      "value": 1.9487345532271563,
+      "value": 1.9330052448783905,
       "bootstrap90": [
-        -1.622443691025834,
-        5.666469911096658
+        -1.4604806583652552,
+        5.257495515127772
       ],
-      "signAgreement": 0.75
+      "signAgreement": 0.8
     },
     {
-      "id": "vulture",
-      "appearances": 35,
-      "players": 29,
-      "switchers": 12,
-      "permanent": 17,
-      "value": 1.83392977063714,
+      "id": "jubilee",
+      "appearances": 25,
+      "players": 23,
+      "switchers": 19,
+      "permanent": 4,
+      "value": 1.9083660898775858,
       "bootstrap90": [
-        -2.1122860981384983,
-        5.227924813175832
+        -4.262604233469379,
+        5.397290358300431
       ],
-      "signAgreement": 0.73
+      "signAgreement": 0.65
     },
     {
-      "id": "mephisto-lord-of-temptation",
-      "appearances": 137,
-      "players": 108,
-      "switchers": 64,
-      "permanent": 44,
-      "value": 1.7860244369698524,
+      "id": "rhino",
+      "appearances": 209,
+      "players": 152,
+      "switchers": 65,
+      "permanent": 87,
+      "value": 1.8293817034484197,
       "bootstrap90": [
-        -2.0108285716143515,
-        4.7657535274583
+        -1.8944194447915192,
+        4.901643724942868
       ],
-      "signAgreement": 0.75
+      "signAgreement": 0.76
+    },
+    {
+      "id": "hawkeye",
+      "appearances": 250,
+      "players": 185,
+      "switchers": 105,
+      "permanent": 80,
+      "value": 1.8182430578236732,
+      "bootstrap90": [
+        -1.5376119306816256,
+        4.115908805140745
+      ],
+      "signAgreement": 0.81
+    },
+    {
+      "id": "angela",
+      "appearances": 557,
+      "players": 375,
+      "switchers": 186,
+      "permanent": 189,
+      "value": 1.8097393352460718,
+      "bootstrap90": [
+        -1.0968686342597918,
+        3.8424360394281556
+      ],
+      "signAgreement": 0.81
+    },
+    {
+      "id": "spectrum",
+      "appearances": 171,
+      "players": 126,
+      "switchers": 72,
+      "permanent": 54,
+      "value": 1.795010644552473,
+      "bootstrap90": [
+        -2.0724520941224407,
+        4.864225744073359
+      ],
+      "signAgreement": 0.76
     },
     {
       "id": "honey-badger",
-      "appearances": 237,
+      "appearances": 238,
       "players": 173,
       "switchers": 78,
       "permanent": 95,
-      "value": 1.7653276727152853,
+      "value": 1.7508963049461534,
       "bootstrap90": [
-        -1.2727344054575531,
-        4.79819738219821
+        -1.5388577905521639,
+        4.512797536087841
       ],
-      "signAgreement": 0.79
+      "signAgreement": 0.78
     },
     {
-      "id": "red-skull-master-of-the-world",
-      "appearances": 109,
-      "players": 84,
-      "switchers": 52,
-      "permanent": 32,
-      "value": 1.7564078901937483,
+      "id": "crimson-dynamo",
+      "appearances": 68,
+      "players": 47,
+      "switchers": 22,
+      "permanent": 25,
+      "value": 1.7421875198925991,
       "bootstrap90": [
-        -1.878765400933439,
-        4.923978020137037
+        -2.2551825644377574,
+        4.865116138420664
+      ],
+      "signAgreement": 0.7
+    },
+    {
+      "id": "clea",
+      "appearances": 378,
+      "players": 284,
+      "switchers": 169,
+      "permanent": 115,
+      "value": 1.73979418418054,
+      "bootstrap90": [
+        -1.246314621784676,
+        4.270543044954503
+      ],
+      "signAgreement": 0.85
+    },
+    {
+      "id": "black-cat",
+      "appearances": 578,
+      "players": 386,
+      "switchers": 189,
+      "permanent": 197,
+      "value": 1.6843032245970877,
+      "bootstrap90": [
+        -1.1463107454461698,
+        3.29233309213621
+      ],
+      "signAgreement": 0.82
+    },
+    {
+      "id": "nebula",
+      "appearances": 407,
+      "players": 277,
+      "switchers": 121,
+      "permanent": 156,
+      "value": 1.6525736209804933,
+      "bootstrap90": [
+        -1.2081971160689868,
+        4.336685093652594
+      ],
+      "signAgreement": 0.85
+    },
+    {
+      "id": "toad",
+      "appearances": 646,
+      "players": 457,
+      "switchers": 215,
+      "permanent": 242,
+      "value": 1.6011591949115347,
+      "bootstrap90": [
+        -0.36211066105390655,
+        3.503179123028853
+      ],
+      "signAgreement": 0.87
+    },
+    {
+      "id": "mysterio",
+      "appearances": 333,
+      "players": 247,
+      "switchers": 130,
+      "permanent": 117,
+      "value": 1.5957544587235015,
+      "bootstrap90": [
+        -1.0280917681612358,
+        4.414541137248252
+      ],
+      "signAgreement": 0.84
+    },
+    {
+      "id": "blue-marvel",
+      "appearances": 380,
+      "players": 255,
+      "switchers": 127,
+      "permanent": 128,
+      "value": 1.5443991681613836,
+      "bootstrap90": [
+        -1.2862854141363411,
+        4.139564791098341
       ],
       "signAgreement": 0.82
     },
@@ -879,51 +970,25 @@
       "players": 117,
       "switchers": 66,
       "permanent": 51,
-      "value": 1.7466668284027376,
+      "value": 1.5189962404721427,
       "bootstrap90": [
-        -1.4827305690690264,
-        5.356483644324314
-      ],
-      "signAgreement": 0.75
-    },
-    {
-      "id": "angela",
-      "appearances": 556,
-      "players": 374,
-      "switchers": 185,
-      "permanent": 189,
-      "value": 1.7338949790345726,
-      "bootstrap90": [
-        -0.9132839136306347,
-        3.533261755744536
-      ],
-      "signAgreement": 0.86
-    },
-    {
-      "id": "clea",
-      "appearances": 377,
-      "players": 283,
-      "switchers": 169,
-      "permanent": 114,
-      "value": 1.7024249755827419,
-      "bootstrap90": [
-        -0.3645027493701345,
-        4.24257682296919
-      ],
-      "signAgreement": 0.9
-    },
-    {
-      "id": "crimson-dynamo",
-      "appearances": 67,
-      "players": 46,
-      "switchers": 22,
-      "permanent": 24,
-      "value": 1.6695325433658093,
-      "bootstrap90": [
-        -2.025838144989892,
-        5.405974631469303
+        -2.244963025952939,
+        5.215683714239642
       ],
       "signAgreement": 0.74
+    },
+    {
+      "id": "multiple-man",
+      "appearances": 70,
+      "players": 56,
+      "switchers": 48,
+      "permanent": 8,
+      "value": 1.4970139245723189,
+      "bootstrap90": [
+        -2.946052925965949,
+        5.300688778395461
+      ],
+      "signAgreement": 0.7
     },
     {
       "id": "corvus-glaive",
@@ -931,129 +996,25 @@
       "players": 147,
       "switchers": 89,
       "permanent": 58,
-      "value": 1.66635569330062,
+      "value": 1.4758381843175021,
       "bootstrap90": [
-        -1.4220699672344814,
-        4.401901294922443
+        -2.4675880650293815,
+        4.199372899072061
       ],
-      "signAgreement": 0.77
+      "signAgreement": 0.73
     },
     {
-      "id": "blue-marvel",
-      "appearances": 380,
-      "players": 255,
-      "switchers": 127,
-      "permanent": 128,
-      "value": 1.6450224948119663,
+      "id": "quasar",
+      "appearances": 59,
+      "players": 51,
+      "switchers": 26,
+      "permanent": 25,
+      "value": 1.430878575086853,
       "bootstrap90": [
-        -1.6925495819999539,
-        4.4753208739229144
-      ],
-      "signAgreement": 0.8
-    },
-    {
-      "id": "mysterio",
-      "appearances": 331,
-      "players": 245,
-      "switchers": 129,
-      "permanent": 116,
-      "value": 1.641870253364727,
-      "bootstrap90": [
-        -1.3935748172736173,
-        3.9412935404305833
-      ],
-      "signAgreement": 0.8
-    },
-    {
-      "id": "toad",
-      "appearances": 645,
-      "players": 457,
-      "switchers": 215,
-      "permanent": 242,
-      "value": 1.5789656148982816,
-      "bootstrap90": [
-        -0.37735080529218895,
-        3.166189791302971
-      ],
-      "signAgreement": 0.91
-    },
-    {
-      "id": "nebula",
-      "appearances": 407,
-      "players": 277,
-      "switchers": 120,
-      "permanent": 157,
-      "value": 1.5645193361355472,
-      "bootstrap90": [
-        -0.6594387536474792,
-        4.331325700513183
-      ],
-      "signAgreement": 0.81
-    },
-    {
-      "id": "yondu",
-      "appearances": 169,
-      "players": 120,
-      "switchers": 52,
-      "permanent": 68,
-      "value": 1.5594394578460113,
-      "bootstrap90": [
-        -1.640400978546298,
-        5.019976646836744
-      ],
-      "signAgreement": 0.7
-    },
-    {
-      "id": "spectrum",
-      "appearances": 171,
-      "players": 126,
-      "switchers": 72,
-      "permanent": 54,
-      "value": 1.5033934191105989,
-      "bootstrap90": [
-        -2.340214633858607,
-        4.393318948258431
-      ],
-      "signAgreement": 0.75
-    },
-    {
-      "id": "black-cat",
-      "appearances": 574,
-      "players": 384,
-      "switchers": 189,
-      "permanent": 195,
-      "value": 1.4645159845953086,
-      "bootstrap90": [
-        -1.136942476026099,
-        3.727111013284454
-      ],
-      "signAgreement": 0.78
-    },
-    {
-      "id": "daredevil",
-      "appearances": 128,
-      "players": 93,
-      "switchers": 38,
-      "permanent": 55,
-      "value": 1.3823793083967695,
-      "bootstrap90": [
-        -2.212405337561382,
-        5.209542062261565
+        -1.6220028209577817,
+        5.666665335210961
       ],
       "signAgreement": 0.72
-    },
-    {
-      "id": "lady-sif",
-      "appearances": 204,
-      "players": 142,
-      "switchers": 80,
-      "permanent": 62,
-      "value": 1.3601664719046451,
-      "bootstrap90": [
-        -1.6657106090613691,
-        4.496858772065296
-      ],
-      "signAgreement": 0.75
     },
     {
       "id": "ronin",
@@ -1061,116 +1022,77 @@
       "players": 39,
       "switchers": 25,
       "permanent": 14,
-      "value": 1.261946121863855,
+      "value": 1.412416698315882,
       "bootstrap90": [
-        -2.7642710178796834,
-        4.706071366340414
+        -2.7736817484011014,
+        6.288334377229594
       ],
-      "signAgreement": 0.65
+      "signAgreement": 0.71
     },
     {
-      "id": "quasar",
-      "appearances": 58,
-      "players": 50,
-      "switchers": 25,
-      "permanent": 25,
-      "value": 1.2545207353146681,
+      "id": "daredevil",
+      "appearances": 129,
+      "players": 94,
+      "switchers": 39,
+      "permanent": 55,
+      "value": 1.384426514267504,
       "bootstrap90": [
-        -2.309718332388689,
-        4.059447066423057
-      ],
-      "signAgreement": 0.72
-    },
-    {
-      "id": "multiple-man",
-      "appearances": 69,
-      "players": 55,
-      "switchers": 47,
-      "permanent": 8,
-      "value": 1.2253174568162257,
-      "bootstrap90": [
-        -3.4728727868868603,
-        4.511362592415811
-      ],
-      "signAgreement": 0.67
-    },
-    {
-      "id": "enchantress",
-      "appearances": 137,
-      "players": 99,
-      "switchers": 64,
-      "permanent": 35,
-      "value": 1.1930850084580373,
-      "bootstrap90": [
-        -1.472619491439081,
-        4.473152098062045
-      ],
-      "signAgreement": 0.72
-    },
-    {
-      "id": "skurge-the-executioner",
-      "appearances": 41,
-      "players": 36,
-      "switchers": 20,
-      "permanent": 16,
-      "value": 1.1912850435970515,
-      "bootstrap90": [
-        -3.620030156233326,
-        4.538680046109276
-      ],
-      "signAgreement": 0.64
-    },
-    {
-      "id": "shadowland-daredevil",
-      "appearances": 130,
-      "players": 97,
-      "switchers": 51,
-      "permanent": 46,
-      "value": 1.1859660270332681,
-      "bootstrap90": [
-        -1.8125842735427948,
-        5.308960264293324
-      ],
-      "signAgreement": 0.67
-    },
-    {
-      "id": "spider-man-2099",
-      "appearances": 209,
-      "players": 140,
-      "switchers": 67,
-      "permanent": 73,
-      "value": 1.1699218345473195,
-      "bootstrap90": [
-        -1.7718630626620224,
-        4.292005773730313
-      ],
-      "signAgreement": 0.72
-    },
-    {
-      "id": "professor-x",
-      "appearances": 116,
-      "players": 87,
-      "switchers": 34,
-      "permanent": 53,
-      "value": 1.1160784260950156,
-      "bootstrap90": [
-        -1.7175042962205247,
-        3.9055688665076507
+        -2.3674733207980188,
+        5.410122691456827
       ],
       "signAgreement": 0.76
     },
     {
-      "id": "karnak",
-      "appearances": 48,
-      "players": 39,
-      "switchers": 15,
-      "permanent": 24,
-      "value": 1.062933214058066,
+      "id": "vulture",
+      "appearances": 36,
+      "players": 30,
+      "switchers": 12,
+      "permanent": 18,
+      "value": 1.384363045819236,
       "bootstrap90": [
-        -2.348472713992848,
-        4.36186515120113
+        -2.7314147588882087,
+        4.897334405857496
       ],
       "signAgreement": 0.72
+    },
+    {
+      "id": "red-skull-master-of-the-world",
+      "appearances": 109,
+      "players": 84,
+      "switchers": 54,
+      "permanent": 30,
+      "value": 1.3718185969030878,
+      "bootstrap90": [
+        -2.1963673393738556,
+        4.46768117785722
+      ],
+      "signAgreement": 0.59
+    },
+    {
+      "id": "yondu",
+      "appearances": 169,
+      "players": 120,
+      "switchers": 53,
+      "permanent": 67,
+      "value": 1.3542712167731226,
+      "bootstrap90": [
+        -1.976942255903161,
+        4.471169900235148
+      ],
+      "signAgreement": 0.71
+    },
+    {
+      "id": "lady-sif",
+      "appearances": 205,
+      "players": 143,
+      "switchers": 81,
+      "permanent": 62,
+      "value": 1.331368160662119,
+      "bootstrap90": [
+        -2.1770420560003436,
+        4.159831349074179
+      ],
+      "signAgreement": 0.74
     },
     {
       "id": "black-widow-agent-of-shield",
@@ -1178,12 +1100,103 @@
       "players": 43,
       "switchers": 24,
       "permanent": 19,
-      "value": 1.0621740820792238,
+      "value": 1.2689758010097754,
       "bootstrap90": [
-        -3.243790942335467,
-        3.8111747146406
+        -3.1330200215166846,
+        4.557760957928087
       ],
-      "signAgreement": 0.64
+      "signAgreement": 0.71
+    },
+    {
+      "id": "sabretooth-apex-predator",
+      "appearances": 83,
+      "players": 65,
+      "switchers": 38,
+      "permanent": 27,
+      "value": 1.2666471186407064,
+      "bootstrap90": [
+        -2.557821790575731,
+        5.160576573468019
+      ],
+      "signAgreement": 0.69
+    },
+    {
+      "id": "shadowland-daredevil",
+      "appearances": 130,
+      "players": 97,
+      "switchers": 52,
+      "permanent": 45,
+      "value": 1.2096500463410182,
+      "bootstrap90": [
+        -3.010152768860683,
+        4.2988238455145185
+      ],
+      "signAgreement": 0.73
+    },
+    {
+      "id": "spider-man-2099",
+      "appearances": 211,
+      "players": 142,
+      "switchers": 68,
+      "permanent": 74,
+      "value": 1.1292799698795242,
+      "bootstrap90": [
+        -3.2123898592183937,
+        3.8585060845645467
+      ],
+      "signAgreement": 0.65
+    },
+    {
+      "id": "enchantress",
+      "appearances": 138,
+      "players": 100,
+      "switchers": 65,
+      "permanent": 35,
+      "value": 1.1133227185760044,
+      "bootstrap90": [
+        -2.4530087860241045,
+        4.264987771845861
+      ],
+      "signAgreement": 0.68
+    },
+    {
+      "id": "rocket-raccoon",
+      "appearances": 224,
+      "players": 166,
+      "switchers": 78,
+      "permanent": 88,
+      "value": 1.082846350209577,
+      "bootstrap90": [
+        -2.2023584914043415,
+        3.7513397609733095
+      ],
+      "signAgreement": 0.65
+    },
+    {
+      "id": "karnak",
+      "appearances": 48,
+      "players": 39,
+      "switchers": 15,
+      "permanent": 24,
+      "value": 1.0697298743484944,
+      "bootstrap90": [
+        -1.920315245678585,
+        3.806018404244764
+      ],
+      "signAgreement": 0.74
+    },
+    {
+      "id": "professor-x",
+      "appearances": 117,
+      "players": 87,
+      "switchers": 34,
+      "permanent": 53,
+      "value": 1.015459196458309,
+      "bootstrap90": [
+        -1.8663459527598407,
+        4.65472102222912
+      ],
+      "signAgreement": 0.66
     },
     {
       "id": "mbaku",
@@ -1191,12 +1204,12 @@
       "players": 57,
       "switchers": 34,
       "permanent": 23,
-      "value": 0.9113726844833828,
+      "value": 0.9790134939906063,
       "bootstrap90": [
-        -3.3097913221038104,
-        4.346649742965444
+        -2.5529883410099985,
+        5.005829433822909
       ],
-      "signAgreement": 0.68
+      "signAgreement": 0.61
     },
     {
       "id": "warlock",
@@ -1204,12 +1217,25 @@
       "players": 34,
       "switchers": 20,
       "permanent": 14,
-      "value": 0.8818065320888614,
+      "value": 0.9276292883695334,
       "bootstrap90": [
-        -1.7245552789465872,
-        4.209293913892699
+        -1.6488119430862276,
+        3.5502675396678294
       ],
-      "signAgreement": 0.73
+      "signAgreement": 0.67
+    },
+    {
+      "id": "doctor-strange",
+      "appearances": 280,
+      "players": 210,
+      "switchers": 96,
+      "permanent": 114,
+      "value": 0.9069287230304522,
+      "bootstrap90": [
+        -2.5118201537613656,
+        3.806639890783915
+      ],
+      "signAgreement": 0.74
     },
     {
       "id": "black-panther",
@@ -1217,77 +1243,12 @@
       "players": 80,
       "switchers": 52,
       "permanent": 28,
-      "value": 0.8237298971656432,
+      "value": 0.8754180043820973,
       "bootstrap90": [
-        -2.3098165591720754,
-        4.715067262099275
-      ],
-      "signAgreement": 0.67
-    },
-    {
-      "id": "electro",
-      "appearances": 88,
-      "players": 74,
-      "switchers": 35,
-      "permanent": 39,
-      "value": 0.7997143383386373,
-      "bootstrap90": [
-        -3.1361427497004266,
-        4.958055125414648
+        -1.9467975631376793,
+        4.416319170064761
       ],
       "signAgreement": 0.68
-    },
-    {
-      "id": "doctor-strange",
-      "appearances": 278,
-      "players": 208,
-      "switchers": 95,
-      "permanent": 113,
-      "value": 0.7911076503660781,
-      "bootstrap90": [
-        -1.7829156605843473,
-        4.155931698461333
-      ],
-      "signAgreement": 0.69
-    },
-    {
-      "id": "winter-soldier",
-      "appearances": 42,
-      "players": 37,
-      "switchers": 21,
-      "permanent": 16,
-      "value": 0.7683934032387797,
-      "bootstrap90": [
-        -2.760831591393551,
-        3.978612080833097
-      ],
-      "signAgreement": 0.62
-    },
-    {
-      "id": "rocket-raccoon",
-      "appearances": 223,
-      "players": 165,
-      "switchers": 76,
-      "permanent": 89,
-      "value": 0.7248179965872267,
-      "bootstrap90": [
-        -3.424675396294511,
-        3.642481199668648
-      ],
-      "signAgreement": 0.51
-    },
-    {
-      "id": "sabretooth-apex-predator",
-      "appearances": 82,
-      "players": 64,
-      "switchers": 37,
-      "permanent": 27,
-      "value": 0.724795386148952,
-      "bootstrap90": [
-        -3.316851541298979,
-        3.877951260205182
-      ],
-      "signAgreement": 0.61
     },
     {
       "id": "sensational-she-hulk",
@@ -1295,36 +1256,36 @@
       "players": 4,
       "switchers": 4,
       "permanent": 0,
-      "value": 0.6751791106741433,
+      "value": 0.7681644202701382,
       "bootstrap90": [
-        -1.6732968019203525,
-        2.923361861228925
+        -1.2667817071944278,
+        2.256129310138861
+      ],
+      "signAgreement": 0.62
+    },
+    {
+      "id": "winter-soldier",
+      "appearances": 42,
+      "players": 37,
+      "switchers": 21,
+      "permanent": 16,
+      "value": 0.718345737836425,
+      "bootstrap90": [
+        -3.4690660248319065,
+        3.5794991296581045
       ],
       "signAgreement": 0.57
     },
     {
-      "id": "nightcrawler",
-      "appearances": 164,
-      "players": 123,
-      "switchers": 52,
-      "permanent": 71,
-      "value": 0.6547317579133572,
+      "id": "dracula",
+      "appearances": 213,
+      "players": 177,
+      "switchers": 103,
+      "permanent": 74,
+      "value": 0.6591210611935683,
       "bootstrap90": [
-        -2.272976835691756,
-        4.582354780342291
-      ],
-      "signAgreement": 0.63
-    },
-    {
-      "id": "king-tchalla",
-      "appearances": 155,
-      "players": 114,
-      "switchers": 76,
-      "permanent": 38,
-      "value": 0.6532512728228,
-      "bootstrap90": [
-        -2.874300060361868,
-        4.204317701150879
+        -2.2147910936969146,
+        2.9417078637717724
       ],
       "signAgreement": 0.69
     },
@@ -1334,38 +1295,64 @@
       "players": 29,
       "switchers": 14,
       "permanent": 15,
-      "value": 0.6360838127412343,
+      "value": 0.6420676445047869,
       "bootstrap90": [
-        -2.913065758878978,
-        4.379265212584422
+        -3.816878420886099,
+        3.949349727711731
       ],
-      "signAgreement": 0.55
+      "signAgreement": 0.58
     },
     {
-      "id": "prowler",
-      "appearances": 444,
-      "players": 300,
-      "switchers": 171,
-      "permanent": 129,
-      "value": 0.6095681055680052,
+      "id": "valkyrie",
+      "appearances": 224,
+      "players": 158,
+      "switchers": 80,
+      "permanent": 78,
+      "value": 0.6181611183036552,
       "bootstrap90": [
-        -2.197555598484513,
-        2.854100025802104
+        -3.7381917354823586,
+        3.8087299439253144
       ],
-      "signAgreement": 0.7
+      "signAgreement": 0.5
+    },
+    {
+      "id": "nightcrawler",
+      "appearances": 164,
+      "players": 123,
+      "switchers": 52,
+      "permanent": 71,
+      "value": 0.6092448979121984,
+      "bootstrap90": [
+        -2.74723348298215,
+        4.301575633930787
+      ],
+      "signAgreement": 0.72
+    },
+    {
+      "id": "electro",
+      "appearances": 89,
+      "players": 75,
+      "switchers": 35,
+      "permanent": 40,
+      "value": 0.5818023168372065,
+      "bootstrap90": [
+        -3.2762190298105414,
+        3.9191836609094666
+      ],
+      "signAgreement": 0.58
     },
     {
       "id": "iron-man",
-      "appearances": 151,
-      "players": 108,
-      "switchers": 56,
+      "appearances": 152,
+      "players": 109,
+      "switchers": 57,
       "permanent": 52,
-      "value": 0.6037930129017514,
+      "value": 0.503068881985498,
       "bootstrap90": [
-        -3.306747241351206,
-        4.4411218363625915
+        -3.0567119530350984,
+        3.4161505454346326
       ],
-      "signAgreement": 0.66
+      "signAgreement": 0.57
     },
     {
       "id": "tigra",
@@ -1373,12 +1360,12 @@
       "players": 54,
       "switchers": 27,
       "permanent": 27,
-      "value": 0.5673399521010591,
+      "value": 0.47931225200896443,
       "bootstrap90": [
-        -3.324588122507752,
-        3.3246605277126555
+        -3.226788026003043,
+        3.406214591567532
       ],
-      "signAgreement": 0.55
+      "signAgreement": 0.53
     },
     {
       "id": "king-black-bolt",
@@ -1386,142 +1373,64 @@
       "players": 51,
       "switchers": 31,
       "permanent": 20,
-      "value": 0.5138017060681881,
+      "value": 0.4616892022717777,
       "bootstrap90": [
-        -2.9380403954294323,
-        3.311189372263834
-      ],
-      "signAgreement": 0.63
-    },
-    {
-      "id": "valkyrie",
-      "appearances": 223,
-      "players": 157,
-      "switchers": 80,
-      "permanent": 77,
-      "value": 0.5120874963724603,
-      "bootstrap90": [
-        -3.312600950039994,
-        3.7786258036253626
-      ],
-      "signAgreement": 0.55
-    },
-    {
-      "id": "dracula",
-      "appearances": 213,
-      "players": 177,
-      "switchers": 102,
-      "permanent": 75,
-      "value": 0.4528616015927371,
-      "bootstrap90": [
-        -2.118630439818249,
-        2.8084674974535093
+        -3.0142525040532253,
+        3.715835004157845
       ],
       "signAgreement": 0.6
+    },
+    {
+      "id": "domino",
+      "appearances": 222,
+      "players": 159,
+      "switchers": 67,
+      "permanent": 92,
+      "value": 0.4082631231182333,
+      "bootstrap90": [
+        -2.408735288314711,
+        2.770946409801892
+      ],
+      "signAgreement": 0.6
+    },
+    {
+      "id": "prowler",
+      "appearances": 446,
+      "players": 301,
+      "switchers": 173,
+      "permanent": 128,
+      "value": 0.3653838933760977,
+      "bootstrap90": [
+        -1.8837641932464801,
+        2.544764576439743
+      ],
+      "signAgreement": 0.61
     },
     {
       "id": "echo",
       "appearances": 586,
       "players": 386,
-      "switchers": 201,
-      "permanent": 185,
-      "value": 0.4181837980714317,
+      "switchers": 204,
+      "permanent": 182,
+      "value": 0.3582276925381924,
       "bootstrap90": [
-        -1.632704025492184,
-        2.814611024579257
+        -1.4176401443823463,
+        2.9494356008990823
       ],
-      "signAgreement": 0.68
-    },
-    {
-      "id": "mister-sinister",
-      "appearances": 166,
-      "players": 129,
-      "switchers": 73,
-      "permanent": 56,
-      "value": 0.4025168872542833,
-      "bootstrap90": [
-        -1.973165432512434,
-        3.6913668222350835
-      ],
-      "signAgreement": 0.67
+      "signAgreement": 0.71
     },
     {
       "id": "pyro",
-      "appearances": 189,
+      "appearances": 190,
       "players": 142,
-      "switchers": 63,
-      "permanent": 79,
-      "value": 0.3980444892894822,
+      "switchers": 64,
+      "permanent": 78,
+      "value": 0.337120683521663,
       "bootstrap90": [
-        -3.2489661762003497,
-        2.9801698835956363
+        -3.5058362099528195,
+        3.725849207230865
       ],
-      "signAgreement": 0.55
-    },
-    {
-      "id": "domino",
-      "appearances": 221,
-      "players": 159,
-      "switchers": 67,
-      "permanent": 92,
-      "value": 0.36748233383600293,
-      "bootstrap90": [
-        -2.500396712833977,
-        3.174838238174356
-      ],
-      "signAgreement": 0.6
-    },
-    {
-      "id": "wong",
-      "appearances": 460,
-      "players": 335,
-      "switchers": 158,
-      "permanent": 177,
-      "value": 0.28227552700043945,
-      "bootstrap90": [
-        -2.878906789365117,
-        2.532775888226499
-      ],
-      "signAgreement": 0.5
-    },
-    {
-      "id": "omega-sentinel",
-      "appearances": 392,
-      "players": 261,
-      "switchers": 146,
-      "permanent": 115,
-      "value": 0.2106244139397295,
-      "bootstrap90": [
-        -1.9129493238501973,
-        2.5559001741383702
-      ],
-      "signAgreement": 0.65
-    },
-    {
-      "id": "captain-marvel-cosmic-avenger",
-      "appearances": 51,
-      "players": 43,
-      "switchers": 22,
-      "permanent": 21,
-      "value": 0.2101267187690905,
-      "bootstrap90": [
-        -4.020561240866197,
-        4.09714373508972
-      ],
-      "signAgreement": 0.46
-    },
-    {
-      "id": "red-guardian",
-      "appearances": 48,
-      "players": 29,
-      "switchers": 12,
-      "permanent": 17,
-      "value": 0.1648486902947361,
-      "bootstrap90": [
-        -2.8152497712891833,
-        2.8356145031226023
-      ],
-      "signAgreement": 0.5
+      "signAgreement": 0.59
     },
     {
       "id": "maximus-the-mad",
@@ -1529,51 +1438,116 @@
       "players": 35,
       "switchers": 13,
       "permanent": 22,
-      "value": 0.164713180465878,
+      "value": 0.33451582532965457,
       "bootstrap90": [
-        -4.746480107745647,
-        3.9941729913406427
-      ],
-      "signAgreement": 0.46
-    },
-    {
-      "id": "killmonger",
-      "appearances": 187,
-      "players": 137,
-      "switchers": 87,
-      "permanent": 50,
-      "value": 0.10743264888366283,
-      "bootstrap90": [
-        -3.97260428354363,
-        3.020624831248806
+        -3.795028945789524,
+        4.000799716402659
       ],
       "signAgreement": 0.5
     },
     {
-      "id": "omega-red",
-      "appearances": 369,
-      "players": 257,
-      "switchers": 148,
-      "permanent": 109,
-      "value": 0.09205461022458823,
+      "id": "bullseye",
+      "appearances": 281,
+      "players": 205,
+      "switchers": 100,
+      "permanent": 105,
+      "value": 0.32762617536001604,
       "bootstrap90": [
-        -2.836099791090683,
-        2.6841991696581733
+        -3.26571599868312,
+        3.1599742048601733
+      ],
+      "signAgreement": 0.5
+    },
+    {
+      "id": "killmonger",
+      "appearances": 188,
+      "players": 137,
+      "switchers": 88,
+      "permanent": 49,
+      "value": 0.32555782828211777,
+      "bootstrap90": [
+        -2.8802856383339113,
+        3.5884584782154705
+      ],
+      "signAgreement": 0.59
+    },
+    {
+      "id": "captain-marvel-cosmic-avenger",
+      "appearances": 51,
+      "players": 43,
+      "switchers": 22,
+      "permanent": 21,
+      "value": 0.3051084766517963,
+      "bootstrap90": [
+        -3.7345470884406873,
+        3.9805041111169808
       ],
       "signAgreement": 0.47
     },
     {
-      "id": "gamora",
-      "appearances": 142,
-      "players": 107,
-      "switchers": 43,
-      "permanent": 64,
-      "value": 0.08678078379910481,
+      "id": "omega-red",
+      "appearances": 373,
+      "players": 259,
+      "switchers": 151,
+      "permanent": 108,
+      "value": 0.2628513141106866,
       "bootstrap90": [
-        -3.1488917770524907,
-        2.730118501297533
+        -2.554204469822383,
+        2.0472898548546246
       ],
-      "signAgreement": 0.47
+      "signAgreement": 0.41
+    },
+    {
+      "id": "mister-sinister",
+      "appearances": 167,
+      "players": 130,
+      "switchers": 74,
+      "permanent": 56,
+      "value": 0.24512063494429404,
+      "bootstrap90": [
+        -1.6772528055485618,
+        2.9877423635257467
+      ],
+      "signAgreement": 0.65
+    },
+    {
+      "id": "wong",
+      "appearances": 462,
+      "players": 336,
+      "switchers": 159,
+      "permanent": 177,
+      "value": 0.24079846749359116,
+      "bootstrap90": [
+        -2.4761594669390963,
+        2.6055543306931552
+      ],
+      "signAgreement": 0.53
+    },
+    {
+      "id": "gamora",
+      "appearances": 143,
+      "players": 108,
+      "switchers": 44,
+      "permanent": 64,
+      "value": 0.20225423544223917,
+      "bootstrap90": [
+        -3.396667784337789,
+        3.329346481268051
+      ],
+      "signAgreement": 0.56
+    },
+    {
+      "id": "the-original-human-torch",
+      "appearances": 10,
+      "players": 8,
+      "switchers": 5,
+      "permanent": 3,
+      "value": 0.1763660513724322,
+      "bootstrap90": [
+        -3.9127568248475373,
+        3.9328516894772756
+      ],
+      "signAgreement": 0.57
     },
     {
       "id": "baron-helmut-zemo",
@@ -1581,12 +1555,51 @@
       "players": 110,
       "switchers": 63,
       "permanent": 47,
-      "value": 0.0663259549945121,
+      "value": 0.1607074895513805,
       "bootstrap90": [
-        -4.098882143254395,
-        1.8135351037621916
+        -2.781092506130612,
+        2.656086289768853
       ],
-      "signAgreement": 0.43
+      "signAgreement": 0.48
+    },
+    {
+      "id": "ronan-the-accuser",
+      "appearances": 47,
+      "players": 43,
+      "switchers": 23,
+      "permanent": 20,
+      "value": 0.1230674088642413,
+      "bootstrap90": [
+        -3.9682596015629907,
+        4.094859777689249
+      ],
+      "signAgreement": 0.47
+    },
+    {
+      "id": "red-guardian",
+      "appearances": 49,
+      "players": 30,
+      "switchers": 12,
+      "permanent": 18,
+      "value": 0.10499981968170263,
+      "bootstrap90": [
+        -2.3123616568119254,
+        2.916362820145918
+      ],
+      "signAgreement": 0.56
+    },
+    {
+      "id": "king-tchalla",
+      "appearances": 155,
+      "players": 114,
+      "switchers": 77,
+      "permanent": 37,
+      "value": 0.04383150513950427,
+      "bootstrap90": [
+        -2.8180679417266576,
+        2.909933141886281
+      ],
+      "signAgreement": 0.54
     },
     {
       "id": "crossbones-merciless-merc",
@@ -1594,51 +1607,25 @@
       "players": 166,
       "switchers": 91,
       "permanent": 75,
-      "value": 0.060988480464812284,
+      "value": 0.03413907568842109,
       "bootstrap90": [
-        -2.657319055679474,
-        2.96440911294848
+        -2.997245840887371,
+        3.1642315361861684
       ],
       "signAgreement": 0.54
     },
     {
-      "id": "mystique",
-      "appearances": 208,
-      "players": 163,
-      "switchers": 75,
-      "permanent": 88,
-      "value": 0.0028096963115461743,
+      "id": "omega-sentinel",
+      "appearances": 392,
+      "players": 261,
+      "switchers": 146,
+      "permanent": 115,
+      "value": 0.02110339653567697,
       "bootstrap90": [
-        -3.714480331105738,
-        3.497906371147333
-      ],
-      "signAgreement": 0.44
-    },
-    {
-      "id": "gwenpool",
-      "appearances": 43,
-      "players": 34,
-      "switchers": 18,
-      "permanent": 16,
-      "value": -0.01734978135811405,
-      "bootstrap90": [
-        -3.607651953182336,
-        3.359116316316718
+        -1.7362818375539684,
+        2.5719839645402023
       ],
       "signAgreement": 0.54
-    },
-    {
-      "id": "bullseye",
-      "appearances": 280,
-      "players": 205,
-      "switchers": 98,
-      "permanent": 107,
-      "value": -0.026187679509260684,
-      "bootstrap90": [
-        -2.7832411600785782,
-        2.6728837352725727
-      ],
-      "signAgreement": 0.57
     },
     {
       "id": "wolverine",
@@ -1646,25 +1633,38 @@
       "players": 111,
       "switchers": 47,
       "permanent": 64,
-      "value": -0.11386006392875743,
+      "value": -0.0038628378932244302,
       "bootstrap90": [
-        -4.309508837990475,
-        3.5937115202421093
+        -3.99532982161259,
+        3.5481241572185724
       ],
-      "signAgreement": 0.57
+      "signAgreement": 0.51
     },
     {
-      "id": "ronan-the-accuser",
-      "appearances": 47,
-      "players": 43,
-      "switchers": 22,
-      "permanent": 21,
-      "value": -0.13220363290122217,
+      "id": "gwenpool",
+      "appearances": 44,
+      "players": 35,
+      "switchers": 18,
+      "permanent": 17,
+      "value": -0.045202636431204195,
       "bootstrap90": [
-        -4.518117352213723,
-        4.358670671364419
+        -3.8482731275945605,
+        3.20582141366638
       ],
-      "signAgreement": 0.48
+      "signAgreement": 0.54
+    },
+    {
+      "id": "havok",
+      "appearances": 54,
+      "players": 44,
+      "switchers": 39,
+      "permanent": 5,
+      "value": -0.10984843558466634,
+      "bootstrap90": [
+        -4.292587641567995,
+        3.367417774735398
+      ],
+      "signAgreement": 0.49
     },
     {
       "id": "thanos-the-mad-titan",
@@ -1672,64 +1672,12 @@
       "players": 53,
       "switchers": 31,
       "permanent": 22,
-      "value": -0.1901651893080987,
+      "value": -0.12494113551120042,
       "bootstrap90": [
-        -4.783427625008467,
-        3.2865199315939697
+        -4.305279742507503,
+        3.89572657365067
       ],
-      "signAgreement": 0.57
-    },
-    {
-      "id": "rescue",
-      "appearances": 382,
-      "players": 265,
-      "switchers": 136,
-      "permanent": 129,
-      "value": -0.21990120130075258,
-      "bootstrap90": [
-        -1.9439782296278993,
-        3.074158039951107
-      ],
-      "signAgreement": 0.43
-    },
-    {
-      "id": "the-immortal-hulk",
-      "appearances": 77,
-      "players": 68,
-      "switchers": 28,
-      "permanent": 40,
-      "value": -0.34332630037854983,
-      "bootstrap90": [
-        -4.318900601528442,
-        3.011585462800739
-      ],
-      "signAgreement": 0.58
-    },
-    {
-      "id": "proxima-midnight",
-      "appearances": 200,
-      "players": 151,
-      "switchers": 88,
-      "permanent": 63,
-      "value": -0.38957297337888797,
-      "bootstrap90": [
-        -2.8341670208515417,
-        2.2763802810126395
-      ],
-      "signAgreement": 0.55
-    },
-    {
-      "id": "crystal",
-      "appearances": 53,
-      "players": 38,
-      "switchers": 18,
-      "permanent": 20,
-      "value": -0.3964759556988884,
-      "bootstrap90": [
-        -4.0820652826532084,
-        2.975428895633914
-      ],
-      "signAgreement": 0.58
+      "signAgreement": 0.47
     },
     {
       "id": "sandman",
@@ -1737,51 +1685,64 @@
       "players": 43,
       "switchers": 19,
       "permanent": 24,
-      "value": -0.4170663993932469,
+      "value": -0.1922666061720815,
       "bootstrap90": [
-        -4.331926276502198,
-        3.7494036720133397
+        -3.4560428758706414,
+        3.6841387184589793
       ],
-      "signAgreement": 0.61
+      "signAgreement": 0.45
     },
     {
-      "id": "prime-sentinel",
-      "appearances": 56,
-      "players": 45,
-      "switchers": 20,
-      "permanent": 25,
-      "value": -0.5124386616503429,
+      "id": "crystal",
+      "appearances": 53,
+      "players": 38,
+      "switchers": 18,
+      "permanent": 20,
+      "value": -0.19404078846086895,
       "bootstrap90": [
-        -3.2386426545083893,
-        2.7075071032270377
+        -3.962704043282207,
+        3.1612615470896515
       ],
-      "signAgreement": 0.56
+      "signAgreement": 0.58
     },
     {
-      "id": "sunspot",
-      "appearances": 28,
-      "players": 19,
-      "switchers": 11,
-      "permanent": 8,
-      "value": -0.5140875742899809,
+      "id": "mystique",
+      "appearances": 208,
+      "players": 163,
+      "switchers": 76,
+      "permanent": 87,
+      "value": -0.2780313861532173,
       "bootstrap90": [
-        -4.614873497818633,
-        4.975818279272731
+        -4.190049004156537,
+        3.200911187098771
       ],
-      "signAgreement": 0.57
+      "signAgreement": 0.55
     },
     {
-      "id": "heimdall-the-all-seeing",
-      "appearances": 105,
-      "players": 79,
-      "switchers": 44,
-      "permanent": 35,
-      "value": -0.5282930744874705,
+      "id": "the-immortal-hulk",
+      "appearances": 78,
+      "players": 69,
+      "switchers": 29,
+      "permanent": 40,
+      "value": -0.28521378212335263,
       "bootstrap90": [
-        -4.0123683247027575,
-        2.4677106767269428
+        -3.966823040269327,
+        3.005034189990743
       ],
-      "signAgreement": 0.64
+      "signAgreement": 0.66
+    },
+    {
+      "id": "ultron-metal-tyrant",
+      "appearances": 94,
+      "players": 71,
+      "switchers": 39,
+      "permanent": 32,
+      "value": -0.2932671084973095,
+      "bootstrap90": [
+        -3.878554021673428,
+        3.1284889625896586
+      ],
+      "signAgreement": 0.55
     },
     {
       "id": "kraven-the-hunter",
@@ -1789,38 +1750,90 @@
       "players": 98,
       "switchers": 50,
       "permanent": 48,
-      "value": -0.5488458079550113,
+      "value": -0.3665386507741938,
       "bootstrap90": [
-        -4.069948201340269,
-        2.3883569797956814
+        -3.900553859350047,
+        2.8373364572960207
       ],
-      "signAgreement": 0.57
+      "signAgreement": 0.53
     },
     {
-      "id": "black-widow",
-      "appearances": 297,
-      "players": 217,
-      "switchers": 107,
-      "permanent": 110,
-      "value": -0.6128680767531672,
+      "id": "rescue",
+      "appearances": 384,
+      "players": 267,
+      "switchers": 138,
+      "permanent": 129,
+      "value": -0.38566574531444386,
       "bootstrap90": [
-        -3.398765206856703,
-        2.0815594571192304
+        -2.7941037799157615,
+        2.6135004898078895
       ],
-      "signAgreement": 0.7
+      "signAgreement": 0.52
     },
     {
-      "id": "kang-the-conqueror",
-      "appearances": 57,
-      "players": 53,
-      "switchers": 32,
-      "permanent": 21,
-      "value": -0.6275540476181786,
+      "id": "sunspot",
+      "appearances": 28,
+      "players": 19,
+      "switchers": 11,
+      "permanent": 8,
+      "value": -0.4577205924090456,
       "bootstrap90": [
-        -4.649299998297343,
-        3.625882833330216
+        -5.120166734922052,
+        4.505980504450823
       ],
-      "signAgreement": 0.62
+      "signAgreement": 0.51
+    },
+    {
+      "id": "proxima-midnight",
+      "appearances": 200,
+      "players": 151,
+      "switchers": 88,
+      "permanent": 63,
+      "value": -0.47754331060468347,
+      "bootstrap90": [
+        -3.543057791285229,
+        2.737842399802216
+      ],
+      "signAgreement": 0.6
+    },
+    {
+      "id": "prime-sentinel",
+      "appearances": 56,
+      "players": 45,
+      "switchers": 20,
+      "permanent": 25,
+      "value": -0.5210529668697848,
+      "bootstrap90": [
+        -3.678644994321508,
+        3.3456329967064518
+      ],
+      "signAgreement": 0.71
+    },
+    {
+      "id": "heimdall-the-all-seeing",
+      "appearances": 105,
+      "players": 79,
+      "switchers": 44,
+      "permanent": 35,
+      "value": -0.543033235954471,
+      "bootstrap90": [
+        -3.1360851673035666,
+        2.7936370301476816
+      ],
+      "signAgreement": 0.53
+    },
+    {
+      "id": "iron-fist",
+      "appearances": 188,
+      "players": 147,
+      "switchers": 73,
+      "permanent": 74,
+      "value": -0.5657524118733916,
+      "bootstrap90": [
+        -4.164839709727264,
+        1.9171492157910954
+      ],
+      "signAgreement": 0.6
     },
     {
       "id": "phoenix",
@@ -1828,62 +1841,36 @@
       "players": 20,
       "switchers": 7,
       "permanent": 13,
-      "value": -0.6395103025401058,
+      "value": -0.6747735737399215,
       "bootstrap90": [
-        -3.0590765339146824,
-        2.8784229257876657
+        -3.235118557942893,
+        2.458078604689157
       ],
-      "signAgreement": 0.55
-    },
-    {
-      "id": "carnage",
-      "appearances": 87,
-      "players": 75,
-      "switchers": 29,
-      "permanent": 46,
-      "value": -0.6535369163224573,
-      "bootstrap90": [
-        -3.7506793894745085,
-        2.937575334137567
-      ],
-      "signAgreement": 0.54
-    },
-    {
-      "id": "havok",
-      "appearances": 53,
-      "players": 43,
-      "switchers": 38,
-      "permanent": 5,
-      "value": -0.7033026101970549,
-      "bootstrap90": [
-        -3.881395085078048,
-        3.526533155055282
-      ],
-      "signAgreement": 0.53
-    },
-    {
-      "id": "iron-fist",
-      "appearances": 187,
-      "players": 146,
-      "switchers": 72,
-      "permanent": 74,
-      "value": -0.7159560604506809,
-      "bootstrap90": [
-        -2.9636613177657893,
-        3.0874813361118103
-      ],
-      "signAgreement": 0.6
+      "signAgreement": 0.47
     },
     {
       "id": "scarlet-spider",
-      "appearances": 139,
-      "players": 89,
+      "appearances": 141,
+      "players": 90,
       "switchers": 52,
-      "permanent": 37,
-      "value": -0.733541958186756,
+      "permanent": 38,
+      "value": -0.6869471799800458,
       "bootstrap90": [
-        -4.9727790390254505,
-        2.1833198675394767
+        -4.681966694029276,
+        2.4739574077998148
+      ],
+      "signAgreement": 0.69
+    },
+    {
+      "id": "kang-the-conqueror",
+      "appearances": 57,
+      "players": 53,
+      "switchers": 32,
+      "permanent": 21,
+      "value": -0.7127610550191104,
+      "bootstrap90": [
+        -5.087185127384973,
+        2.6519478983688884
       ],
       "signAgreement": 0.7
     },
@@ -1893,38 +1880,64 @@
       "players": 65,
       "switchers": 38,
       "permanent": 27,
-      "value": -0.7600763090560619,
+      "value": -0.8185220860856445,
       "bootstrap90": [
-        -4.314275968833896,
-        2.6310294033014876
+        -4.503094362223859,
+        3.160110995726611
       ],
       "signAgreement": 0.64
     },
     {
-      "id": "winter-soldier-operative",
-      "appearances": 95,
-      "players": 78,
-      "switchers": 37,
-      "permanent": 41,
-      "value": -0.7909866451215809,
+      "id": "carnage",
+      "appearances": 87,
+      "players": 75,
+      "switchers": 29,
+      "permanent": 46,
+      "value": -0.8635645353521391,
       "bootstrap90": [
-        -4.5591544346273505,
-        3.6480142774012148
+        -3.7132942790594967,
+        3.7174817903914983
       ],
-      "signAgreement": 0.66
+      "signAgreement": 0.54
     },
     {
-      "id": "ultron-metal-tyrant",
-      "appearances": 93,
-      "players": 70,
-      "switchers": 37,
-      "permanent": 33,
-      "value": -0.846853523370194,
+      "id": "shadowcat",
+      "appearances": 121,
+      "players": 85,
+      "switchers": 33,
+      "permanent": 52,
+      "value": -0.9308629322176227,
       "bootstrap90": [
-        -4.016825227859187,
-        2.134409143765632
+        -4.787698133266934,
+        2.565201819900282
       ],
-      "signAgreement": 0.7
+      "signAgreement": 0.77
+    },
+    {
+      "id": "black-widow",
+      "appearances": 301,
+      "players": 221,
+      "switchers": 109,
+      "permanent": 112,
+      "value": -0.9456088333300047,
+      "bootstrap90": [
+        -4.606710714410382,
+        1.8493779537235928
+      ],
+      "signAgreement": 0.67
+    },
+    {
+      "id": "drax-the-destroyer",
+      "appearances": 135,
+      "players": 98,
+      "switchers": 41,
+      "permanent": 57,
+      "value": -0.9673225248862842,
+      "bootstrap90": [
+        -4.695177824855967,
+        1.9022396942644626
+      ],
+      "signAgreement": 0.82
     },
     {
       "id": "klaw",
@@ -1932,64 +1945,51 @@
       "players": 15,
       "switchers": 10,
       "permanent": 5,
-      "value": -0.9320772806531352,
+      "value": -1.045889740831034,
       "bootstrap90": [
-        -4.297906699067945,
-        3.8636531414748334
+        -4.722163679189665,
+        3.715733145353844
       ],
-      "signAgreement": 0.5
-    },
-    {
-      "id": "shadowcat",
-      "appearances": 120,
-      "players": 85,
-      "switchers": 33,
-      "permanent": 52,
-      "value": -0.9821886655679621,
-      "bootstrap90": [
-        -4.858221062230555,
-        1.0724057128882125
-      ],
-      "signAgreement": 0.86
+      "signAgreement": 0.6
     },
     {
       "id": "gambit",
       "appearances": 330,
       "players": 242,
-      "switchers": 105,
-      "permanent": 137,
-      "value": -0.9918638873327998,
+      "switchers": 106,
+      "permanent": 136,
+      "value": -1.0478987203622585,
       "bootstrap90": [
-        -3.508938100596932,
-        1.6619413141016504
+        -3.3027609424095874,
+        0.9876495396149934
       ],
-      "signAgreement": 0.7
+      "signAgreement": 0.82
     },
     {
       "id": "namor-the-submariner",
-      "appearances": 271,
-      "players": 206,
-      "switchers": 117,
+      "appearances": 273,
+      "players": 208,
+      "switchers": 119,
       "permanent": 89,
-      "value": -1.012755254306823,
+      "value": -1.104415116836689,
       "bootstrap90": [
-        -3.278318732267562,
-        1.9009069301217734
+        -4.480909997089895,
+        1.4245723720431611
       ],
-      "signAgreement": 0.63
+      "signAgreement": 0.8
     },
     {
-      "id": "drax-the-destroyer",
-      "appearances": 135,
-      "players": 98,
-      "switchers": 40,
-      "permanent": 58,
-      "value": -1.037444344530211,
+      "id": "captain-america-first-avenger",
+      "appearances": 79,
+      "players": 66,
+      "switchers": 28,
+      "permanent": 38,
+      "value": -1.106489876643888,
       "bootstrap90": [
-        -4.990647183310733,
-        2.6312420253596946
+        -4.895745859213038,
+        4.225318419917555
       ],
-      "signAgreement": 0.71
+      "signAgreement": 0.67
     },
     {
       "id": "ultron",
@@ -1997,38 +1997,25 @@
       "players": 9,
       "switchers": 5,
       "permanent": 4,
-      "value": -1.1905799252022464,
+      "value": -1.1876132715917846,
       "bootstrap90": [
-        -3.945066560209596,
-        1.7679564883954626
+        -3.8088560094094572,
+        1.9642314017779767
       ],
-      "signAgreement": 0.67
+      "signAgreement": 0.74
     },
     {
-      "id": "maverick",
-      "appearances": 51,
-      "players": 37,
-      "switchers": 18,
-      "permanent": 19,
-      "value": -1.231642601423296,
+      "id": "psylocke",
+      "appearances": 208,
+      "players": 162,
+      "switchers": 78,
+      "permanent": 84,
+      "value": -1.228953946085499,
       "bootstrap90": [
-        -4.477594143691502,
-        3.1505924448557305
+        -3.8444763848406267,
+        1.6783372580866767
       ],
-      "signAgreement": 0.71
-    },
-    {
-      "id": "valkyrie-and-elendil",
-      "appearances": 226,
-      "players": 160,
-      "switchers": 94,
-      "permanent": 66,
-      "value": -1.2564419812819854,
-      "bootstrap90": [
-        -4.196935640331997,
-        2.0689505797126695
-      ],
-      "signAgreement": 0.68
+      "signAgreement": 0.73
     },
     {
       "id": "frankensteins-monster",
@@ -2036,49 +2023,62 @@
       "players": 37,
       "switchers": 24,
       "permanent": 13,
-      "value": -1.2776563452772345,
+      "value": -1.2291816172004102,
       "bootstrap90": [
-        -4.776650927719693,
-        2.4175478808803197
+        -4.5396445090354405,
+        2.739835853960462
       ],
-      "signAgreement": 0.77
+      "signAgreement": 0.7
     },
     {
-      "id": "war-machine",
-      "appearances": 34,
-      "players": 31,
-      "switchers": 16,
-      "permanent": 15,
-      "value": -1.2780982770208174,
+      "id": "maverick",
+      "appearances": 52,
+      "players": 37,
+      "switchers": 18,
+      "permanent": 19,
+      "value": -1.2391097037244245,
       "bootstrap90": [
-        -4.721582190017033,
-        2.3163875989170397
+        -4.200355302253675,
+        2.807176246029843
       ],
-      "signAgreement": 0.72
+      "signAgreement": 0.71
     },
     {
       "id": "luke-cage",
-      "appearances": 243,
-      "players": 190,
-      "switchers": 86,
+      "appearances": 244,
+      "players": 191,
+      "switchers": 87,
       "permanent": 104,
-      "value": -1.301968178061889,
+      "value": -1.2452682019261225,
       "bootstrap90": [
-        -3.908737795652261,
-        1.330434585352936
+        -4.346317550877544,
+        1.5562024544667028
       ],
-      "signAgreement": 0.83
+      "signAgreement": 0.74
     },
     {
-      "id": "the-blob",
-      "appearances": 142,
-      "players": 116,
-      "switchers": 45,
-      "permanent": 71,
-      "value": -1.3201959186198033,
+      "id": "valkyrie-and-elendil",
+      "appearances": 226,
+      "players": 160,
+      "switchers": 94,
+      "permanent": 66,
+      "value": -1.286871775406246,
       "bootstrap90": [
-        -5.213604352723887,
-        2.1915331982226522
+        -4.412354480904545,
+        3.2101038611397072
+      ],
+      "signAgreement": 0.62
+    },
+    {
+      "id": "vision",
+      "appearances": 33,
+      "players": 25,
+      "switchers": 9,
+      "permanent": 16,
+      "value": -1.3818428975621557,
+      "bootstrap90": [
+        -4.140994475041678,
+        1.3573884933167932
       ],
       "signAgreement": 0.78
     },
@@ -2088,49 +2088,10 @@
       "players": 41,
       "switchers": 26,
       "permanent": 15,
-      "value": -1.3258510573119213,
+      "value": -1.4488192227568566,
       "bootstrap90": [
-        -4.1771369804123655,
-        1.9626272753846707
-      ],
-      "signAgreement": 0.74
-    },
-    {
-      "id": "amazing-spider-man",
-      "appearances": 270,
-      "players": 182,
-      "switchers": 93,
-      "permanent": 89,
-      "value": -1.370037942897754,
-      "bootstrap90": [
-        -4.596093918500539,
-        2.0076841101969762
-      ],
-      "signAgreement": 0.76
-    },
-    {
-      "id": "magik",
-      "appearances": 402,
-      "players": 268,
-      "switchers": 104,
-      "permanent": 164,
-      "value": -1.3848524625406233,
-      "bootstrap90": [
-        -4.309074709969228,
-        1.371146269947942
-      ],
-      "signAgreement": 0.79
-    },
-    {
-      "id": "cable",
-      "appearances": 171,
-      "players": 129,
-      "switchers": 55,
-      "permanent": 74,
-      "value": -1.393063133474401,
-      "bootstrap90": [
-        -4.655605762812699,
-        1.7267164620531998
+        -4.783539055365155,
+        2.7991531209818477
       ],
       "signAgreement": 0.69
     },
@@ -2140,38 +2101,103 @@
       "players": 20,
       "switchers": 10,
       "permanent": 10,
-      "value": -1.4020118031868207,
+      "value": -1.4518181713419722,
       "bootstrap90": [
-        -5.243595389152984,
-        1.5106761757335057
+        -5.487702322427488,
+        3.0841231328967584
+      ],
+      "signAgreement": 0.64
+    },
+    {
+      "id": "war-machine",
+      "appearances": 35,
+      "players": 32,
+      "switchers": 17,
+      "permanent": 15,
+      "value": -1.4662843327589818,
+      "bootstrap90": [
+        -5.810911250844923,
+        3.352878256586094
+      ],
+      "signAgreement": 0.71
+    },
+    {
+      "id": "cable",
+      "appearances": 171,
+      "players": 129,
+      "switchers": 55,
+      "permanent": 74,
+      "value": -1.4799215758309694,
+      "bootstrap90": [
+        -3.9336254260365777,
+        1.8596863771513366
+      ],
+      "signAgreement": 0.73
+    },
+    {
+      "id": "magik",
+      "appearances": 405,
+      "players": 270,
+      "switchers": 105,
+      "permanent": 165,
+      "value": -1.5000974155006694,
+      "bootstrap90": [
+        -4.093057677869762,
+        0.9145243865541491
+      ],
+      "signAgreement": 0.86
+    },
+    {
+      "id": "abomination",
+      "appearances": 175,
+      "players": 130,
+      "switchers": 63,
+      "permanent": 67,
+      "value": -1.5113910327863533,
+      "bootstrap90": [
+        -5.401181960716019,
+        1.2198630932715235
+      ],
+      "signAgreement": 0.79
+    },
+    {
+      "id": "the-blob",
+      "appearances": 142,
+      "players": 116,
+      "switchers": 47,
+      "permanent": 69,
+      "value": -1.572996225086822,
+      "bootstrap90": [
+        -6.0899120189292155,
+        1.2293341675415042
+      ],
+      "signAgreement": 0.73
+    },
+    {
+      "id": "winter-soldier-operative",
+      "appearances": 97,
+      "players": 80,
+      "switchers": 38,
+      "permanent": 42,
+      "value": -1.5853891406109937,
+      "bootstrap90": [
+        -6.049695738244625,
+        2.500497753159412
       ],
       "signAgreement": 0.76
     },
     {
-      "id": "captain-america-first-avenger",
-      "appearances": 79,
-      "players": 66,
-      "switchers": 28,
-      "permanent": 38,
-      "value": -1.43564437024708,
+      "id": "amazing-spider-man",
+      "appearances": 271,
+      "players": 183,
+      "switchers": 94,
+      "permanent": 89,
+      "value": -1.5867403698674094,
       "bootstrap90": [
-        -4.86770810310924,
-        2.7460130498249304
+        -4.461285039220774,
+        1.5153693944944968
       ],
-      "signAgreement": 0.75
-    },
-    {
-      "id": "vision",
-      "appearances": 33,
-      "players": 25,
-      "switchers": 9,
-      "permanent": 16,
-      "value": -1.5549809178750902,
-      "bootstrap90": [
-        -4.22486300804892,
-        1.579264511882757
-      ],
-      "signAgreement": 0.69
+      "signAgreement": 0.77
     },
     {
       "id": "ghost-rider",
@@ -2179,51 +2205,12 @@
       "players": 84,
       "switchers": 52,
       "permanent": 32,
-      "value": -1.563194141879957,
+      "value": -1.6261294122205232,
       "bootstrap90": [
-        -5.328121304650643,
-        1.827256619484512
+        -5.047350662767668,
+        2.3781317627980414
       ],
-      "signAgreement": 0.69
-    },
-    {
-      "id": "moon-knight",
-      "appearances": 116,
-      "players": 88,
-      "switchers": 41,
-      "permanent": 47,
-      "value": -1.5752000123549839,
-      "bootstrap90": [
-        -5.094657452900596,
-        2.666120112479024
-      ],
-      "signAgreement": 0.71
-    },
-    {
-      "id": "abomination",
-      "appearances": 175,
-      "players": 130,
-      "switchers": 62,
-      "permanent": 68,
-      "value": -1.5939357743513647,
-      "bootstrap90": [
-        -4.710502975847507,
-        1.9352958358169394
-      ],
-      "signAgreement": 0.71
-    },
-    {
-      "id": "psylocke",
-      "appearances": 207,
-      "players": 161,
-      "switchers": 77,
-      "permanent": 84,
-      "value": -1.6292742419375814,
-      "bootstrap90": [
-        -4.143467947066772,
-        1.234327291542498
-      ],
-      "signAgreement": 0.76
+      "signAgreement": 0.67
     },
     {
       "id": "ant-man",
@@ -2231,23 +2218,36 @@
       "players": 57,
       "switchers": 33,
       "permanent": 24,
-      "value": -1.7139872186898764,
+      "value": -1.6369689003355896,
       "bootstrap90": [
-        -5.351102285879993,
-        1.8287769750315466
+        -5.533829242559317,
+        2.662569517991565
       ],
-      "signAgreement": 0.82
+      "signAgreement": 0.7
+    },
+    {
+      "id": "moon-knight",
+      "appearances": 117,
+      "players": 89,
+      "switchers": 41,
+      "permanent": 48,
+      "value": -1.6487331614144107,
+      "bootstrap90": [
+        -4.7161266336896155,
+        2.00701168682049
+      ],
+      "signAgreement": 0.73
     },
     {
       "id": "weapon-x",
-      "appearances": 68,
+      "appearances": 69,
       "players": 50,
       "switchers": 22,
       "permanent": 28,
-      "value": -1.7192183939467107,
+      "value": -1.686165713797458,
       "bootstrap90": [
-        -5.500953672619822,
-        2.222545062414609
+        -5.246592492646136,
+        2.4709373098162324
       ],
       "signAgreement": 0.68
     },
@@ -2257,38 +2257,25 @@
       "players": 38,
       "switchers": 20,
       "permanent": 18,
-      "value": -1.7205993043682033,
+      "value": -1.6963850421212716,
       "bootstrap90": [
-        -5.27678945076199,
-        2.2959070277995526
+        -5.705351977422345,
+        1.7517275799651157
       ],
-      "signAgreement": 0.71
-    },
-    {
-      "id": "red-hulk",
-      "appearances": 33,
-      "players": 31,
-      "switchers": 27,
-      "permanent": 4,
-      "value": -1.7323785978958954,
-      "bootstrap90": [
-        -5.266292044635159,
-        2.619921960301647
-      ],
-      "signAgreement": 0.75
+      "signAgreement": 0.7
     },
     {
       "id": "captain-america",
-      "appearances": 109,
-      "players": 91,
-      "switchers": 52,
+      "appearances": 110,
+      "players": 92,
+      "switchers": 53,
       "permanent": 39,
-      "value": -1.7423438838704772,
+      "value": -1.7221651931969302,
       "bootstrap90": [
-        -5.393416787997066,
-        1.576309895916763
+        -5.2221089667058305,
+        1.8913086313021232
       ],
-      "signAgreement": 0.88
+      "signAgreement": 0.8
     },
     {
       "id": "sentinel-prime-mk4",
@@ -2296,12 +2283,25 @@
       "players": 79,
       "switchers": 45,
       "permanent": 34,
-      "value": -1.8052162836758132,
+      "value": -1.7408109769934506,
       "bootstrap90": [
-        -4.974144915594187,
-        1.3609220919917726
+        -5.303621637475912,
+        1.0992314848340103
       ],
-      "signAgreement": 0.83
+      "signAgreement": 0.84
+    },
+    {
+      "id": "red-hulk",
+      "appearances": 34,
+      "players": 32,
+      "switchers": 28,
+      "permanent": 4,
+      "value": -1.8094084024213242,
+      "bootstrap90": [
+        -5.309783585799761,
+        2.5061458723475956
+      ],
+      "signAgreement": 0.71
     },
     {
       "id": "sentinel-mk4",
@@ -2309,25 +2309,12 @@
       "players": 63,
       "switchers": 32,
       "permanent": 31,
-      "value": -1.8886166756053775,
+      "value": -1.8212990273001934,
       "bootstrap90": [
-        -5.868371153121703,
-        2.094662914980887
+        -4.82203066947406,
+        2.042843171091915
       ],
-      "signAgreement": 0.73
-    },
-    {
-      "id": "black-dwarf",
-      "appearances": 50,
-      "players": 46,
-      "switchers": 26,
-      "permanent": 20,
-      "value": -1.9527931445414315,
-      "bootstrap90": [
-        -5.718365362274925,
-        1.0619100950263056
-      ],
-      "signAgreement": 0.87
+      "signAgreement": 0.76
     },
     {
       "id": "shang-chi",
@@ -2335,12 +2322,25 @@
       "players": 195,
       "switchers": 103,
       "permanent": 92,
-      "value": -2.0250815748216295,
+      "value": -1.8955499386378503,
       "bootstrap90": [
-        -4.508008999278103,
-        0.5488898867297313
+        -4.546644793244574,
+        1.3415547580441791
       ],
-      "signAgreement": 0.89
+      "signAgreement": 0.84
+    },
+    {
+      "id": "black-dwarf",
+      "appearances": 50,
+      "players": 46,
+      "switchers": 26,
+      "permanent": 20,
+      "value": -2.0298962609178397,
+      "bootstrap90": [
+        -5.128082994734916,
+        2.0438973984372844
+      ],
+      "signAgreement": 0.8
     },
     {
       "id": "lockjaw",
@@ -2348,64 +2348,12 @@
       "players": 92,
       "switchers": 49,
       "permanent": 43,
-      "value": -2.0505560712548005,
+      "value": -2.2096396703549672,
       "bootstrap90": [
-        -5.335319372458674,
-        1.3731911166148223
+        -5.1592764499933415,
+        0.2873505238818796
       ],
-      "signAgreement": 0.85
-    },
-    {
-      "id": "iron-monger",
-      "appearances": 360,
-      "players": 259,
-      "switchers": 141,
-      "permanent": 118,
-      "value": -2.1653258108179823,
-      "bootstrap90": [
-        -4.786003015276677,
-        0.6342879801932892
-      ],
-      "signAgreement": 0.87
-    },
-    {
-      "id": "thor-prince-of-asgard",
-      "appearances": 115,
-      "players": 89,
-      "switchers": 41,
-      "permanent": 48,
-      "value": -2.2560573011025533,
-      "bootstrap90": [
-        -6.433167874893774,
-        1.1415850573921071
-      ],
-      "signAgreement": 0.9
-    },
-    {
-      "id": "colossus",
-      "appearances": 190,
-      "players": 153,
-      "switchers": 68,
-      "permanent": 85,
-      "value": -2.319731837198804,
-      "bootstrap90": [
-        -4.972356844043533,
-        1.0736030847549503
-      ],
-      "signAgreement": 0.87
-    },
-    {
-      "id": "medusa",
-      "appearances": 74,
-      "players": 58,
-      "switchers": 29,
-      "permanent": 29,
-      "value": -2.324769886278355,
-      "bootstrap90": [
-        -5.91770987019597,
-        0.6193591703868546
-      ],
-      "signAgreement": 0.87
+      "signAgreement": 0.92
     },
     {
       "id": "steve-rogers-captain-america",
@@ -2413,49 +2361,166 @@
       "players": 32,
       "switchers": 20,
       "permanent": 12,
-      "value": -2.3608906485709453,
+      "value": -2.213467621664187,
       "bootstrap90": [
-        -6.352469196112523,
-        2.165599488854192
+        -6.0903152995968055,
+        2.1951865427516823
+      ],
+      "signAgreement": 0.76
+    },
+    {
+      "id": "doctor-octopus",
+      "appearances": 26,
+      "players": 22,
+      "switchers": 9,
+      "permanent": 13,
+      "value": -2.2140580367339893,
+      "bootstrap90": [
+        -5.459093999399947,
+        0.595396331299035
+      ],
+      "signAgreement": 0.85
+    },
+    {
+      "id": "medusa",
+      "appearances": 74,
+      "players": 58,
+      "switchers": 29,
+      "permanent": 29,
+      "value": -2.239953366440784,
+      "bootstrap90": [
+        -6.5625956451594565,
+        0.9269724300272049
+      ],
+      "signAgreement": 0.89
+    },
+    {
+      "id": "iron-monger",
+      "appearances": 361,
+      "players": 260,
+      "switchers": 144,
+      "permanent": 116,
+      "value": -2.2441045322230733,
+      "bootstrap90": [
+        -4.789059298656903,
+        1.5497540361629158
       ],
       "signAgreement": 0.84
     },
     {
-      "id": "doctor-octopus",
-      "appearances": 25,
-      "players": 21,
-      "switchers": 8,
-      "permanent": 13,
-      "value": -2.448577281244809,
+      "id": "colossus",
+      "appearances": 192,
+      "players": 154,
+      "switchers": 69,
+      "permanent": 85,
+      "value": -2.388866197591992,
       "bootstrap90": [
-        -5.670993094937972,
-        0.3269112422659083
+        -4.979113844495861,
+        0.8935576238496288
       ],
-      "signAgreement": 0.91
+      "signAgreement": 0.85
+    },
+    {
+      "id": "thor-prince-of-asgard",
+      "appearances": 116,
+      "players": 90,
+      "switchers": 42,
+      "permanent": 48,
+      "value": -2.532392063967973,
+      "bootstrap90": [
+        -6.282751282620208,
+        0.5285742924349804
+      ],
+      "signAgreement": 0.9
+    },
+    {
+      "id": "exodus",
+      "appearances": 101,
+      "players": 88,
+      "switchers": 44,
+      "permanent": 44,
+      "value": -2.6089511579056444,
+      "bootstrap90": [
+        -6.280563959871744,
+        0.5938479933055619
+      ],
+      "signAgreement": 0.85
+    },
+    {
+      "id": "green-goblin",
+      "appearances": 108,
+      "players": 88,
+      "switchers": 37,
+      "permanent": 51,
+      "value": -2.625639911596953,
+      "bootstrap90": [
+        -5.69295351909863,
+        2.6926105450569904
+      ],
+      "signAgreement": 0.8
+    },
+    {
+      "id": "elsa-bloodstone",
+      "appearances": 84,
+      "players": 73,
+      "switchers": 33,
+      "permanent": 40,
+      "value": -2.635232473295024,
+      "bootstrap90": [
+        -6.979403294610702,
+        0.9881758159087468
+      ],
+      "signAgreement": 0.85
     },
     {
       "id": "darkstar",
-      "appearances": 22,
-      "players": 16,
+      "appearances": 23,
+      "players": 17,
       "switchers": 4,
-      "permanent": 12,
-      "value": -2.4967254767196625,
+      "permanent": 13,
+      "value": -2.6564827487297706,
       "bootstrap90": [
-        -4.7992213120300535,
-        0.9650126590940331
+        -5.377654861762751,
+        0.8043321912572121
+      ],
+      "signAgreement": 0.87
+    },
+    {
+      "id": "mighty-thor",
+      "appearances": 189,
+      "players": 132,
+      "switchers": 69,
+      "permanent": 63,
+      "value": -2.691912848435863,
+      "bootstrap90": [
+        -5.767800830403138,
+        1.6937280530496386
       ],
       "signAgreement": 0.88
     },
     {
-      "id": "elsa-bloodstone",
-      "appearances": 83,
-      "players": 72,
-      "switchers": 33,
-      "permanent": 39,
-      "value": -2.6265891945040356,
+      "id": "star-lord",
+      "appearances": 277,
+      "players": 184,
+      "switchers": 74,
+      "permanent": 110,
+      "value": -2.7131439865804943,
       "bootstrap90": [
-        -5.482346768271789,
-        0.9766993281945312
+        -6.797650625639993,
+        0.9922486779206665
+      ],
+      "signAgreement": 0.83
+    },
+    {
+      "id": "doc-ock-sinister-scientist",
+      "appearances": 124,
+      "players": 92,
+      "switchers": 45,
+      "permanent": 47,
+      "value": -2.7501220416973022,
+      "bootstrap90": [
+        -7.914455880124962,
+        1.4041462439458716
       ],
       "signAgreement": 0.86
     },
@@ -2465,64 +2530,12 @@
       "players": 109,
       "switchers": 52,
       "permanent": 57,
-      "value": -2.6599222746811266,
+      "value": -2.780331248165861,
       "bootstrap90": [
-        -6.430158692322623,
-        0.7203604083924348
+        -6.885390820998049,
+        0.41160298778473003
       ],
       "signAgreement": 0.93
-    },
-    {
-      "id": "star-lord",
-      "appearances": 277,
-      "players": 184,
-      "switchers": 73,
-      "permanent": 111,
-      "value": -2.6619985699823223,
-      "bootstrap90": [
-        -5.515147833644682,
-        0.46342150379206787
-      ],
-      "signAgreement": 0.89
-    },
-    {
-      "id": "exodus",
-      "appearances": 101,
-      "players": 88,
-      "switchers": 44,
-      "permanent": 44,
-      "value": -2.679222018115198,
-      "bootstrap90": [
-        -6.407532996685871,
-        0.8198029484864672
-      ],
-      "signAgreement": 0.83
-    },
-    {
-      "id": "taskmaster",
-      "appearances": 99,
-      "players": 79,
-      "switchers": 43,
-      "permanent": 36,
-      "value": -2.7562151158927786,
-      "bootstrap90": [
-        -6.355767442143303,
-        1.4446875247861284
-      ],
-      "signAgreement": 0.88
-    },
-    {
-      "id": "modok-scientist-supreme",
-      "appearances": 53,
-      "players": 42,
-      "switchers": 26,
-      "permanent": 16,
-      "value": -2.7592033732075154,
-      "bootstrap90": [
-        -5.7379569811159294,
-        0.8954990040071102
-      ],
-      "signAgreement": 0.92
     },
     {
       "id": "gwenom",
@@ -2530,142 +2543,116 @@
       "players": 56,
       "switchers": 29,
       "permanent": 27,
-      "value": -2.7958597380676413,
+      "value": -2.8085081404633323,
       "bootstrap90": [
-        -7.205158337067161,
-        1.9569143059965255
+        -7.203978542709938,
+        2.861582001068932
       ],
-      "signAgreement": 0.78
+      "signAgreement": 0.79
     },
     {
       "id": "silk",
-      "appearances": 140,
-      "players": 85,
+      "appearances": 142,
+      "players": 86,
       "switchers": 38,
-      "permanent": 47,
-      "value": -2.7969449459084212,
+      "permanent": 48,
+      "value": -2.8153420464970926,
       "bootstrap90": [
-        -6.7304761600575675,
-        0.6291661882575903
+        -6.610761442716659,
+        0.7513998191639537
       ],
-      "signAgreement": 0.84
-    },
-    {
-      "id": "mighty-thor",
-      "appearances": 189,
-      "players": 132,
-      "switchers": 69,
-      "permanent": 63,
-      "value": -2.8121866991733167,
-      "bootstrap90": [
-        -5.841776290704455,
-        0.6729797361959162
-      ],
-      "signAgreement": 0.92
+      "signAgreement": 0.91
     },
     {
       "id": "magneto",
       "appearances": 186,
       "players": 144,
-      "switchers": 63,
-      "permanent": 81,
-      "value": -2.847425482476449,
+      "switchers": 64,
+      "permanent": 80,
+      "value": -2.848595398439747,
       "bootstrap90": [
-        -5.71619425124653,
-        1.144288114876112
+        -5.989868839868464,
+        0.7202312626711883
       ],
-      "signAgreement": 0.89
-    },
-    {
-      "id": "doc-ock-sinister-scientist",
-      "appearances": 123,
-      "players": 91,
-      "switchers": 45,
-      "permanent": 46,
-      "value": -2.8626902805792023,
-      "bootstrap90": [
-        -6.666186746993455,
-        1.3199807417752545
-      ],
-      "signAgreement": 0.9
-    },
-    {
-      "id": "groot",
-      "appearances": 104,
-      "players": 88,
-      "switchers": 31,
-      "permanent": 57,
-      "value": -2.9065475784697434,
-      "bootstrap90": [
-        -6.765604096006717,
-        1.7896671799060893
-      ],
-      "signAgreement": 0.9
+      "signAgreement": 0.88
     },
     {
       "id": "ulik",
       "appearances": 37,
       "players": 28,
-      "switchers": 17,
-      "permanent": 11,
-      "value": -2.915044374217685,
+      "switchers": 18,
+      "permanent": 10,
+      "value": -2.903294845359259,
       "bootstrap90": [
-        -7.4425270206844,
-        1.545799928776323
+        -6.49235468488816,
+        1.731562463144825
       ],
-      "signAgreement": 0.86
+      "signAgreement": 0.83
     },
     {
-      "id": "green-goblin",
-      "appearances": 107,
-      "players": 87,
-      "switchers": 36,
-      "permanent": 51,
-      "value": -2.9518207505088667,
+      "id": "groot",
+      "appearances": 104,
+      "players": 88,
+      "switchers": 32,
+      "permanent": 56,
+      "value": -2.912566195648758,
       "bootstrap90": [
-        -6.099584096161464,
-        1.4823358028355471
+        -6.716881475322639,
+        0.3731614743927463
+      ],
+      "signAgreement": 0.93
+    },
+    {
+      "id": "modok-scientist-supreme",
+      "appearances": 53,
+      "players": 42,
+      "switchers": 27,
+      "permanent": 15,
+      "value": -2.9394689097946616,
+      "bootstrap90": [
+        -6.015287024135307,
+        0.25603925239230574
+      ],
+      "signAgreement": 0.89
+    },
+    {
+      "id": "malekith-the-accursed",
+      "appearances": 48,
+      "players": 40,
+      "switchers": 28,
+      "permanent": 12,
+      "value": -2.997932762488215,
+      "bootstrap90": [
+        -7.015955652667713,
+        1.0090687408181953
       ],
       "signAgreement": 0.87
     },
     {
       "id": "x-23",
-      "appearances": 265,
+      "appearances": 266,
       "players": 190,
       "switchers": 90,
       "permanent": 100,
-      "value": -3.0194843546339514,
+      "value": -3.092087089989376,
       "bootstrap90": [
-        -7.268880130115722,
-        0.03111303751390999
+        -6.429308485774141,
+        0.7476800997157742
       ],
-      "signAgreement": 0.94
+      "signAgreement": 0.92
     },
     {
-      "id": "she-hulk",
-      "appearances": 116,
-      "players": 85,
-      "switchers": 39,
-      "permanent": 46,
-      "value": -3.187011808607793,
+      "id": "taskmaster",
+      "appearances": 99,
+      "players": 79,
+      "switchers": 44,
+      "permanent": 35,
+      "value": -3.1095714011672717,
       "bootstrap90": [
-        -6.599575040852179,
-        0.4361908766857068
+        -7.448292958221855,
+        0.6630421905042166
       ],
-      "signAgreement": 0.93
-    },
-    {
-      "id": "spider-man",
-      "appearances": 19,
-      "players": 15,
-      "switchers": 6,
-      "permanent": 9,
-      "value": -3.297723729131513,
-      "bootstrap90": [
-        -5.875787723236796,
-        0.22722035104123578
-      ],
-      "signAgreement": 0.94
+      "signAgreement": 0.92
     },
     {
       "id": "killmonger-usurper",
@@ -2673,25 +2660,25 @@
       "players": 65,
       "switchers": 41,
       "permanent": 24,
-      "value": -3.3007464643630366,
+      "value": -3.2308613347178787,
       "bootstrap90": [
-        -6.8819195965628115,
-        0.42966550804779047
+        -7.040059087311161,
+        0.18715492428414435
       ],
-      "signAgreement": 0.91
+      "signAgreement": 0.94
     },
     {
-      "id": "hulk",
-      "appearances": 49,
-      "players": 43,
-      "switchers": 25,
-      "permanent": 18,
-      "value": -3.380447078945209,
+      "id": "spider-man",
+      "appearances": 19,
+      "players": 15,
+      "switchers": 6,
+      "permanent": 9,
+      "value": -3.364962231236769,
       "bootstrap90": [
-        -6.879236093239759,
-        0.8114524612925994
+        -6.068458683371383,
+        -0.45115927852535653
       ],
-      "signAgreement": 0.91
+      "signAgreement": 0.95
     },
     {
       "id": "supergiant",
@@ -2699,23 +2686,36 @@
       "players": 29,
       "switchers": 17,
       "permanent": 12,
-      "value": -3.3925978520952893,
+      "value": -3.516670257709741,
       "bootstrap90": [
-        -5.402298802810197,
-        -0.26474910581908656
+        -5.769374361309783,
+        -0.11257627178938767
       ],
       "signAgreement": 0.96
     },
     {
       "id": "spider-man-miles-morales",
-      "appearances": 135,
+      "appearances": 136,
       "players": 97,
       "switchers": 45,
       "permanent": 52,
-      "value": -3.4401108957628344,
+      "value": -3.5330705949720396,
       "bootstrap90": [
-        -7.075416195527619,
-        0.15147756704930437
+        -7.068601135174622,
+        0.20889342400029487
+      ],
+      "signAgreement": 0.94
+    },
+    {
+      "id": "ebony-maw",
+      "appearances": 57,
+      "players": 53,
+      "switchers": 30,
+      "permanent": 23,
+      "value": -3.5399037154156043,
+      "bootstrap90": [
+        -6.551715413465707,
+        0.0024066417383017008
       ],
       "signAgreement": 0.94
     },
@@ -2725,51 +2725,25 @@
       "players": 61,
       "switchers": 31,
       "permanent": 30,
-      "value": -3.4660195813055017,
+      "value": -3.5656212652717874,
       "bootstrap90": [
-        -7.181908477564572,
-        0.14126974813621726
+        -6.715423063985934,
+        0.5792064706928065
       ],
       "signAgreement": 0.93
     },
     {
-      "id": "the-wrecking-crew",
-      "appearances": 59,
-      "players": 49,
-      "switchers": 29,
-      "permanent": 20,
-      "value": -3.615702951292024,
+      "id": "hulk",
+      "appearances": 50,
+      "players": 44,
+      "switchers": 26,
+      "permanent": 18,
+      "value": -3.7030559067351803,
       "bootstrap90": [
-        -6.710872781890561,
-        -0.41714717492223174
+        -6.345236859649783,
+        0.8735122501725711
       ],
-      "signAgreement": 0.98
-    },
-    {
-      "id": "ebony-maw",
-      "appearances": 57,
-      "players": 53,
-      "switchers": 30,
-      "permanent": 23,
-      "value": -3.670376190908814,
-      "bootstrap90": [
-        -7.2984462022199725,
-        0.4568015343306359
-      ],
-      "signAgreement": 0.91
-    },
-    {
-      "id": "lady-mastermind",
-      "appearances": 48,
-      "players": 42,
-      "switchers": 23,
-      "permanent": 19,
-      "value": -3.700408288896226,
-      "bootstrap90": [
-        -7.508583017448007,
-        -0.6403175228256005
-      ],
-      "signAgreement": 0.96
+      "signAgreement": 0.89
     },
     {
       "id": "apocalypse",
@@ -2777,12 +2751,25 @@
       "players": 41,
       "switchers": 17,
       "permanent": 24,
-      "value": -3.7792198302785116,
+      "value": -3.726381021160748,
       "bootstrap90": [
-        -6.782205560182658,
-        -0.03912389360512862
+        -6.73170626998635,
+        -0.32863644419346005
       ],
-      "signAgreement": 0.95
+      "signAgreement": 0.97
+    },
+    {
+      "id": "the-wrecking-crew",
+      "appearances": 59,
+      "players": 49,
+      "switchers": 29,
+      "permanent": 20,
+      "value": -3.7431229239951054,
+      "bootstrap90": [
+        -6.227593459512202,
+        0.5464490558748334
+      ],
+      "signAgreement": 0.91
     },
     {
       "id": "iron-lad",
@@ -2790,90 +2777,64 @@
       "players": 42,
       "switchers": 27,
       "permanent": 15,
-      "value": -3.8441059152296733,
+      "value": -3.7560774089249467,
       "bootstrap90": [
-        -7.070033485128876,
-        0.4013742946171895
+        -6.570757872610926,
+        0.9408199724290469
       ],
       "signAgreement": 0.9
     },
     {
-      "id": "malekith-the-accursed",
+      "id": "lady-mastermind",
       "appearances": 48,
-      "players": 40,
-      "switchers": 27,
-      "permanent": 13,
-      "value": -3.8481050702251633,
+      "players": 42,
+      "switchers": 23,
+      "permanent": 19,
+      "value": -3.7597059223327287,
       "bootstrap90": [
-        -7.7303424344744105,
-        0.6903646175329752
+        -6.948376542264727,
+        0.12980130590790315
       ],
-      "signAgreement": 0.93
-    },
-    {
-      "id": "red-skull",
-      "appearances": 67,
-      "players": 56,
-      "switchers": 33,
-      "permanent": 23,
-      "value": -3.875518065428938,
-      "bootstrap90": [
-        -7.360098999887339,
-        0.4261242143516748
-      ],
-      "signAgreement": 0.91
+      "signAgreement": 0.92
     },
     {
       "id": "silver-sable",
-      "appearances": 36,
-      "players": 33,
+      "appearances": 37,
+      "players": 34,
       "switchers": 20,
-      "permanent": 13,
-      "value": -4.055474269228776,
+      "permanent": 14,
+      "value": -3.790527246061722,
       "bootstrap90": [
-        -7.388582395807585,
-        1.4791406140610435
+        -7.557524338007891,
+        1.7378986729279053
       ],
       "signAgreement": 0.87
-    },
-    {
-      "id": "shadow-king",
-      "appearances": 46,
-      "players": 42,
-      "switchers": 25,
-      "permanent": 17,
-      "value": -4.09871199583043,
-      "bootstrap90": [
-        -8.222845244851202,
-        1.2547636664236985
-      ],
-      "signAgreement": 0.85
     },
     {
       "id": "cosmic-ghost-rider",
       "appearances": 139,
       "players": 103,
-      "switchers": 50,
-      "permanent": 53,
-      "value": -4.204557916148754,
+      "switchers": 51,
+      "permanent": 52,
+      "value": -4.078255121376366,
       "bootstrap90": [
-        -7.715762987595723,
-        -0.4840216483980623
+        -7.360704494885674,
+        -0.5074871672390637
       ],
-      "signAgreement": 0.96
+      "signAgreement": 0.98
     },
     {
-      "id": "crossbones",
-      "appearances": 17,
-      "players": 16,
-      "switchers": 11,
-      "permanent": 5,
-      "value": -4.224575927938398,
+      "id": "she-hulk",
+      "appearances": 119,
+      "players": 88,
+      "switchers": 41,
+      "permanent": 47,
+      "value": -4.079108457253986,
       "bootstrap90": [
-        -6.394963715343409,
-        -1.0692196433212153
+        -7.157496794595403,
+        -1.1234035364132426
       ],
-      "signAgreement": 0.96
+      "signAgreement": 0.97
     },
     {
       "id": "squirrel-girl",
@@ -2881,25 +2842,25 @@
       "players": 16,
       "switchers": 4,
       "permanent": 12,
-      "value": -4.284072524287176,
+      "value": -4.105959758156084,
       "bootstrap90": [
-        -7.8285305170421715,
-        -0.35610081111035596
+        -7.883961904066808,
+        -0.492743819641273
       ],
-      "signAgreement": 0.97
+      "signAgreement": 0.96
     },
     {
       "id": "scarlet-witch",
-      "appearances": 204,
-      "players": 148,
-      "switchers": 69,
-      "permanent": 79,
-      "value": -4.285608045194063,
+      "appearances": 207,
+      "players": 151,
+      "switchers": 70,
+      "permanent": 81,
+      "value": -4.185263604927921,
       "bootstrap90": [
-        -8.23170103428396,
-        -0.6019665305211668
+        -6.9992722754177406,
+        -0.5637547189740475
       ],
-      "signAgreement": 0.98
+      "signAgreement": 0.99
     },
     {
       "id": "sabretooth",
@@ -2907,38 +2868,25 @@
       "players": 70,
       "switchers": 31,
       "permanent": 39,
-      "value": -4.2911689269623485,
+      "value": -4.244966614491542,
       "bootstrap90": [
-        -7.721718096528083,
-        -1.5481799133040823
+        -7.4551320060903095,
+        -1.551944027651509
       ],
       "signAgreement": 1
     },
     {
-      "id": "baron-zemo",
-      "appearances": 121,
-      "players": 102,
-      "switchers": 56,
-      "permanent": 46,
-      "value": -4.422571262273646,
+      "id": "red-skull",
+      "appearances": 68,
+      "players": 57,
+      "switchers": 34,
+      "permanent": 23,
+      "value": -4.250606332056082,
       "bootstrap90": [
-        -7.824499824429064,
-        -0.8002587947292925
+        -7.484979289948845,
+        0.6805293628318327
       ],
-      "signAgreement": 0.98
-    },
-    {
-      "id": "venom",
-      "appearances": 169,
-      "players": 130,
-      "switchers": 67,
-      "permanent": 63,
-      "value": -4.579799585274348,
-      "bootstrap90": [
-        -7.210054742993526,
-        -1.4880211480245071
-      ],
-      "signAgreement": 1
+      "signAgreement": 0.93
     },
     {
       "id": "the-black-widow",
@@ -2946,38 +2894,77 @@
       "players": 37,
       "switchers": 20,
       "permanent": 17,
-      "value": -4.623029253894309,
+      "value": -4.276921298724372,
       "bootstrap90": [
-        -8.162042937481877,
-        -0.4534408180929107
+        -7.825642020109956,
+        1.6411812365285894
+      ],
+      "signAgreement": 0.91
+    },
+    {
+      "id": "baron-zemo",
+      "appearances": 121,
+      "players": 102,
+      "switchers": 58,
+      "permanent": 44,
+      "value": -4.33662084399109,
+      "bootstrap90": [
+        -7.424069370716535,
+        -0.9296419723648688
+      ],
+      "signAgreement": 0.97
+    },
+    {
+      "id": "shadow-king",
+      "appearances": 46,
+      "players": 42,
+      "switchers": 25,
+      "permanent": 17,
+      "value": -4.368377431725689,
+      "bootstrap90": [
+        -8.384248860719406,
+        1.1605362785797695
+      ],
+      "signAgreement": 0.89
+    },
+    {
+      "id": "crossbones",
+      "appearances": 17,
+      "players": 16,
+      "switchers": 11,
+      "permanent": 5,
+      "value": -4.428955546306457,
+      "bootstrap90": [
+        -7.119895294730394,
+        -0.5445570279243058
+      ],
+      "signAgreement": 0.98
+    },
+    {
+      "id": "venom",
+      "appearances": 170,
+      "players": 131,
+      "switchers": 69,
+      "permanent": 62,
+      "value": -4.465072917189917,
+      "bootstrap90": [
+        -6.977265293617947,
+        -1.3618941187820537
       ],
       "signAgreement": 0.98
     },
     {
       "id": "jean-grey",
-      "appearances": 54,
-      "players": 39,
-      "switchers": 16,
+      "appearances": 55,
+      "players": 40,
+      "switchers": 17,
       "permanent": 23,
-      "value": -4.726183804567875,
+      "value": -4.705418769433299,
       "bootstrap90": [
-        -7.661878360730707,
-        -0.5634121222014603
+        -7.9525440618398004,
+        -1.035500265908136
       ],
-      "signAgreement": 0.98
-    },
-    {
-      "id": "nkantu-the-living-mummy",
-      "appearances": 109,
-      "players": 91,
-      "switchers": 42,
-      "permanent": 49,
-      "value": -4.784539323139548,
-      "bootstrap90": [
-        -7.91733037097827,
-        -1.0448880628313582
-      ],
-      "signAgreement": 0.99
+      "signAgreement": 1
     },
     {
       "id": "thor-hero-of-midgard",
@@ -2985,10 +2972,23 @@
       "players": 130,
       "switchers": 75,
       "permanent": 55,
-      "value": -4.885811940705922,
+      "value": -4.884238283375233,
       "bootstrap90": [
-        -8.335278918204805,
-        -1.2381314091998392
+        -8.428042234658312,
+        -0.5632977225427072
+      ],
+      "signAgreement": 0.95
+    },
+    {
+      "id": "nkantu-the-living-mummy",
+      "appearances": 109,
+      "players": 91,
+      "switchers": 42,
+      "permanent": 49,
+      "value": -4.95238965517825,
+      "bootstrap90": [
+        -8.82033339134623,
+        -0.9137892651900096
       ],
       "signAgreement": 0.98
     },
@@ -2998,10 +2998,10 @@
       "players": 56,
       "switchers": 26,
       "permanent": 30,
-      "value": -5.12645122755717,
+      "value": -5.079364038194766,
       "bootstrap90": [
-        -8.169408139983899,
-        -1.3854091267731374
+        -8.359090786423957,
+        -1.8042074646115465
       ],
       "signAgreement": 1
     },
@@ -3011,12 +3011,12 @@
       "players": 28,
       "switchers": 17,
       "permanent": 11,
-      "value": -5.155137479308134,
+      "value": -5.168100059883087,
       "bootstrap90": [
-        -7.648805559172338,
-        -0.7040265664922265
+        -7.950016069417262,
+        -0.5792318685730622
       ],
-      "signAgreement": 0.97
+      "signAgreement": 0.98
     },
     {
       "id": "onslaught",
@@ -3024,49 +3024,36 @@
       "players": 53,
       "switchers": 36,
       "permanent": 17,
-      "value": -5.598128300206436,
+      "value": -5.648046608033263,
       "bootstrap90": [
-        -9.109486389991487,
-        -1.6920985039689405
+        -8.626370002392857,
+        -0.48926184329259914
       ],
-      "signAgreement": 0.97
+      "signAgreement": 0.96
     },
     {
       "id": "rogue",
-      "appearances": 185,
+      "appearances": 186,
       "players": 150,
       "switchers": 67,
       "permanent": 83,
-      "value": -6.010156738256261,
+      "value": -5.907171805030216,
       "bootstrap90": [
-        -9.05960522708396,
-        -2.9738272441518347
+        -9.074764142106776,
+        -1.8136835494666597
       ],
       "signAgreement": 1
     },
     {
       "id": "spectacular-spider-man",
-      "appearances": 240,
-      "players": 175,
-      "switchers": 92,
+      "appearances": 241,
+      "players": 176,
+      "switchers": 93,
       "permanent": 83,
-      "value": -6.276312151352714,
+      "value": -6.032014440195004,
       "bootstrap90": [
-        -9.245702441604543,
-        -3.412018236726434
-      ],
-      "signAgreement": 1
-    },
-    {
-      "id": "werewolf-by-night",
-      "appearances": 122,
-      "players": 103,
-      "switchers": 51,
-      "permanent": 52,
-      "value": -6.316307439203479,
-      "bootstrap90": [
-        -9.5644113749387,
-        -2.7208277976409003
+        -8.93756230373665,
+        -3.162043833154491
       ],
       "signAgreement": 1
     },
@@ -3076,10 +3063,23 @@
       "players": 41,
       "switchers": 18,
       "permanent": 23,
-      "value": -6.5571519542666215,
+      "value": -6.4038510278111085,
       "bootstrap90": [
-        -9.106403648350279,
-        -3.073839843244036
+        -9.152225834371633,
+        -3.0938602157491797
+      ],
+      "signAgreement": 0.99
+    },
+    {
+      "id": "werewolf-by-night",
+      "appearances": 122,
+      "players": 103,
+      "switchers": 51,
+      "permanent": 52,
+      "value": -6.404187721679663,
+      "bootstrap90": [
+        -10.01361125341241,
+        -2.1834661750531685
       ],
       "signAgreement": 1
     },
@@ -3089,10 +3089,10 @@
       "players": 64,
       "switchers": 38,
       "permanent": 26,
-      "value": -6.9522775984820875,
+      "value": -7.079095752136462,
       "bootstrap90": [
-        -10.402711774088267,
-        -2.9299014226091877
+        -9.811929269300826,
+        -4.047985941283564
       ],
       "signAgreement": 1
     }

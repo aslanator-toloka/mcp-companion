@@ -23,6 +23,8 @@ The 2026-12-03 collection used a rebuilt collector, because the previous externa
 
 The 2026-12-07 refresh extends the snapshot through 2026-12-06: 376 events, 3856 performances and 3944 roster variants (+20, +232 and +239), 1950 players. It collected only the new window 2026-12-02..2026-12-06 (20 events, 0 errors, robots override recorded) and merged it onto the published snapshot with `merge_published.py --cutoff 2026-12-01`. All 3705 existing roster rows and 1901 player rows are unchanged. 43 performances are provisional, 17 of them new, from events still open at collection time.
 
+The 2026-12-10 refresh extends the snapshot through 2026-12-09. It re-collected 2026-12-02..2026-12-09 (20 events, 0 errors, robots override recorded) and merged it with `merge_published.py --cutoff 2026-12-01`. No rated in-person events were found for 2026-12-07..2026-12-09, so counts are unchanged; the 17 performances (19 roster variants) left provisional by the 2026-12-07 run are now final and scored. No roster membership or player row changed. 26 provisional performances remain, all in the reconstructed window.
+
 After collecting a complete snapshot with the external `longshanks_scraper/full_results.py` and `build_player_countries.py` jobs, build and validate it with the current repo and scoring core. Add `--allow-disallowed-paths` to capture roster contents, and merge onto the published snapshot with `merge_published.py` when the earlier window's archive is unavailable:
 
 ```
