@@ -274,3 +274,4 @@
 .combat-picker-threat { color:var(--muted); font-size:13px; }
 .combat-picker-menu p { padding:12px; margin:0; color:var(--muted); }
 .combat-controls .field { min-width:0; }
+.picker-album-number{display:inline-block;margin-right:8px;padding:1px 7px;border-radius:6px;background:var(--accent-soft,rgba(120,160,255,.18));color:var(--accent,#9db8ff);font-variant-numeric:tabular-nums;font-weight:800}

@@ -10,6 +10,7 @@ import {
   actions,
   battle,
   photoImport,
+  album,
 } from "./stores/index.js";
 import { cardStatus } from "./stores/rosters.js";
 import { RoleIcons } from "./character-roles.jsx";
@@ -857,7 +858,7 @@ function CardInsights({
   );
 }
 const PickerRow = memo(
-  function PickerRow({ item, kind, covered }) {
+  function PickerRow({ item, kind, covered, albumNumber }) {
     const { card: c, chosen, stats, owners, status } = item,
       isCard = kind !== "characters";
     return (
@@ -886,7 +887,14 @@ const PickerRow = memo(
             </span>
           )}
           <span>
-            <strong>{c.name}</strong>
+            <strong>
+              {albumNumber && (
+                <span className="picker-album-number" data-album-number>
+                  {albumNumber}
+                </span>
+              )}
+              {c.name}
+            </strong>
             <small>
               {!isCard ? (
                 <>
@@ -931,6 +939,7 @@ const PickerRow = memo(
   (a, b) =>
     a.kind === b.kind &&
     a.covered === b.covered &&
+    a.albumNumber === b.albumNumber &&
     a.item.card === b.item.card &&
     a.item.chosen === b.item.chosen &&
     a.item.stats === b.item.stats &&
@@ -1121,6 +1130,9 @@ export const RosterPicker = observer(function RosterPicker({
               item={item}
               kind={kind}
               covered={coverage?.covered || 0}
+              albumNumber={
+                kind === "tactics" ? album.numbersOf(item.card) : ""
+              }
             />
           ))
         ) : (

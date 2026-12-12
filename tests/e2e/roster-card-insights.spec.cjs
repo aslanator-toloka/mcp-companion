@@ -88,6 +88,14 @@ test("character cards open with the character cohort, contextual scores and sele
     );
     await page.locator("#roster-picker-stats-character").selectOption("hulk");
     await page.locator("#roster-picker-related").uncheck();
+    // Owned tactics show their pocket number from the tactics album.
+    await expect(
+      page.locator(".picker-result [data-album-number]").first(),
+    ).toHaveText(/^№ \d+/);
+    if (process.env.PICKER_SHOT)
+      await page
+        .locator("#roster-picker-dialog")
+        .screenshot({ path: process.env.PICKER_SHOT });
     await expect(
       page.locator('.picker-result[data-card-slug="fall-back"]'),
     ).toBeAttached();

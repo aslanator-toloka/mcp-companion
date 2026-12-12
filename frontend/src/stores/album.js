@@ -52,6 +52,29 @@ export class AlbumStore {
   get slots() {
     return this.layout.slots;
   }
+  /** Album pocket numbers by every slug a slot answers to (printing, family, artwork). */
+  get numberIndex() {
+    const index = new Map();
+    const add = (k, n) => {
+      if (!k) return;
+      const list = index.get(k) || [];
+      if (!list.includes(n)) list.push(n);
+      index.set(k, list);
+    };
+    for (const s of this.slots)
+      for (const k of [s.key, s.slug, s.card?.slug, s.card?.cardFamily])
+        add(k, s.number);
+    return index;
+  }
+  /** "№ 12" (or "№ 12, 40" for several artworks) for a Team Tactics card, "" when not in the album. */
+  numbersOf(card) {
+    if (!card) return "";
+    const found = new Set([
+      ...(this.numberIndex.get(card.slug) || []),
+      ...(this.numberIndex.get(card.cardFamily) || []),
+    ]);
+    return found.size ? "№ " + [...found].sort((a, b) => a - b).join(", ") : "";
+  }
   get pageSlots() {
     return this.slots.filter((s) => s.page === this.page);
   }
