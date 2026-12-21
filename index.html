@@ -1,0 +1,403 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#101722">
+  <title>MCP Companion has moved</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23101722'/%3E%3Ctext x='32' y='41' text-anchor='middle' font-family='system-ui,sans-serif' font-size='22' font-weight='700' fill='%23e2e8f0'%3EMCP%3C/text%3E%3C/svg%3E">
+  <noscript>
+    <meta http-equiv="refresh" content="0; url=https://marvel-crisis-protocol.github.io/">
+  </noscript>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card: #162032;
+      --border: #2a3952;
+      --text: #e2e8f0;
+      --muted: #94a3b8;
+      --accent: #3b82f6;
+      --accent-hover: #2563eb;
+      --accent-text: #ffffff;
+      --surface: #1e293b;
+      --ok: #22c55e;
+      --warn: #f59e0b;
+    }
+    html[data-theme="light"] {
+      --bg: #f1f5f9;
+      --card: #ffffff;
+      --border: #cbd5e1;
+      --text: #0f172a;
+      --muted: #475569;
+      --accent: #2563eb;
+      --accent-hover: #1d4ed8;
+      --accent-text: #ffffff;
+      --surface: #f8fafc;
+      --ok: #16a34a;
+      --warn: #d97706;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      padding: 24px 16px;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+    }
+    main {
+      width: 100%;
+      max-width: 560px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px;
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.25);
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 1.5rem;
+      line-height: 1.25;
+    }
+    p {
+      margin: 0 0 16px;
+      color: var(--muted);
+    }
+    .new-url {
+      display: block;
+      margin: 0 0 20px;
+      padding: 10px 14px;
+      border-radius: 10px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--text);
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.92rem;
+      word-break: break-all;
+      text-decoration: none;
+    }
+    .new-url:hover {
+      border-color: var(--accent);
+    }
+    .summary {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 0 0 20px;
+      padding: 0;
+      list-style: none;
+    }
+    .summary li {
+      padding: 5px 10px;
+      border-radius: 999px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      font-size: 0.86rem;
+      color: var(--text);
+    }
+    .steps {
+      display: grid;
+      gap: 12px;
+      margin: 0 0 20px;
+    }
+    .step {
+      padding: 14px 16px;
+      border-radius: 12px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+    }
+    .step-title {
+      font-weight: 600;
+      font-size: 0.95rem;
+      margin: 0 0 6px;
+      color: var(--text);
+    }
+    .step p {
+      margin: 0 0 12px;
+      font-size: 0.9rem;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 10px 16px;
+      border-radius: 10px;
+      border: 1px solid transparent;
+      font: inherit;
+      font-size: 0.94rem;
+      font-weight: 600;
+      cursor: pointer;
+      text-decoration: none;
+      transition: background 0.15s ease, border-color 0.15s ease;
+    }
+    .btn-primary {
+      background: var(--accent);
+      color: var(--accent-text);
+    }
+    .btn-primary:hover {
+      background: var(--accent-hover);
+    }
+    .btn-secondary {
+      background: transparent;
+      color: var(--text);
+      border-color: var(--border);
+    }
+    .btn-secondary:hover {
+      border-color: var(--accent);
+    }
+    .status {
+      margin: 10px 0 0;
+      font-size: 0.88rem;
+      color: var(--ok);
+      min-height: 1.3em;
+    }
+    .warning {
+      margin: 0 0 16px;
+      padding: 10px 12px;
+      border-radius: 10px;
+      border: 1px solid var(--warn);
+      color: var(--text);
+      font-size: 0.88rem;
+    }
+    .footer-link {
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+    .footer-link a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    .footer-link a:hover {
+      text-decoration: underline;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body>
+  <main id="redirecting">
+    <h1>MCP Companion has moved</h1>
+    <p>Redirecting you to the new address…</p>
+    <a class="new-url" id="fallback-link" href="https://marvel-crisis-protocol.github.io/">https://marvel-crisis-protocol.github.io/</a>
+  </main>
+
+  <main id="migrate" hidden>
+    <h1>MCP Companion has moved</h1>
+    <p>The app is now hosted at a new address. Because browser storage is tied to the website domain, your saved data on this old address does not transfer automatically.</p>
+    <a class="new-url" id="new-url-link" href="https://marvel-crisis-protocol.github.io/">https://marvel-crisis-protocol.github.io/</a>
+
+    <ul class="summary" id="data-summary"></ul>
+    <div class="warning" id="parse-warning" hidden></div>
+
+    <div class="steps">
+      <div class="step">
+        <div class="step-title">1. Download your backup from this browser</div>
+        <p id="export-desc">Save your collection, boxes, rosters, and battles as a JSON file.</p>
+        <button type="button" class="btn btn-primary" id="download-btn">Download JSON backup</button>
+        <div class="status" id="download-status" role="status" aria-live="polite"></div>
+      </div>
+
+      <div class="step">
+        <div class="step-title">2. Import it at the new address</div>
+        <p>Open the new site with <strong>Data &amp; Export</strong> ready, then choose <strong>Import JSON</strong> and select the downloaded file.</p>
+        <a class="btn btn-secondary" id="import-link" href="https://marvel-crisis-protocol.github.io/#screen=catalog&data=1">Open new app &amp; Import JSON</a>
+      </div>
+    </div>
+
+    <div class="footer-link">
+      Don&apos;t need this data? <a id="skip-link" href="https://marvel-crisis-protocol.github.io/">Go directly to the new app</a>
+    </div>
+  </main>
+
+  <script>
+    (function () {
+      var NEW_ORIGIN = "https://marvel-crisis-protocol.github.io/";
+      var CATALOG_KEY = "mcp-companion-catalog-v1";
+      var BATTLES_KEY = "mcp-companion-battles-v1";
+      var THEME_KEY = "mcp-companion-theme-v1";
+
+      var hash = window.location.hash || "";
+      var directUrl = NEW_ORIGIN + hash;
+      var importUrl = NEW_ORIGIN + "#screen=catalog&data=1";
+
+      document.getElementById("fallback-link").href = directUrl;
+      document.getElementById("new-url-link").href = directUrl;
+      document.getElementById("skip-link").href = directUrl;
+      document.getElementById("import-link").href = importUrl;
+
+      try {
+        if (localStorage.getItem(THEME_KEY) === "light") {
+          document.documentElement.dataset.theme = "light";
+          var meta = document.querySelector('meta[name="theme-color"]');
+          if (meta) meta.content = "#2563eb";
+        }
+      } catch (e) {}
+
+      var rawCatalog = null;
+      var rawBattles = null;
+      var storageError = false;
+      try {
+        rawCatalog = localStorage.getItem(CATALOG_KEY);
+        rawBattles = localStorage.getItem(BATTLES_KEY);
+      } catch (e) {
+        storageError = true;
+      }
+
+      if (storageError || (!rawCatalog && !rawBattles)) {
+        window.location.replace(directUrl);
+        return;
+      }
+
+      var catalog = null;
+      var battles = null;
+      var malformed = false;
+
+      if (rawCatalog) {
+        try {
+          catalog = JSON.parse(rawCatalog);
+        } catch (e) {
+          malformed = true;
+        }
+      }
+      if (rawBattles) {
+        try {
+          battles = JSON.parse(rawBattles);
+        } catch (e) {
+          malformed = true;
+        }
+      }
+
+      function countArray(obj, key) {
+        return obj && Array.isArray(obj[key]) ? obj[key].length : 0;
+      }
+
+      function countObject(obj, key) {
+        return obj && obj[key] && typeof obj[key] === "object" && !Array.isArray(obj[key])
+          ? Object.keys(obj[key]).length
+          : 0;
+      }
+
+      var ownedCount = countArray(catalog, "owned");
+      var manualCount = countArray(catalog, "manuallyOwned");
+      var boxesCount = countArray(catalog, "purchasedSets");
+      var wishlistCount = countArray(catalog, "wishlist");
+      var rostersCount = countArray(catalog, "rosters");
+      var groupsCount = countArray(catalog, "groups");
+      var hobbyCount = countObject(catalog, "hobbyProgress");
+      var albumCount = countArray(catalog, "albumOrder");
+      var looseTacticsCount = countArray(catalog, "looseTactics");
+      var matchesCount = countArray(battles, "matches");
+
+      var hasData =
+        malformed ||
+        ownedCount > 0 ||
+        manualCount > 0 ||
+        boxesCount > 0 ||
+        wishlistCount > 0 ||
+        rostersCount > 0 ||
+        groupsCount > 0 ||
+        hobbyCount > 0 ||
+        albumCount > 0 ||
+        looseTacticsCount > 0 ||
+        matchesCount > 0;
+
+      if (!hasData) {
+        window.location.replace(directUrl);
+        return;
+      }
+
+      document.getElementById("redirecting").hidden = true;
+      document.getElementById("migrate").hidden = false;
+
+      var summaryEl = document.getElementById("data-summary");
+      var pills = [];
+      if (ownedCount || manualCount) {
+        var totalModels = Math.max(ownedCount, manualCount);
+        pills.push(totalModels + (totalModels === 1 ? " owned model" : " owned models"));
+      }
+      if (boxesCount) pills.push(boxesCount + (boxesCount === 1 ? " purchased box" : " purchased boxes"));
+      if (wishlistCount) pills.push(wishlistCount + (wishlistCount === 1 ? " wishlist box" : " wishlist boxes"));
+      if (rostersCount) pills.push(rostersCount + (rostersCount === 1 ? " roster" : " rosters"));
+      if (matchesCount) pills.push(matchesCount + (matchesCount === 1 ? " battle" : " battles"));
+      if (hobbyCount) pills.push(hobbyCount + " hobby statuses");
+      if (!pills.length && malformed) pills.push("Saved raw browser data found");
+
+      pills.forEach(function (label) {
+        var li = document.createElement("li");
+        li.textContent = label;
+        summaryEl.appendChild(li);
+      });
+
+      if (malformed) {
+        var warningEl = document.getElementById("parse-warning");
+        warningEl.hidden = false;
+        warningEl.textContent =
+          "Some saved data in this browser could not be parsed cleanly. Downloading will save the raw values so nothing is lost.";
+        document.getElementById("export-desc").textContent =
+          "Download the raw browser data before moving to the new address.";
+      }
+
+      function buildExport() {
+        if (malformed) {
+          return {
+            filename: "mcp-companion-raw-backup.json",
+            data: {
+              exportedFrom: window.location.href,
+              rawCatalog: rawCatalog,
+              rawBattles: rawBattles,
+            },
+          };
+        }
+        var emptyLibrary = {
+          version: 1,
+          manuallyOwned: [],
+          purchasedSets: [],
+          owned: [],
+          wishlist: [],
+          hobbyProgress: {},
+          rosters: [],
+          groups: [],
+          albumOrder: [],
+          looseTactics: [],
+        };
+        var payload = Object.assign({}, emptyLibrary, catalog || {});
+        if (battles) {
+          payload.battles = battles;
+        }
+        return {
+          filename: "mcp-companion-catalog.json",
+          data: payload,
+        };
+      }
+
+      var downloadBtn = document.getElementById("download-btn");
+      var importLink = document.getElementById("import-link");
+      var statusEl = document.getElementById("download-status");
+
+      downloadBtn.addEventListener("click", function () {
+        var result = buildExport();
+        var text = JSON.stringify(result.data, null, 2);
+        var url = URL.createObjectURL(new Blob([text], { type: "application/json" }));
+        var a = document.createElement("a");
+        a.href = url;
+        a.download = result.filename;
+        document.body.appendChild(a);
+        a.click();
+        a.remove();
+        setTimeout(function () {
+          URL.revokeObjectURL(url);
+        }, 1000);
+
+        statusEl.textContent = "Backup downloaded (" + result.filename + "). Now continue to step 2.";
+        downloadBtn.classList.remove("btn-primary");
+        downloadBtn.classList.add("btn-secondary");
+        importLink.classList.remove("btn-secondary");
+        importLink.classList.add("btn-primary");
+      });
+    })();
+  </script>
+</body>
+</html>
